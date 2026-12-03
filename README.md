@@ -1,3 +1,5 @@
+![One renumbering, 12a–f to 7a–f, carried through a Word manuscript, a ChemDraw scheme and the supporting information. Old labels are struck through beside the new ones; a 7% yield and the locants in a compound name are left alone.](docs/preview.png)
+
 # Renumber compounds across Word, ChemDraw, and the supporting information
 
 A supplementary project of **Agentic Research** · Release 1 · December 3, 2026
