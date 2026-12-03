@@ -10,21 +10,21 @@ Last updated December 3, 2026. Records: [release record](../records/RELEASE.md),
 - Pack D is the holdout. Pack C is an ordinary regression pack, and it passes on the code to be published.
 - License: MIT. Team: as in the Agentic DFT repository.
 - The skill does not depend on the chemdraw-skill toolkit.
-- The public files name no person and no personal folder. On December 3 the packs were rebuilt for that, the recorded runs were repeated on them with the same results, and the files were committed as one commit with no earlier history.
+- The public files name no person and no personal folder. On December 3 the packs were rebuilt for that, the recorded runs were repeated on them with the same results, and the files were published as one commit with no earlier history.
 - The real papers stay out of the repository. `tests/from group/` is ignored by git, nothing from it is in any commit, and nothing from it went to Codex or any other service.
 
-## Going public
+## Public
 
-The repository is ready, and it now holds neither your name in a file's properties nor a path on your computer. The checks are in [M5, last two parts](../records/M5.md#packs-rebuilt-without-a-name-or-a-personal-path--december-3-2026). The steps are yours.
+**The repository is public since December 3, 2026:** <https://github.com/fanchengyi0430-lab/renumbering_OrganicChem>. You renamed the old repository, kept it private and created a new one; the lead pushed the single commit to it. A clone made without credentials has one commit, matches every pack manifest and passes the tests, and the earlier commits cannot be reached there. Checks: [M5, last two parts](../records/M5.md#packs-rebuilt-without-a-name-or-a-personal-path--december-3-2026).
+
+Still yours, none of it urgent:
 
 | # | What to do | Notes |
 |---|---|---|
-| D11a | Give that one commit a repository with no earlier history. On GitHub, rename the present private repository (its **Settings**, **General**, **Repository name**), for example to `renumbering_OrganicChem_dev`, and leave it private. Then create a new, empty, private repository named `renumbering_OrganicChem`: no README, no license, no .gitignore. | The nine earlier commits hold the old fixture files with your name and folder path. Overwriting the branch in the present repository would not remove them: GitHub keeps overwritten commits reachable, and a public repository's activity page shows them. My attempt to overwrite the branch was also refused by this session's permission system, and I did not work around it. Nothing on GitHub has changed yet. |
-| D11b | Push the one commit to the new, empty repository. Tell me it exists and I will push, or run this in the project folder: `git push origin main` | It is an ordinary push; nothing is overwritten. Locally, `main` is the one commit and `history-before-public` is the earlier history. Do not push that second branch. |
-| D11 | Make the new repository public: its **Settings**, **General**, **Danger Zone**, **Change visibility**. | It holds the code, the four synthetic packs with their answer keys, the records, and this file. A public Pack D can still serve as a pack that builders do not open, but anyone can read its key. Your name stays where you put it: the README's team line, the commit's author, and the record of your own approval. |
 | D13 | Add the project to your GitHub page beside the others. Give the repository a description and topics. | Suggested description: "An agent skill that renumbers compounds across Word and ChemDraw files." |
+| D16 | Keep the renamed old repository private, or delete it. | Its nine commits hold the old fixture files with your name and folder path. Do not make it public. |
 | D14 | Delete the folder `C:\renumbering` when you no longer want it. | I made it on December 3 to rebuild the packs under a neutral path. It holds a copy of the repository and the scratch files of the builds. Nothing depends on it. |
-| D15 | Keep or delete the file with the earlier history, `records/scratch/history-before-public.bundle`. | It is a second copy of the nine earlier commits, kept on this computer only and ignored by git. They hold the old fixture files with your name and folder path. Restore with `git clone` from the bundle if ever needed. |
+| D15 | Keep or delete the local copies of the earlier history: the branch `history-before-public` and the file `records/scratch/history-before-public.bundle`. | They exist on this computer only. Do not push that branch to the public repository. |
 
 ## Two things the trials showed about your papers
 

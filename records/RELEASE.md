@@ -8,7 +8,7 @@ December 3, 2026
 
 On December 3 the author proofread the two trial revisions of real papers and named no problem. Two limits go with that pass. The numbering tables were trial tables chosen by the lead; the author has not yet renumbered a paper for a real revision. And neither real paper holds a ChemDraw drawing embedded in Word as an editable object, so that route has run on synthetic papers only.
 
-The repository was checked before being made public ([M5, last part](M5.md#check-of-the-repository-before-it-is-made-public)). Making it public is the author's step ([for-the-author](../tasks/for-the-author.md)).
+The repository is public since December 3, 2026. It was checked first ([M5](M5.md#check-of-the-repository-before-it-is-made-public)), its packs were rebuilt so that no file names a person or a personal folder, and it was published as a single commit in a new repository ([M5, last part](M5.md#packs-rebuilt-without-a-name-or-a-personal-path--december-3-2026)).
 
 Settled by the author: Pack D is the holdout, Pack C is a regression pack, the license is MIT, and on December 3 the author approved the fresh-agent run themself.
 
