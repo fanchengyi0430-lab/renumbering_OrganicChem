@@ -1,0 +1,44 @@
+Expected answer after swap {'3a': '6a', '3b': '6b', '3c': '6c', '6a': '3a', '6b': '3b', '6c': '3c', '4': '10', '10': '4'}: 81 single-label tags rewritten (each drawing counted once)
+Range tags rewritten: 12
+Spec
+  ok    completeness rule: no untagged label token
+        tags in spec text (drawings counted once): {'c': 228, 'cp': 7, 'p': 524, 'pb': 34, 'ps': 31}
+Drawings
+  ok    scheme1.cdxml: structures match the spec (4 fragments)
+  ok    scheme1.cdxml: 6 captions with the stated bold parts
+  ok    scheme2.cdxml: structures match the spec (4 fragments)
+  ok    scheme2.cdxml: 6 captions with the stated bold parts
+  ok    scheme3.cdxml: structures match the spec (7 fragments)
+  ok    scheme3.cdxml: 9 captions with the stated bold parts
+  ok    figure1.cdxml: structures match the spec (6 fragments)
+  ok    figure1.cdxml: 5 captions with the stated bold parts
+manuscript.docx
+  ok    body order: 38 paragraphs, tables and objects in the spec's order
+  ok    M-E1: embedded OLE object, program ID 'ChemDraw_x64.Document.6.0', word/embeddings/oleObject1.bin, CDX data present
+  ok    M-E1 (toolkit): structures match the spec (4 fragments)
+  ok    M-E1 (toolkit): 6 captions with the stated bold parts
+  ok    M-E2: embedded OLE object, program ID 'ChemDraw_x64.Document.6.0', word/embeddings/oleObject2.bin, CDX data present
+  ok    M-E2 (applications): structures match the spec (4 fragments)
+  ok    M-E2 (applications): 6 captions with the stated bold parts
+  ok    M-E3: embedded OLE object, program ID 'ChemDraw_x64.Document.6.0', word/embeddings/oleObject3.bin, CDX data present
+  ok    M-E3 (applications): structures match the spec (6 fragments)
+  ok    M-E3 (applications): 5 captions with the stated bold parts
+  ok    text and formatting of every paragraph and table match the spec (0 differ)
+  ok    footnotes match the spec
+  ok    header text 'Miniature paper D'
+  ok    footer has a PAGE field
+        sha256 13b4f481ffa1d8ff
+si.docx
+  ok    body order: 49 paragraphs, tables and objects in the spec's order
+  ok    S-E1: embedded OLE object, program ID 'ChemDraw_x64.Document.6.0', word/embeddings/oleObject1.bin, CDX data present
+  ok    S-E1 (toolkit): structures match the spec (7 fragments)
+  ok    S-E1 (toolkit): 9 captions with the stated bold parts
+  ok    S-E2: embedded OLE object, program ID 'ChemDraw_x64.Document.6.0', word/embeddings/oleObject2.bin, CDX data present
+  ok    S-E2 (applications): structures match the spec (6 fragments)
+  ok    S-E2 (applications): 5 captions with the stated bold parts
+  ok    text and formatting of every paragraph and table match the spec (0 differ)
+  ok    header text 'Miniature paper D · Supporting Information'
+  ok    footer has a PAGE field
+        sha256 c8aeeae88c7e2dc4
+
+RESULT: PASS

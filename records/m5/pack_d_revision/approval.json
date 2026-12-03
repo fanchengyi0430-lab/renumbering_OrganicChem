@@ -1,0 +1,39 @@
+{
+  "approved_by": "Test Author (fixture)",
+  "at": "2026-12-03T04:25:18.874552+00:00",
+  "inputs": {
+    "decisions_sha256": "bf0d093e8912590a114994ba49fceff5035da850b7fd57d7a912a763a20ddb1f",
+    "manifest_sha256": "5699740759a8f9774fe892de7e3282922a1272cabdfefc629d0ab9ba7fe0a628",
+    "mapping_sha256": "b38b1655fdd0588d50e32d5cddb7056d175e8a0d43306e3085fcc28785993d31",
+    "occurrences_sha256": "99819ad05f9a20a882d8ee0d78db51e4dc7c1f31841a17e792ffdc3ff09104a2"
+  },
+  "plan_sha256": "4418e960df0b6ef863470c235cbc620d1aafe3f900fc84c99c70b911ec16787e",
+  "schema": 1,
+  "sources": [
+    {
+      "file": "figure1.cdxml",
+      "sha256": "77560a5adc4596544e9c63dd308a9305d4e7c32ff42063e33140c83681e16eae"
+    },
+    {
+      "file": "manuscript.docx",
+      "sha256": "bfec2de21e81b477437a19cbac4c3f73e9f22c925288230e3c682ec75062b0ff"
+    },
+    {
+      "file": "scheme1.cdxml",
+      "sha256": "c7f17628d343ec6d3b7b99622508a87ac96a025ff4e056fe49f56100e35fda93"
+    },
+    {
+      "file": "scheme2.cdxml",
+      "sha256": "21bc9d7a0cb9603341c0883c32fe28c84b55e9472a56fda0a474a49c292ee434"
+    },
+    {
+      "file": "scheme3.cdxml",
+      "sha256": "91fffaa6a4c9e7e687e17f5105f10ee2152e7d01e06b6cbcb1ac47552d830ebf"
+    },
+    {
+      "file": "si.docx",
+      "sha256": "10910e3cc7eeca72dcf7bae375a50fe4387e5953dfa8035b1193396d2adc8cef"
+    }
+  ],
+  "statement": "Fixture approval, holdout Pack D: swap series 3 and 6, and compounds 4 and 10."
+}

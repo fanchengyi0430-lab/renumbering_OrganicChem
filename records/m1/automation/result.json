@@ -1,0 +1,2888 @@
+{
+  "route": "automation",
+  "checks": {
+    "Text": [
+      {
+        "item": "manuscript.docx XML edit",
+        "ok": true,
+        "evidence": {
+          "edited": [
+            "manuscript.p11.1",
+            "manuscript.p11.6",
+            "manuscript.p11.7",
+            "manuscript.t2.r2.c2.1",
+            "manuscript.t2.r2.c3.1",
+            "manuscript.p18.1",
+            "manuscript.p18.3",
+            "manuscript.p18.5",
+            "manuscript.p18.10",
+            "manuscript.p18.12",
+            "manuscript.p20.4"
+          ]
+        }
+      },
+      {
+        "item": "manuscript.docx readback",
+        "ok": true,
+        "evidence": {
+          "before": {
+            "2": 6,
+            "1": 4,
+            "3": 4,
+            "7a": 4,
+            "7b": 3,
+            "7c": 3,
+            "12a": 4,
+            "12b": 3,
+            "12c": 4,
+            "8": 2,
+            "10": 2,
+            "11": 2,
+            "9": 2,
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "after": {
+            "2": 6,
+            "1": 4,
+            "3": 4,
+            "12a": 4,
+            "7b": 3,
+            "7c": 3,
+            "7a": 4,
+            "12b": 3,
+            "12c": 4,
+            "8": 2,
+            "10": 2,
+            "11": 2,
+            "9": 2,
+            "6": 2,
+            "5": 2,
+            "4": 1
+          },
+          "entries": 127
+        }
+      },
+      {
+        "item": "si.docx XML edit",
+        "ok": true,
+        "evidence": {
+          "edited": [
+            "si.p9.2",
+            "si.p9.3",
+            "si.p12.2",
+            "si.p14.2",
+            "si.p17.2",
+            "si.p17.4",
+            "si.t1.r3.c1.1",
+            "si.t1.r3.c2.1",
+            "si.p21.3",
+            "si.p24.3"
+          ]
+        }
+      },
+      {
+        "item": "si.docx readback",
+        "ok": true,
+        "evidence": {
+          "before": {
+            "2": 2,
+            "3": 3,
+            "1": 2,
+            "12a": 3,
+            "7a": 2,
+            "12b": 3,
+            "7b": 2,
+            "12c": 3,
+            "7c": 2,
+            "4": 3,
+            "5": 2,
+            "6": 2,
+            "8": 1,
+            "10": 1,
+            "11": 1,
+            "9": 1
+          },
+          "after": {
+            "2": 2,
+            "3": 3,
+            "1": 2,
+            "7a": 3,
+            "12a": 2,
+            "12b": 3,
+            "7b": 2,
+            "12c": 3,
+            "7c": 2,
+            "6": 3,
+            "5": 2,
+            "4": 2,
+            "8": 1,
+            "10": 1,
+            "11": 1,
+            "9": 1
+          },
+          "entries": 96
+        }
+      }
+    ],
+    "Standalone": [
+      {
+        "item": "scheme1.cdxml readback",
+        "ok": true,
+        "evidence": {
+          "byte_identical": true,
+          "caption_runs": [
+            [
+              [
+                "1",
+                1
+              ]
+            ],
+            [
+              [
+                "2",
+                1
+              ]
+            ],
+            [
+              [
+                "3",
+                1
+              ],
+              [
+                ", 87%",
+                0
+              ]
+            ],
+            [
+              [
+                "Pd(PPh3)4 (5 mol %), K2CO3 (2 equiv)",
+                0
+              ]
+            ],
+            [
+              [
+                "1,4-dioxane, 80 °C, 12 h",
+                0
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "COc1ccc(-c2ccccc2)cc1",
+              14,
+              15
+            ],
+            [
+              "COc1ccc(Br)cc1",
+              9,
+              9
+            ],
+            [
+              "OB(O)c1ccccc1",
+              9,
+              9
+            ]
+          ],
+          "components": [
+            "COc1ccc(-c2ccccc2)cc1",
+            "COc1ccc(Br)cc1",
+            "OB(O)c1ccccc1"
+          ],
+          "captions": 5
+        }
+      },
+      {
+        "item": "scheme2.cdxml XML edit",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "scheme2.cdxml readback",
+        "ok": true,
+        "evidence": {
+          "caption_runs": [
+            [
+              [
+                "12a",
+                1
+              ]
+            ],
+            [
+              [
+                "7b",
+                1
+              ]
+            ],
+            [
+              [
+                "7c",
+                1
+              ]
+            ],
+            [
+              [
+                "2",
+                1
+              ]
+            ],
+            [
+              [
+                "7a",
+                1
+              ],
+              [
+                ", 91%",
+                0
+              ]
+            ],
+            [
+              [
+                "12b",
+                1
+              ],
+              [
+                ", 78%",
+                0
+              ]
+            ],
+            [
+              [
+                "12c",
+                1
+              ],
+              [
+                ", 12%",
+                0
+              ]
+            ],
+            [
+              [
+                "conditions of Scheme 1, 12 h",
+                0
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "Cc1ccc(-c2ccccc2)cc1",
+              13,
+              14
+            ],
+            [
+              "Cc1ccc(Br)cc1",
+              8,
+              8
+            ],
+            [
+              "Fc1ccc(-c2ccccc2)cc1",
+              13,
+              14
+            ],
+            [
+              "Fc1ccc(Br)cc1",
+              8,
+              8
+            ],
+            [
+              "N#Cc1ccc(-c2ccccc2)cc1",
+              14,
+              15
+            ],
+            [
+              "N#Cc1ccc(Br)cc1",
+              9,
+              9
+            ],
+            [
+              "OB(O)c1ccccc1",
+              9,
+              9
+            ]
+          ],
+          "components": [
+            "Cc1ccc(-c2ccccc2)cc1",
+            "Cc1ccc(Br)cc1",
+            "Fc1ccc(-c2ccccc2)cc1",
+            "Fc1ccc(Br)cc1",
+            "N#Cc1ccc(-c2ccccc2)cc1",
+            "N#Cc1ccc(Br)cc1",
+            "OB(O)c1ccccc1"
+          ],
+          "captions": 8
+        }
+      },
+      {
+        "item": "scheme3.cdxml XML edit",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "scheme3.cdxml readback",
+        "ok": true,
+        "evidence": {
+          "caption_runs": [
+            [
+              [
+                "(S)-",
+                0
+              ],
+              [
+                "6",
+                1
+              ]
+            ],
+            [
+              [
+                "5",
+                1
+              ]
+            ],
+            [
+              [
+                "4",
+                1
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "C[C@H](O)c1ccccc1",
+              9,
+              9
+            ],
+            [
+              "C[N+](C)(C)Cc1ccccc1",
+              11,
+              11
+            ],
+            [
+              "[2H]C(=O)c1ccccc1",
+              9,
+              9
+            ],
+            [
+              "[Br-]",
+              1,
+              0
+            ]
+          ],
+          "components": [
+            "C[C@H](O)c1ccccc1",
+            "C[N+](C)(C)Cc1ccccc1",
+            "[2H]C(=O)c1ccccc1",
+            "[Br-]"
+          ],
+          "captions": 3
+        }
+      },
+      {
+        "item": "figure1.cdxml readback",
+        "ok": true,
+        "evidence": {
+          "byte_identical": true,
+          "caption_runs": [
+            [
+              [
+                "8",
+                1
+              ]
+            ],
+            [
+              [
+                "9",
+                1
+              ]
+            ],
+            [
+              [
+                "10",
+                1
+              ]
+            ],
+            [
+              [
+                "11",
+                1
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "CC1(C)OB(c2ccccc2)OC1(C)C",
+              15,
+              16
+            ],
+            [
+              "c1ccc(-c2ccccc2)cc1",
+              12,
+              13
+            ],
+            [
+              "c1ccc(-c2cccs2)cc1",
+              11,
+              12
+            ],
+            [
+              "c1ccc(-c2ccncc2)cc1",
+              12,
+              13
+            ]
+          ],
+          "components": [
+            "CC1(C)OB(c2ccccc2)OC1(C)C",
+            "c1ccc(-c2ccccc2)cc1",
+            "c1ccc(-c2cccs2)cc1",
+            "c1ccc(-c2ccncc2)cc1"
+          ],
+          "captions": 4
+        }
+      }
+    ],
+    "Stored": [
+      {
+        "item": "manuscript.docx embedded edits",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "M-E2 live edit",
+        "ok": true,
+        "evidence": {
+          "type": 1,
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 42932,
+            "after": false,
+            "caption_text_persisted": true
+          },
+          "prog_id": "ChemDraw_x64.Document.6.0",
+          "edits": [
+            {
+              "before": "7a",
+              "after": "12a",
+              "styles_before": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "styles_after": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "before": "12a, 91%",
+              "after": "7a, 91%",
+              "styles_before": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "styles_after": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  0
+                ]
+              ]
+            }
+          ],
+          "captions": [
+            "12a",
+            "12b, 78%",
+            "12c, 12%",
+            "2",
+            "7a, 91%",
+            "7b",
+            "7c",
+            "conditions of Scheme 1, 12 h"
+          ]
+        }
+      },
+      {
+        "item": "si.docx embedded edits",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "S-E1 live edit",
+        "ok": true,
+        "evidence": {
+          "type": 1,
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 23172,
+            "after": false,
+            "caption_text_persisted": true
+          },
+          "prog_id": "ChemDraw_x64.Document.6.0",
+          "edits": [
+            {
+              "before": "7a",
+              "after": "12a",
+              "styles_before": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "styles_after": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "before": "12a, 91%",
+              "after": "7a, 91%",
+              "styles_before": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "styles_after": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  0
+                ]
+              ]
+            }
+          ],
+          "captions": [
+            "12a",
+            "12b, 78%",
+            "12c, 12%",
+            "2",
+            "7a, 91%",
+            "7b",
+            "7c",
+            "conditions of Scheme 1, 12 h"
+          ]
+        }
+      },
+      {
+        "item": "S-E2 live edit",
+        "ok": true,
+        "evidence": {
+          "type": 1,
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 23172,
+            "after": false,
+            "caption_text_persisted": true
+          },
+          "prog_id": "ChemDraw_x64.Document.6.0",
+          "edits": [
+            {
+              "before": "(S)-4",
+              "after": "(S)-6",
+              "styles_before": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "styles_after": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  4,
+                  1
+                ]
+              ]
+            },
+            {
+              "before": "6",
+              "after": "4",
+              "styles_before": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "styles_after": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "captions": [
+            "(S)-6",
+            "4",
+            "5"
+          ]
+        }
+      },
+      {
+        "item": "M-E1 convert before",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1",
+          "cdxml_bytes": 10441,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "M-E1 convert after",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1",
+          "cdxml_bytes": 10441,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "M-E1 saved CDX",
+        "ok": true,
+        "evidence": {
+          "contents_byte_identical": true,
+          "caption_runs": [
+            [
+              [
+                "1",
+                1
+              ]
+            ],
+            [
+              [
+                "2",
+                1
+              ]
+            ],
+            [
+              [
+                "3",
+                1
+              ],
+              [
+                ", 87%",
+                0
+              ]
+            ],
+            [
+              [
+                "Pd(PPh3)4 (5 mol %), K2CO3 (2 equiv)",
+                0
+              ]
+            ],
+            [
+              [
+                "1,4-dioxane, 80 °C, 12 h",
+                0
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "COc1ccc(-c2ccccc2)cc1",
+              14,
+              15
+            ],
+            [
+              "COc1ccc(Br)cc1",
+              9,
+              9
+            ],
+            [
+              "OB(O)c1ccccc1",
+              9,
+              9
+            ]
+          ],
+          "components": [
+            "COc1ccc(-c2ccccc2)cc1",
+            "COc1ccc(Br)cc1",
+            "OB(O)c1ccccc1"
+          ],
+          "captions": 5
+        }
+      },
+      {
+        "item": "M-E2 convert before",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426",
+          "cdxml_bytes": 18566,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "M-E2 convert after",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "156ae6eb660b4db5b2dc14ed9aabdbd12506c8dfff6d16f68aea5a9166d251dd",
+          "cdxml_bytes": 18734,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "M-E2 saved CDX",
+        "ok": true,
+        "evidence": {
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 42932,
+            "after": false,
+            "caption_text_persisted": true
+          },
+          "contents_byte_identical": false,
+          "caption_runs": [
+            [
+              [
+                "12a",
+                1
+              ]
+            ],
+            [
+              [
+                "7b",
+                1
+              ]
+            ],
+            [
+              [
+                "7c",
+                1
+              ]
+            ],
+            [
+              [
+                "2",
+                1
+              ]
+            ],
+            [
+              [
+                "7a",
+                1
+              ],
+              [
+                ", 91%",
+                0
+              ]
+            ],
+            [
+              [
+                "12b",
+                1
+              ],
+              [
+                ", 78%",
+                0
+              ]
+            ],
+            [
+              [
+                "12c",
+                1
+              ],
+              [
+                ", 12%",
+                0
+              ]
+            ],
+            [
+              [
+                "conditions of Scheme 1, 12 h",
+                0
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "Cc1ccc(-c2ccccc2)cc1",
+              13,
+              14
+            ],
+            [
+              "Cc1ccc(Br)cc1",
+              8,
+              8
+            ],
+            [
+              "Fc1ccc(-c2ccccc2)cc1",
+              13,
+              14
+            ],
+            [
+              "Fc1ccc(Br)cc1",
+              8,
+              8
+            ],
+            [
+              "N#Cc1ccc(-c2ccccc2)cc1",
+              14,
+              15
+            ],
+            [
+              "N#Cc1ccc(Br)cc1",
+              9,
+              9
+            ],
+            [
+              "OB(O)c1ccccc1",
+              9,
+              9
+            ]
+          ],
+          "components": [
+            "Cc1ccc(-c2ccccc2)cc1",
+            "Cc1ccc(Br)cc1",
+            "Fc1ccc(-c2ccccc2)cc1",
+            "Fc1ccc(Br)cc1",
+            "N#Cc1ccc(-c2ccccc2)cc1",
+            "N#Cc1ccc(Br)cc1",
+            "OB(O)c1ccccc1"
+          ],
+          "captions": 8
+        }
+      },
+      {
+        "item": "M-E3 convert before",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c",
+          "cdxml_bytes": 11898,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "M-E3 convert after",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c",
+          "cdxml_bytes": 11898,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "M-E3 saved CDX",
+        "ok": true,
+        "evidence": {
+          "contents_byte_identical": true,
+          "caption_runs": [
+            [
+              [
+                "8",
+                1
+              ]
+            ],
+            [
+              [
+                "9",
+                1
+              ]
+            ],
+            [
+              [
+                "10",
+                1
+              ]
+            ],
+            [
+              [
+                "11",
+                1
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "CC1(C)OB(c2ccccc2)OC1(C)C",
+              15,
+              16
+            ],
+            [
+              "c1ccc(-c2ccccc2)cc1",
+              12,
+              13
+            ],
+            [
+              "c1ccc(-c2cccs2)cc1",
+              11,
+              12
+            ],
+            [
+              "c1ccc(-c2ccncc2)cc1",
+              12,
+              13
+            ]
+          ],
+          "components": [
+            "CC1(C)OB(c2ccccc2)OC1(C)C",
+            "c1ccc(-c2ccccc2)cc1",
+            "c1ccc(-c2cccs2)cc1",
+            "c1ccc(-c2ccncc2)cc1"
+          ],
+          "captions": 4
+        }
+      },
+      {
+        "item": "S-E1 convert before",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71",
+          "cdxml_bytes": 18566,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "S-E1 convert after",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "545b97716b87589e0c91796c803336992643e27fcb636a8c76c5e9b9e5d27b69",
+          "cdxml_bytes": 18734,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "S-E1 saved CDX",
+        "ok": true,
+        "evidence": {
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 23172,
+            "after": false,
+            "caption_text_persisted": true
+          },
+          "contents_byte_identical": false,
+          "caption_runs": [
+            [
+              [
+                "12a",
+                1
+              ]
+            ],
+            [
+              [
+                "7b",
+                1
+              ]
+            ],
+            [
+              [
+                "7c",
+                1
+              ]
+            ],
+            [
+              [
+                "2",
+                1
+              ]
+            ],
+            [
+              [
+                "7a",
+                1
+              ],
+              [
+                ", 91%",
+                0
+              ]
+            ],
+            [
+              [
+                "12b",
+                1
+              ],
+              [
+                ", 78%",
+                0
+              ]
+            ],
+            [
+              [
+                "12c",
+                1
+              ],
+              [
+                ", 12%",
+                0
+              ]
+            ],
+            [
+              [
+                "conditions of Scheme 1, 12 h",
+                0
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "Cc1ccc(-c2ccccc2)cc1",
+              13,
+              14
+            ],
+            [
+              "Cc1ccc(Br)cc1",
+              8,
+              8
+            ],
+            [
+              "Fc1ccc(-c2ccccc2)cc1",
+              13,
+              14
+            ],
+            [
+              "Fc1ccc(Br)cc1",
+              8,
+              8
+            ],
+            [
+              "N#Cc1ccc(-c2ccccc2)cc1",
+              14,
+              15
+            ],
+            [
+              "N#Cc1ccc(Br)cc1",
+              9,
+              9
+            ],
+            [
+              "OB(O)c1ccccc1",
+              9,
+              9
+            ]
+          ],
+          "components": [
+            "Cc1ccc(-c2ccccc2)cc1",
+            "Cc1ccc(Br)cc1",
+            "Fc1ccc(-c2ccccc2)cc1",
+            "Fc1ccc(Br)cc1",
+            "N#Cc1ccc(-c2ccccc2)cc1",
+            "N#Cc1ccc(Br)cc1",
+            "OB(O)c1ccccc1"
+          ],
+          "captions": 8
+        }
+      },
+      {
+        "item": "S-E2 convert before",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "c2e92bc844d3225efdb4a0110533c6a2c4837db05b4b2947920d0107fb98c157",
+          "cdxml_bytes": 8676,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "S-E2 convert after",
+        "ok": true,
+        "evidence": {
+          "contents_sha256": "d9786fa7b1a255159665d07e64928cf22080832ae0045757cca9c2affdad087e",
+          "cdxml_bytes": 8844,
+          "chemdraw": "ChemDraw 23.1.1.3"
+        }
+      },
+      {
+        "item": "S-E2 saved CDX",
+        "ok": true,
+        "evidence": {
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 23172,
+            "after": false,
+            "caption_text_persisted": true
+          },
+          "contents_byte_identical": false,
+          "caption_runs": [
+            [
+              [
+                "(S)-",
+                0
+              ],
+              [
+                "6",
+                1
+              ]
+            ],
+            [
+              [
+                "5",
+                1
+              ]
+            ],
+            [
+              [
+                "4",
+                1
+              ]
+            ]
+          ],
+          "graphs_smiles_atoms_bonds": [
+            [
+              "C[C@H](O)c1ccccc1",
+              9,
+              9
+            ],
+            [
+              "C[N+](C)(C)Cc1ccccc1",
+              11,
+              11
+            ],
+            [
+              "[2H]C(=O)c1ccccc1",
+              9,
+              9
+            ],
+            [
+              "[Br-]",
+              1,
+              0
+            ]
+          ],
+          "components": [
+            "C[C@H](O)c1ccccc1",
+            "C[N+](C)(C)Cc1ccccc1",
+            "[2H]C(=O)c1ccccc1",
+            "[Br-]"
+          ],
+          "captions": 3
+        }
+      }
+    ],
+    "Stereo": [
+      {
+        "item": "scheme3",
+        "ok": true,
+        "evidence": {
+          "before": {
+            "wedges": [
+              "WedgeBegin"
+            ],
+            "formal_ions": [
+              [
+                "35",
+                -1,
+                0
+              ],
+              [
+                "7",
+                1,
+                4
+              ]
+            ],
+            "deuterium_neighbours": [
+              [
+                "6"
+              ]
+            ]
+          },
+          "after": {
+            "wedges": [
+              "WedgeBegin"
+            ],
+            "formal_ions": [
+              [
+                "35",
+                -1,
+                0
+              ],
+              [
+                "7",
+                1,
+                4
+              ]
+            ],
+            "deuterium_neighbours": [
+              [
+                "6"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "item": "S-E2",
+        "ok": true,
+        "evidence": {
+          "before": {
+            "wedges": [
+              "WedgeBegin"
+            ],
+            "formal_ions": [
+              [
+                "35",
+                -1,
+                0
+              ],
+              [
+                "7",
+                1,
+                4
+              ]
+            ],
+            "deuterium_neighbours": [
+              [
+                "6"
+              ]
+            ]
+          },
+          "after": {
+            "wedges": [
+              "WedgeBegin"
+            ],
+            "formal_ions": [
+              [
+                "35",
+                -1,
+                0
+              ],
+              [
+                "7",
+                1,
+                4
+              ]
+            ],
+            "deuterium_neighbours": [
+              [
+                "6"
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "Editable": [
+      {
+        "item": "M-E1",
+        "ok": true,
+        "evidence": {
+          "processes_at_reopen": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          },
+          "type": 1,
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 28412,
+            "after": false
+          },
+          "prog_id": "ChemDraw_x64.Document.6.0",
+          "captions": [
+            "1",
+            "1,4-dioxane, 80 °C, 12 h",
+            "2",
+            "3, 87%",
+            "Pd(PPh3)4 (5 mol %), K2CO3 (2 equiv)"
+          ]
+        }
+      },
+      {
+        "item": "M-E2",
+        "ok": true,
+        "evidence": {
+          "processes_at_reopen": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          },
+          "type": 1,
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 47572,
+            "after": false
+          },
+          "prog_id": "ChemDraw_x64.Document.6.0",
+          "captions": [
+            "12a",
+            "12b, 78%",
+            "12c, 12%",
+            "2",
+            "7a, 91%",
+            "7b",
+            "7c",
+            "conditions of Scheme 1, 12 h"
+          ]
+        }
+      },
+      {
+        "item": "M-E3",
+        "ok": true,
+        "evidence": {
+          "processes_at_reopen": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          },
+          "type": 1,
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 38540,
+            "after": false
+          },
+          "prog_id": "ChemDraw_x64.Document.6.0",
+          "captions": [
+            "10",
+            "11",
+            "8",
+            "9"
+          ]
+        }
+      },
+      {
+        "item": "S-E1",
+        "ok": true,
+        "evidence": {
+          "processes_at_reopen": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          },
+          "type": 1,
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 8044,
+            "after": false
+          },
+          "prog_id": "ChemDraw_x64.Document.6.0",
+          "captions": [
+            "12a",
+            "12b, 78%",
+            "12c, 12%",
+            "2",
+            "7a, 91%",
+            "7b",
+            "7c",
+            "conditions of Scheme 1, 12 h"
+          ]
+        }
+      },
+      {
+        "item": "S-E2",
+        "ok": true,
+        "evidence": {
+          "processes_at_reopen": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          },
+          "type": 1,
+          "visibility": {
+            "hide_attempted": true,
+            "before": true,
+            "pid": 8792,
+            "after": false
+          },
+          "prog_id": "ChemDraw_x64.Document.6.0",
+          "captions": [
+            "(S)-6",
+            "4",
+            "5"
+          ]
+        }
+      }
+    ],
+    "Open": [
+      {
+        "item": "manuscript.docx",
+        "ok": true,
+        "evidence": {
+          "word_version": "16.0",
+          "word_build": "16.0.20625",
+          "open_and_repair": false
+        }
+      },
+      {
+        "item": "si.docx",
+        "ok": true,
+        "evidence": {
+          "word_version": "16.0",
+          "word_build": "16.0.20625",
+          "open_and_repair": false
+        }
+      }
+    ],
+    "Display": [
+      {
+        "item": "manuscript.docx storage before",
+        "ok": true,
+        "evidence": {
+          "emfs": {
+            "word/media/image1.emf": {
+              "bytes": 30768,
+              "sha256": "6d6573debdd278377a8f071a95a753226614c4bcd3a903942dc5f529759daccf"
+            },
+            "word/media/image2.emf": {
+              "bytes": 62992,
+              "sha256": "2ff1af1a9ca2e6e655b5dc5dd9c147e86ffe66b557cae18dd0eeedb8b5137bbb"
+            },
+            "word/media/image3.emf": {
+              "bytes": 37712,
+              "sha256": "cd86137f74f7a0b497003628a32604c14bac9435b00fe6eee2fbc32799b73904"
+            }
+          },
+          "storages": {
+            "word/embeddings/oleObject1.bin": {
+              "\u0001CompObj": {
+                "bytes": 126,
+                "sha256": "c4160f0d5806684784f597e05f785284f3d223b0d9e218d6e33a5375095478b9"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+              },
+              "\u0002OlePres000": {
+                "bytes": 48,
+                "sha256": "c301bc55c0637b2e808b9c54cf0fa197481f39b630dfdf536bfd679ffd12c081"
+              },
+              "CONTENTS": {
+                "bytes": 5128,
+                "sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1"
+              }
+            },
+            "word/embeddings/oleObject2.bin": {
+              "\u0001CompObj": {
+                "bytes": 137,
+                "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+              },
+              "\u0003EPRINT": {
+                "bytes": 62992,
+                "sha256": "bfdb7232a43cfe69208c6d8a68dee8ad4bbdd4a650caa2d390e72307f59ac039"
+              },
+              "\u0003ObjInfo": {
+                "bytes": 6,
+                "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+              },
+              "CONTENTS": {
+                "bytes": 9365,
+                "sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426"
+              }
+            },
+            "word/embeddings/oleObject3.bin": {
+              "\u0001CompObj": {
+                "bytes": 137,
+                "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+              },
+              "\u0003EPRINT": {
+                "bytes": 37712,
+                "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+              },
+              "\u0003ObjInfo": {
+                "bytes": 6,
+                "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+              },
+              "CONTENTS": {
+                "bytes": 5976,
+                "sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c"
+              }
+            }
+          },
+          "objects": {
+            "M-E1": {
+              "ole": "word/embeddings/oleObject1.bin",
+              "emf": "word/media/image1.emf",
+              "contents": {
+                "bytes": 5128,
+                "sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1"
+              },
+              "media": {
+                "bytes": 30768,
+                "sha256": "6d6573debdd278377a8f071a95a753226614c4bcd3a903942dc5f529759daccf"
+              },
+              "eprint": null
+            },
+            "M-E2": {
+              "ole": "word/embeddings/oleObject2.bin",
+              "emf": "word/media/image2.emf",
+              "contents": {
+                "bytes": 9365,
+                "sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426"
+              },
+              "media": {
+                "bytes": 62992,
+                "sha256": "2ff1af1a9ca2e6e655b5dc5dd9c147e86ffe66b557cae18dd0eeedb8b5137bbb"
+              },
+              "eprint": {
+                "bytes": 62992,
+                "sha256": "bfdb7232a43cfe69208c6d8a68dee8ad4bbdd4a650caa2d390e72307f59ac039"
+              }
+            },
+            "M-E3": {
+              "ole": "word/embeddings/oleObject3.bin",
+              "emf": "word/media/image3.emf",
+              "contents": {
+                "bytes": 5976,
+                "sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c"
+              },
+              "media": {
+                "bytes": 37712,
+                "sha256": "cd86137f74f7a0b497003628a32604c14bac9435b00fe6eee2fbc32799b73904"
+              },
+              "eprint": {
+                "bytes": 37712,
+                "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+              }
+            }
+          }
+        }
+      },
+      {
+        "item": "manuscript.docx storage after",
+        "ok": true,
+        "evidence": {
+          "emfs": {
+            "word/media/image1.emf": {
+              "bytes": 30768,
+              "sha256": "6d6573debdd278377a8f071a95a753226614c4bcd3a903942dc5f529759daccf"
+            },
+            "word/media/image2.emf": {
+              "bytes": 62976,
+              "sha256": "4f916e51c864785fe0d7bcf188868580b9de68eb924665193230bf05887a7720"
+            },
+            "word/media/image3.emf": {
+              "bytes": 37712,
+              "sha256": "cd86137f74f7a0b497003628a32604c14bac9435b00fe6eee2fbc32799b73904"
+            }
+          },
+          "storages": {
+            "word/embeddings/oleObject1.bin": {
+              "\u0001CompObj": {
+                "bytes": 126,
+                "sha256": "c4160f0d5806684784f597e05f785284f3d223b0d9e218d6e33a5375095478b9"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+              },
+              "\u0002OlePres000": {
+                "bytes": 48,
+                "sha256": "c301bc55c0637b2e808b9c54cf0fa197481f39b630dfdf536bfd679ffd12c081"
+              },
+              "CONTENTS": {
+                "bytes": 5128,
+                "sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1"
+              }
+            },
+            "word/embeddings/oleObject2.bin": {
+              "\u0001CompObj": {
+                "bytes": 137,
+                "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47"
+              },
+              "\u0003EPRINT": {
+                "bytes": 62976,
+                "sha256": "1da8d4e4cb0080a7e2a28de89fc86e58094f21c20f58c195d290b3a000e67cdf"
+              },
+              "\u0003ObjInfo": {
+                "bytes": 6,
+                "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+              },
+              "CONTENTS": {
+                "bytes": 9469,
+                "sha256": "156ae6eb660b4db5b2dc14ed9aabdbd12506c8dfff6d16f68aea5a9166d251dd"
+              }
+            },
+            "word/embeddings/oleObject3.bin": {
+              "\u0001CompObj": {
+                "bytes": 137,
+                "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+              },
+              "\u0003EPRINT": {
+                "bytes": 37712,
+                "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+              },
+              "\u0003ObjInfo": {
+                "bytes": 6,
+                "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+              },
+              "CONTENTS": {
+                "bytes": 5976,
+                "sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c"
+              }
+            }
+          },
+          "objects": {
+            "M-E1": {
+              "ole": "word/embeddings/oleObject1.bin",
+              "emf": "word/media/image1.emf",
+              "contents": {
+                "bytes": 5128,
+                "sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1"
+              },
+              "media": {
+                "bytes": 30768,
+                "sha256": "6d6573debdd278377a8f071a95a753226614c4bcd3a903942dc5f529759daccf"
+              },
+              "eprint": null
+            },
+            "M-E2": {
+              "ole": "word/embeddings/oleObject2.bin",
+              "emf": "word/media/image2.emf",
+              "contents": {
+                "bytes": 9469,
+                "sha256": "156ae6eb660b4db5b2dc14ed9aabdbd12506c8dfff6d16f68aea5a9166d251dd"
+              },
+              "media": {
+                "bytes": 62976,
+                "sha256": "4f916e51c864785fe0d7bcf188868580b9de68eb924665193230bf05887a7720"
+              },
+              "eprint": {
+                "bytes": 62976,
+                "sha256": "1da8d4e4cb0080a7e2a28de89fc86e58094f21c20f58c195d290b3a000e67cdf"
+              }
+            },
+            "M-E3": {
+              "ole": "word/embeddings/oleObject3.bin",
+              "emf": "word/media/image3.emf",
+              "contents": {
+                "bytes": 5976,
+                "sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c"
+              },
+              "media": {
+                "bytes": 37712,
+                "sha256": "cd86137f74f7a0b497003628a32604c14bac9435b00fe6eee2fbc32799b73904"
+              },
+              "eprint": {
+                "bytes": 37712,
+                "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+              }
+            }
+          }
+        }
+      },
+      {
+        "item": "si.docx storage before",
+        "ok": true,
+        "evidence": {
+          "emfs": {
+            "word/media/image1.emf": {
+              "bytes": 62816,
+              "sha256": "5f3e989323d23df775204678d7d4e326f9e321760152a42958e5c2667cddebbf"
+            },
+            "word/media/image2.emf": {
+              "bytes": 24844,
+              "sha256": "a61cd7e17da0842943159787d0b0f88b1fdf347d4cd498be202251abe4eba788"
+            }
+          },
+          "storages": {
+            "word/embeddings/oleObject1.bin": {
+              "\u0001CompObj": {
+                "bytes": 126,
+                "sha256": "c4160f0d5806684784f597e05f785284f3d223b0d9e218d6e33a5375095478b9"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+              },
+              "\u0002OlePres000": {
+                "bytes": 48,
+                "sha256": "c301bc55c0637b2e808b9c54cf0fa197481f39b630dfdf536bfd679ffd12c081"
+              },
+              "CONTENTS": {
+                "bytes": 9365,
+                "sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71"
+              }
+            },
+            "word/embeddings/oleObject2.bin": {
+              "\u0001CompObj": {
+                "bytes": 137,
+                "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+              },
+              "\u0003EPRINT": {
+                "bytes": 24844,
+                "sha256": "3b4e3c66bf70a11dbff28a8505e4a6c74bb7d25689de856ef2a5828219ba5416"
+              },
+              "\u0003ObjInfo": {
+                "bytes": 6,
+                "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+              },
+              "CONTENTS": {
+                "bytes": 4227,
+                "sha256": "c2e92bc844d3225efdb4a0110533c6a2c4837db05b4b2947920d0107fb98c157"
+              }
+            }
+          },
+          "objects": {
+            "S-E1": {
+              "ole": "word/embeddings/oleObject1.bin",
+              "emf": "word/media/image1.emf",
+              "contents": {
+                "bytes": 9365,
+                "sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71"
+              },
+              "media": {
+                "bytes": 62816,
+                "sha256": "5f3e989323d23df775204678d7d4e326f9e321760152a42958e5c2667cddebbf"
+              },
+              "eprint": null
+            },
+            "S-E2": {
+              "ole": "word/embeddings/oleObject2.bin",
+              "emf": "word/media/image2.emf",
+              "contents": {
+                "bytes": 4227,
+                "sha256": "c2e92bc844d3225efdb4a0110533c6a2c4837db05b4b2947920d0107fb98c157"
+              },
+              "media": {
+                "bytes": 24844,
+                "sha256": "a61cd7e17da0842943159787d0b0f88b1fdf347d4cd498be202251abe4eba788"
+              },
+              "eprint": {
+                "bytes": 24844,
+                "sha256": "3b4e3c66bf70a11dbff28a8505e4a6c74bb7d25689de856ef2a5828219ba5416"
+              }
+            }
+          }
+        }
+      },
+      {
+        "item": "si.docx storage after",
+        "ok": true,
+        "evidence": {
+          "emfs": {
+            "word/media/image1.emf": {
+              "bytes": 62972,
+              "sha256": "bd9cd7781439623112a40991d9f5cd0ae39c3cfa5784e29afbdbeccc86811291"
+            },
+            "word/media/image2.emf": {
+              "bytes": 24832,
+              "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+            }
+          },
+          "storages": {
+            "word/embeddings/oleObject1.bin": {
+              "\u0001CompObj": {
+                "bytes": 137,
+                "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+              },
+              "\u0002OlePres000": {
+                "bytes": 74316,
+                "sha256": "a8c4407ee5f310e163e9332d80054c6a959a1a2d06e27f5eeb5aa819c35f8f25"
+              },
+              "\u0003EPRINT": {
+                "bytes": 62972,
+                "sha256": "052ef4bc753626c97ef9b9343248a45ebfe3d99bcedb7a586f9b489dcec860ec"
+              },
+              "\u0003ObjInfo": {
+                "bytes": 6,
+                "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+              },
+              "CONTENTS": {
+                "bytes": 9457,
+                "sha256": "545b97716b87589e0c91796c803336992643e27fcb636a8c76c5e9b9e5d27b69"
+              }
+            },
+            "word/embeddings/oleObject2.bin": {
+              "\u0001CompObj": {
+                "bytes": 137,
+                "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+              },
+              "\u0001Ole": {
+                "bytes": 20,
+                "sha256": "b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47"
+              },
+              "\u0003EPRINT": {
+                "bytes": 24832,
+                "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+              },
+              "\u0003ObjInfo": {
+                "bytes": 6,
+                "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+              },
+              "CONTENTS": {
+                "bytes": 4323,
+                "sha256": "d9786fa7b1a255159665d07e64928cf22080832ae0045757cca9c2affdad087e"
+              }
+            }
+          },
+          "objects": {
+            "S-E1": {
+              "ole": "word/embeddings/oleObject1.bin",
+              "emf": "word/media/image1.emf",
+              "contents": {
+                "bytes": 9457,
+                "sha256": "545b97716b87589e0c91796c803336992643e27fcb636a8c76c5e9b9e5d27b69"
+              },
+              "media": {
+                "bytes": 62972,
+                "sha256": "bd9cd7781439623112a40991d9f5cd0ae39c3cfa5784e29afbdbeccc86811291"
+              },
+              "eprint": {
+                "bytes": 62972,
+                "sha256": "052ef4bc753626c97ef9b9343248a45ebfe3d99bcedb7a586f9b489dcec860ec"
+              }
+            },
+            "S-E2": {
+              "ole": "word/embeddings/oleObject2.bin",
+              "emf": "word/media/image2.emf",
+              "contents": {
+                "bytes": 4323,
+                "sha256": "d9786fa7b1a255159665d07e64928cf22080832ae0045757cca9c2affdad087e"
+              },
+              "media": {
+                "bytes": 24832,
+                "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+              },
+              "eprint": {
+                "bytes": 24832,
+                "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+              }
+            }
+          }
+        }
+      },
+      {
+        "item": "M-E1 cached pictures",
+        "ok": true,
+        "evidence": {
+          "contents_identical": true,
+          "media_rewritten": false,
+          "eprint_before": null,
+          "eprint_after": null,
+          "eprint_presence": "absent -> absent"
+        }
+      },
+      {
+        "item": "M-E1 EMF part text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "O",
+            "Br",
+            "OH",
+            "B",
+            "OH",
+            "O",
+            "1",
+            "2",
+            "3",
+            ", ",
+            "87%",
+            "Pd(PPh3)4 ",
+            "(5 ",
+            "mol ",
+            "%), ",
+            "K2CO3 ",
+            "(2 ",
+            "equiv)",
+            "1,4-dioxane, ",
+            "80 ",
+            "°C, ",
+            "12 ",
+            "h"
+          ]
+        }
+      },
+      {
+        "item": "M-E2 cached pictures",
+        "ok": true,
+        "evidence": {
+          "contents_identical": false,
+          "media_rewritten": true,
+          "eprint_before": {
+            "bytes": 62992,
+            "sha256": "bfdb7232a43cfe69208c6d8a68dee8ad4bbdd4a650caa2d390e72307f59ac039"
+          },
+          "eprint_after": {
+            "bytes": 62976,
+            "sha256": "1da8d4e4cb0080a7e2a28de89fc86e58094f21c20f58c195d290b3a000e67cdf"
+          },
+          "eprint_presence": "present -> present"
+        }
+      },
+      {
+        "item": "M-E2 EMF part text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "Br",
+            "F",
+            "Br",
+            "N",
+            "Br",
+            "OH",
+            "B",
+            "OH",
+            "F",
+            "N",
+            "12a",
+            "7b",
+            "7c",
+            "2",
+            "7a",
+            ", ",
+            "91%",
+            "12b",
+            ", ",
+            "78%",
+            "12c",
+            ", ",
+            "12%",
+            "conditions ",
+            "of ",
+            "Scheme ",
+            "1, ",
+            "12 ",
+            "h"
+          ]
+        }
+      },
+      {
+        "item": "M-E2 EPRINT stream text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "Br",
+            "F",
+            "Br",
+            "N",
+            "Br",
+            "OH",
+            "B",
+            "OH",
+            "F",
+            "N",
+            "12a",
+            "7b",
+            "7c",
+            "2",
+            "7a",
+            ", ",
+            "91%",
+            "12b",
+            ", ",
+            "78%",
+            "12c",
+            ", ",
+            "12%",
+            "conditions ",
+            "of ",
+            "Scheme ",
+            "1, ",
+            "12 ",
+            "h"
+          ]
+        }
+      },
+      {
+        "item": "M-E3 cached pictures",
+        "ok": true,
+        "evidence": {
+          "contents_identical": true,
+          "media_rewritten": false,
+          "eprint_before": {
+            "bytes": 37712,
+            "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+          },
+          "eprint_after": {
+            "bytes": 37712,
+            "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+          },
+          "eprint_presence": "present -> present"
+        }
+      },
+      {
+        "item": "M-E3 EMF part text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "O",
+            "B",
+            "O",
+            "N",
+            "S",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        }
+      },
+      {
+        "item": "M-E3 EPRINT stream text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "O",
+            "B",
+            "O",
+            "N",
+            "S",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        }
+      },
+      {
+        "item": "S-E1 cached pictures",
+        "ok": true,
+        "evidence": {
+          "contents_identical": false,
+          "media_rewritten": true,
+          "eprint_before": null,
+          "eprint_after": {
+            "bytes": 62972,
+            "sha256": "052ef4bc753626c97ef9b9343248a45ebfe3d99bcedb7a586f9b489dcec860ec"
+          },
+          "eprint_presence": "absent -> present"
+        }
+      },
+      {
+        "item": "S-E1 EMF part text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "Br",
+            "F",
+            "Br",
+            "N",
+            "Br",
+            "OH",
+            "B",
+            "OH",
+            "F",
+            "N",
+            "12a",
+            "7b",
+            "7c",
+            "2",
+            "7a",
+            ", ",
+            "91%",
+            "12b",
+            ", ",
+            "78%",
+            "12c",
+            ", ",
+            "12%",
+            "conditions ",
+            "of ",
+            "Scheme ",
+            "1, ",
+            "12 ",
+            "h"
+          ]
+        }
+      },
+      {
+        "item": "S-E1 EPRINT stream text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "Br",
+            "F",
+            "Br",
+            "N",
+            "Br",
+            "OH",
+            "B",
+            "OH",
+            "F",
+            "N",
+            "12a",
+            "7b",
+            "7c",
+            "2",
+            "7a",
+            ", ",
+            "91%",
+            "12b",
+            ", ",
+            "78%",
+            "12c",
+            ", ",
+            "12%",
+            "conditions ",
+            "of ",
+            "Scheme ",
+            "1, ",
+            "12 ",
+            "h"
+          ]
+        }
+      },
+      {
+        "item": "S-E2 cached pictures",
+        "ok": true,
+        "evidence": {
+          "contents_identical": false,
+          "media_rewritten": true,
+          "eprint_before": {
+            "bytes": 24844,
+            "sha256": "3b4e3c66bf70a11dbff28a8505e4a6c74bb7d25689de856ef2a5828219ba5416"
+          },
+          "eprint_after": {
+            "bytes": 24832,
+            "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+          },
+          "eprint_presence": "present -> present"
+        }
+      },
+      {
+        "item": "S-E2 EMF part text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "OH",
+            "N",
+            "+",
+            "Br",
+            "-",
+            "D",
+            "O",
+            "(S)-",
+            "6",
+            "5",
+            "4"
+          ]
+        }
+      },
+      {
+        "item": "S-E2 EPRINT stream text",
+        "ok": true,
+        "evidence": {
+          "drawn_text": [
+            "OH",
+            "N",
+            "+",
+            "Br",
+            "-",
+            "D",
+            "O",
+            "(S)-",
+            "6",
+            "5",
+            "4"
+          ]
+        }
+      },
+      {
+        "item": "manuscript.pdf export",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "si.pdf export",
+        "ok": true,
+        "evidence": {}
+      }
+    ],
+    "Integrity": [
+      {
+        "item": "originals before",
+        "ok": true,
+        "evidence": {
+          "sha256": {
+            "answer_key.json": "18bd1fd888e589dbfdd263d2398b39285e083d8f9a193675da0ad756c60d20d7",
+            "figure1.cdxml": "ae3043c6fa1a613e81f4dbb084376057b6d2ddbfe2202f27f3e5f57d0512f515",
+            "manifest.json": "504ca5965fbaf259736c4e786ec6aa8d0b3ec932f645532c535772922ffb046e",
+            "manuscript.docx": "6b58511162376f60e9a62e74a9ea659d9f4e8b9f8f5853b1fe73005f9b9e8eee",
+            "scheme1.cdxml": "0b85b569fb11a19472e287a3e3eb29278895e90689620673690d899da6dacbcc",
+            "scheme2.cdxml": "d48df77c697ef48f42883b962c036b08245d106f4521727c9ada3ed64335b9e6",
+            "scheme3.cdxml": "1a4f02f38b02f43352282b909ade82c72a38e0dd5ac45eca375b51ed2295286b",
+            "si.docx": "edf20b8036205184e7fabc29a46617293122453313f2e26191d828fd99800536",
+            "proof/figure1.png": "ee6a25451310ad949440cab7733103605487930c21a363585e48c562b35b2b8a",
+            "proof/manuscript.pdf": "bd0e23e23059acdb539496d0f8120ba3906c21257b502b4d45b4af2428be5ae4",
+            "proof/scheme1.png": "ac9fa22a530ab2e4528854431d0f0032a0ff740e5463f1732231cfbe85caff87",
+            "proof/scheme2.png": "4d681274f0cfef074b4044731f0b3e2acd990783f58e8c97ba6fb96577d03d4e",
+            "proof/scheme3.png": "71cbb72ea5ad94e51d80ceea134d96c2c78911e42981e1b2ada5511175b16c3d",
+            "proof/si.pdf": "6bf7c5be556689506e8b163135c1dc2eb90850f320d242ea09f6e7912a949ad7"
+          },
+          "spec_sha256": "02ff86ef29f57b3a71659ca3e4606460d5bb6bbb9f84f7b5ac04f9bcc5f6ad2c",
+          "build_spec_sha256": "02ff86ef29f57b3a71659ca3e4606460d5bb6bbb9f84f7b5ac04f9bcc5f6ad2c"
+        }
+      },
+      {
+        "item": "trial setup and completion",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "copy scheme1.cdxml",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "copy scheme2.cdxml",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "copy scheme3.cdxml",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "copy figure1.cdxml",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "copy manuscript.docx",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "copy si.docx",
+        "ok": true,
+        "evidence": {}
+      },
+      {
+        "item": "processes before PDF proofs",
+        "ok": true,
+        "evidence": {
+          "settled": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          }
+        }
+      },
+      {
+        "item": "originals after",
+        "ok": true,
+        "evidence": {
+          "sha256": {
+            "answer_key.json": "18bd1fd888e589dbfdd263d2398b39285e083d8f9a193675da0ad756c60d20d7",
+            "figure1.cdxml": "ae3043c6fa1a613e81f4dbb084376057b6d2ddbfe2202f27f3e5f57d0512f515",
+            "manifest.json": "504ca5965fbaf259736c4e786ec6aa8d0b3ec932f645532c535772922ffb046e",
+            "manuscript.docx": "6b58511162376f60e9a62e74a9ea659d9f4e8b9f8f5853b1fe73005f9b9e8eee",
+            "scheme1.cdxml": "0b85b569fb11a19472e287a3e3eb29278895e90689620673690d899da6dacbcc",
+            "scheme2.cdxml": "d48df77c697ef48f42883b962c036b08245d106f4521727c9ada3ed64335b9e6",
+            "scheme3.cdxml": "1a4f02f38b02f43352282b909ade82c72a38e0dd5ac45eca375b51ed2295286b",
+            "si.docx": "edf20b8036205184e7fabc29a46617293122453313f2e26191d828fd99800536",
+            "proof/figure1.png": "ee6a25451310ad949440cab7733103605487930c21a363585e48c562b35b2b8a",
+            "proof/manuscript.pdf": "bd0e23e23059acdb539496d0f8120ba3906c21257b502b4d45b4af2428be5ae4",
+            "proof/scheme1.png": "ac9fa22a530ab2e4528854431d0f0032a0ff740e5463f1732231cfbe85caff87",
+            "proof/scheme2.png": "4d681274f0cfef074b4044731f0b3e2acd990783f58e8c97ba6fb96577d03d4e",
+            "proof/scheme3.png": "71cbb72ea5ad94e51d80ceea134d96c2c78911e42981e1b2ada5511175b16c3d",
+            "proof/si.pdf": "6bf7c5be556689506e8b163135c1dc2eb90850f320d242ea09f6e7912a949ad7"
+          },
+          "spec_sha256": "02ff86ef29f57b3a71659ca3e4606460d5bb6bbb9f84f7b5ac04f9bcc5f6ad2c",
+          "build_spec_sha256": "02ff86ef29f57b3a71659ca3e4606460d5bb6bbb9f84f7b5ac04f9bcc5f6ad2c"
+        }
+      },
+      {
+        "item": "processes after",
+        "ok": true,
+        "evidence": {
+          "before": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          },
+          "observed": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          },
+          "settled": {
+            "Word": [],
+            "ChemDraw": [
+              30172
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "storage": {
+    "before": {
+      "manuscript.docx": {
+        "emfs": {
+          "word/media/image1.emf": {
+            "bytes": 30768,
+            "sha256": "6d6573debdd278377a8f071a95a753226614c4bcd3a903942dc5f529759daccf"
+          },
+          "word/media/image2.emf": {
+            "bytes": 62992,
+            "sha256": "2ff1af1a9ca2e6e655b5dc5dd9c147e86ffe66b557cae18dd0eeedb8b5137bbb"
+          },
+          "word/media/image3.emf": {
+            "bytes": 37712,
+            "sha256": "cd86137f74f7a0b497003628a32604c14bac9435b00fe6eee2fbc32799b73904"
+          }
+        },
+        "storages": {
+          "word/embeddings/oleObject1.bin": {
+            "\u0001CompObj": {
+              "bytes": 126,
+              "sha256": "c4160f0d5806684784f597e05f785284f3d223b0d9e218d6e33a5375095478b9"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+            },
+            "\u0002OlePres000": {
+              "bytes": 48,
+              "sha256": "c301bc55c0637b2e808b9c54cf0fa197481f39b630dfdf536bfd679ffd12c081"
+            },
+            "CONTENTS": {
+              "bytes": 5128,
+              "sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1"
+            }
+          },
+          "word/embeddings/oleObject2.bin": {
+            "\u0001CompObj": {
+              "bytes": 137,
+              "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+            },
+            "\u0003EPRINT": {
+              "bytes": 62992,
+              "sha256": "bfdb7232a43cfe69208c6d8a68dee8ad4bbdd4a650caa2d390e72307f59ac039"
+            },
+            "\u0003ObjInfo": {
+              "bytes": 6,
+              "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+            },
+            "CONTENTS": {
+              "bytes": 9365,
+              "sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426"
+            }
+          },
+          "word/embeddings/oleObject3.bin": {
+            "\u0001CompObj": {
+              "bytes": 137,
+              "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+            },
+            "\u0003EPRINT": {
+              "bytes": 37712,
+              "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+            },
+            "\u0003ObjInfo": {
+              "bytes": 6,
+              "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+            },
+            "CONTENTS": {
+              "bytes": 5976,
+              "sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c"
+            }
+          }
+        },
+        "objects": {
+          "M-E1": {
+            "ole": "word/embeddings/oleObject1.bin",
+            "emf": "word/media/image1.emf",
+            "contents": {
+              "bytes": 5128,
+              "sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1"
+            },
+            "media": {
+              "bytes": 30768,
+              "sha256": "6d6573debdd278377a8f071a95a753226614c4bcd3a903942dc5f529759daccf"
+            },
+            "eprint": null
+          },
+          "M-E2": {
+            "ole": "word/embeddings/oleObject2.bin",
+            "emf": "word/media/image2.emf",
+            "contents": {
+              "bytes": 9365,
+              "sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426"
+            },
+            "media": {
+              "bytes": 62992,
+              "sha256": "2ff1af1a9ca2e6e655b5dc5dd9c147e86ffe66b557cae18dd0eeedb8b5137bbb"
+            },
+            "eprint": {
+              "bytes": 62992,
+              "sha256": "bfdb7232a43cfe69208c6d8a68dee8ad4bbdd4a650caa2d390e72307f59ac039"
+            }
+          },
+          "M-E3": {
+            "ole": "word/embeddings/oleObject3.bin",
+            "emf": "word/media/image3.emf",
+            "contents": {
+              "bytes": 5976,
+              "sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c"
+            },
+            "media": {
+              "bytes": 37712,
+              "sha256": "cd86137f74f7a0b497003628a32604c14bac9435b00fe6eee2fbc32799b73904"
+            },
+            "eprint": {
+              "bytes": 37712,
+              "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+            }
+          }
+        }
+      },
+      "si.docx": {
+        "emfs": {
+          "word/media/image1.emf": {
+            "bytes": 62816,
+            "sha256": "5f3e989323d23df775204678d7d4e326f9e321760152a42958e5c2667cddebbf"
+          },
+          "word/media/image2.emf": {
+            "bytes": 24844,
+            "sha256": "a61cd7e17da0842943159787d0b0f88b1fdf347d4cd498be202251abe4eba788"
+          }
+        },
+        "storages": {
+          "word/embeddings/oleObject1.bin": {
+            "\u0001CompObj": {
+              "bytes": 126,
+              "sha256": "c4160f0d5806684784f597e05f785284f3d223b0d9e218d6e33a5375095478b9"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+            },
+            "\u0002OlePres000": {
+              "bytes": 48,
+              "sha256": "c301bc55c0637b2e808b9c54cf0fa197481f39b630dfdf536bfd679ffd12c081"
+            },
+            "CONTENTS": {
+              "bytes": 9365,
+              "sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71"
+            }
+          },
+          "word/embeddings/oleObject2.bin": {
+            "\u0001CompObj": {
+              "bytes": 137,
+              "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+            },
+            "\u0003EPRINT": {
+              "bytes": 24844,
+              "sha256": "3b4e3c66bf70a11dbff28a8505e4a6c74bb7d25689de856ef2a5828219ba5416"
+            },
+            "\u0003ObjInfo": {
+              "bytes": 6,
+              "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+            },
+            "CONTENTS": {
+              "bytes": 4227,
+              "sha256": "c2e92bc844d3225efdb4a0110533c6a2c4837db05b4b2947920d0107fb98c157"
+            }
+          }
+        },
+        "objects": {
+          "S-E1": {
+            "ole": "word/embeddings/oleObject1.bin",
+            "emf": "word/media/image1.emf",
+            "contents": {
+              "bytes": 9365,
+              "sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71"
+            },
+            "media": {
+              "bytes": 62816,
+              "sha256": "5f3e989323d23df775204678d7d4e326f9e321760152a42958e5c2667cddebbf"
+            },
+            "eprint": null
+          },
+          "S-E2": {
+            "ole": "word/embeddings/oleObject2.bin",
+            "emf": "word/media/image2.emf",
+            "contents": {
+              "bytes": 4227,
+              "sha256": "c2e92bc844d3225efdb4a0110533c6a2c4837db05b4b2947920d0107fb98c157"
+            },
+            "media": {
+              "bytes": 24844,
+              "sha256": "a61cd7e17da0842943159787d0b0f88b1fdf347d4cd498be202251abe4eba788"
+            },
+            "eprint": {
+              "bytes": 24844,
+              "sha256": "3b4e3c66bf70a11dbff28a8505e4a6c74bb7d25689de856ef2a5828219ba5416"
+            }
+          }
+        }
+      }
+    },
+    "after": {
+      "manuscript.docx": {
+        "emfs": {
+          "word/media/image1.emf": {
+            "bytes": 30768,
+            "sha256": "6d6573debdd278377a8f071a95a753226614c4bcd3a903942dc5f529759daccf"
+          },
+          "word/media/image2.emf": {
+            "bytes": 62976,
+            "sha256": "4f916e51c864785fe0d7bcf188868580b9de68eb924665193230bf05887a7720"
+          },
+          "word/media/image3.emf": {
+            "bytes": 37712,
+            "sha256": "cd86137f74f7a0b497003628a32604c14bac9435b00fe6eee2fbc32799b73904"
+          }
+        },
+        "storages": {
+          "word/embeddings/oleObject1.bin": {
+            "\u0001CompObj": {
+              "bytes": 126,
+              "sha256": "c4160f0d5806684784f597e05f785284f3d223b0d9e218d6e33a5375095478b9"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+            },
+            "\u0002OlePres000": {
+              "bytes": 48,
+              "sha256": "c301bc55c0637b2e808b9c54cf0fa197481f39b630dfdf536bfd679ffd12c081"
+            },
+            "CONTENTS": {
+              "bytes": 5128,
+              "sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1"
+            }
+          },
+          "word/embeddings/oleObject2.bin": {
+            "\u0001CompObj": {
+              "bytes": 137,
+              "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47"
+            },
+            "\u0003EPRINT": {
+              "bytes": 62976,
+              "sha256": "1da8d4e4cb0080a7e2a28de89fc86e58094f21c20f58c195d290b3a000e67cdf"
+            },
+            "\u0003ObjInfo": {
+              "bytes": 6,
+              "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+            },
+            "CONTENTS": {
+              "bytes": 9469,
+              "sha256": "156ae6eb660b4db5b2dc14ed9aabdbd12506c8dfff6d16f68aea5a9166d251dd"
+            }
+          },
+          "word/embeddings/oleObject3.bin": {
+            "\u0001CompObj": {
+              "bytes": 137,
+              "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+            },
+            "\u0003EPRINT": {
+              "bytes": 37712,
+              "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+            },
+            "\u0003ObjInfo": {
+              "bytes": 6,
+              "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+            },
+            "CONTENTS": {
+              "bytes": 5976,
+              "sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c"
+            }
+          }
+        },
+        "objects": {
+          "M-E1": {
+            "ole": "word/embeddings/oleObject1.bin",
+            "emf": "word/media/image1.emf",
+            "contents": {
+              "bytes": 5128,
+              "sha256": "313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1"
+            },
+            "media": {
+              "bytes": 30768,
+              "sha256": "6d6573debdd278377a8f071a95a753226614c4bcd3a903942dc5f529759daccf"
+            },
+            "eprint": null
+          },
+          "M-E2": {
+            "ole": "word/embeddings/oleObject2.bin",
+            "emf": "word/media/image2.emf",
+            "contents": {
+              "bytes": 9469,
+              "sha256": "156ae6eb660b4db5b2dc14ed9aabdbd12506c8dfff6d16f68aea5a9166d251dd"
+            },
+            "media": {
+              "bytes": 62976,
+              "sha256": "4f916e51c864785fe0d7bcf188868580b9de68eb924665193230bf05887a7720"
+            },
+            "eprint": {
+              "bytes": 62976,
+              "sha256": "1da8d4e4cb0080a7e2a28de89fc86e58094f21c20f58c195d290b3a000e67cdf"
+            }
+          },
+          "M-E3": {
+            "ole": "word/embeddings/oleObject3.bin",
+            "emf": "word/media/image3.emf",
+            "contents": {
+              "bytes": 5976,
+              "sha256": "0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c"
+            },
+            "media": {
+              "bytes": 37712,
+              "sha256": "cd86137f74f7a0b497003628a32604c14bac9435b00fe6eee2fbc32799b73904"
+            },
+            "eprint": {
+              "bytes": 37712,
+              "sha256": "a3641bf6c6a8e0c9e44a6d6e93abce570d865a320be46bc35a0e3db45c9cf8f7"
+            }
+          }
+        }
+      },
+      "si.docx": {
+        "emfs": {
+          "word/media/image1.emf": {
+            "bytes": 62972,
+            "sha256": "bd9cd7781439623112a40991d9f5cd0ae39c3cfa5784e29afbdbeccc86811291"
+          },
+          "word/media/image2.emf": {
+            "bytes": 24832,
+            "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+          }
+        },
+        "storages": {
+          "word/embeddings/oleObject1.bin": {
+            "\u0001CompObj": {
+              "bytes": 137,
+              "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "c36c8a4b7dee703b9ce6e288032033b718feef01ca283cfaa4332a8334b2adf3"
+            },
+            "\u0002OlePres000": {
+              "bytes": 74316,
+              "sha256": "a8c4407ee5f310e163e9332d80054c6a959a1a2d06e27f5eeb5aa819c35f8f25"
+            },
+            "\u0003EPRINT": {
+              "bytes": 62972,
+              "sha256": "052ef4bc753626c97ef9b9343248a45ebfe3d99bcedb7a586f9b489dcec860ec"
+            },
+            "\u0003ObjInfo": {
+              "bytes": 6,
+              "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+            },
+            "CONTENTS": {
+              "bytes": 9457,
+              "sha256": "545b97716b87589e0c91796c803336992643e27fcb636a8c76c5e9b9e5d27b69"
+            }
+          },
+          "word/embeddings/oleObject2.bin": {
+            "\u0001CompObj": {
+              "bytes": 137,
+              "sha256": "0340c86a53a6b52fe9286c16cda7483e29ec9e3c9f6f1b93e5a816f40328c62b"
+            },
+            "\u0001Ole": {
+              "bytes": 20,
+              "sha256": "b2162bc27b0f5b3a55a79fb5e0763e0321dc8de86ad59054d6aafc4b01eaad47"
+            },
+            "\u0003EPRINT": {
+              "bytes": 24832,
+              "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+            },
+            "\u0003ObjInfo": {
+              "bytes": 6,
+              "sha256": "7c558e3ee7a7960cdee9ace5fcb946ef66b9b473701278d88074f0e55f654976"
+            },
+            "CONTENTS": {
+              "bytes": 4323,
+              "sha256": "d9786fa7b1a255159665d07e64928cf22080832ae0045757cca9c2affdad087e"
+            }
+          }
+        },
+        "objects": {
+          "S-E1": {
+            "ole": "word/embeddings/oleObject1.bin",
+            "emf": "word/media/image1.emf",
+            "contents": {
+              "bytes": 9457,
+              "sha256": "545b97716b87589e0c91796c803336992643e27fcb636a8c76c5e9b9e5d27b69"
+            },
+            "media": {
+              "bytes": 62972,
+              "sha256": "bd9cd7781439623112a40991d9f5cd0ae39c3cfa5784e29afbdbeccc86811291"
+            },
+            "eprint": {
+              "bytes": 62972,
+              "sha256": "052ef4bc753626c97ef9b9343248a45ebfe3d99bcedb7a586f9b489dcec860ec"
+            }
+          },
+          "S-E2": {
+            "ole": "word/embeddings/oleObject2.bin",
+            "emf": "word/media/image2.emf",
+            "contents": {
+              "bytes": 4323,
+              "sha256": "d9786fa7b1a255159665d07e64928cf22080832ae0045757cca9c2affdad087e"
+            },
+            "media": {
+              "bytes": 24832,
+              "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+            },
+            "eprint": {
+              "bytes": 24832,
+              "sha256": "69f089989521994ba7d912432fec853bf841a8d02337d7327ee33613ca8e57ae"
+            }
+          }
+        }
+      }
+    }
+  },
+  "visibility": {
+    "M-E2": {
+      "hide_attempted": true,
+      "before": true,
+      "pid": 42932,
+      "after": false,
+      "caption_text_persisted": true
+    },
+    "S-E1": {
+      "hide_attempted": true,
+      "before": true,
+      "pid": 23172,
+      "after": false,
+      "caption_text_persisted": true
+    },
+    "S-E2": {
+      "hide_attempted": true,
+      "before": true,
+      "pid": 23172,
+      "after": false,
+      "caption_text_persisted": true
+    }
+  },
+  "processes_before": {
+    "Word": [],
+    "ChemDraw": [
+      30172
+    ]
+  },
+  "fixture_versions": {
+    "ChemDraw": "ChemDraw 23.1.1.3",
+    "Word": {
+      "version": "16.0",
+      "build": "16.0.20625"
+    }
+  },
+  "mapping": {
+    "7a": "12a",
+    "12a": "7a",
+    "4": "6",
+    "6": "4"
+  },
+  "ranges_not_handled_in_M1": [
+    {
+      "id": "manuscript.p3.1",
+      "text": "7a–c"
+    },
+    {
+      "id": "manuscript.p3.3",
+      "text": "12a–c"
+    },
+    {
+      "id": "manuscript.p5.3",
+      "text": "7a–c"
+    },
+    {
+      "id": "manuscript.p13.2",
+      "text": "7a–c"
+    },
+    {
+      "id": "manuscript.p13.3",
+      "text": "12a–c"
+    },
+    {
+      "id": "manuscript.p20.1",
+      "text": "7a–c"
+    },
+    {
+      "id": "manuscript.p20.2",
+      "text": "12a–c"
+    },
+    {
+      "id": "si.p6.2",
+      "text": "7a–c"
+    },
+    {
+      "id": "si.p6.3",
+      "text": "12a–c"
+    }
+  ],
+  "status": {
+    "Text": true,
+    "Standalone": true,
+    "Stored": true,
+    "Stereo": true,
+    "Editable": true,
+    "Open": true,
+    "Display": true,
+    "Integrity": true
+  },
+  "passed": true
+}

@@ -1,0 +1,16 @@
+# Python 3.12, Windows. Pinned on 2026-12-02.
+#
+# The ChemDraw/Office layer is the MIT-licensed cdxml-toolkit-community 0.7.0a3
+# (https://github.com/ZiChenWang114514/chemdraw-skill, subdirectory toolkit,
+# commit 74994841cab5921f3a6fd059e27da236c0976a02). Install it first, from a checkout:
+#   pip install "<checkout>/toolkit[office,windows,analysis]"
+# It brings lxml, rdkit, Pillow, PyYAML, pywin32, python-docx, olefile and PyMuPDF.
+lxml==6.2.1
+olefile==0.47
+pillow==13.0.0
+pymupdf==2.2
+pytest==9.2.0
+python-docx==1.2.0
+pywin32==312
+PyYAML==6.0.4
+rdkit==2026.9.3

@@ -1,0 +1,132 @@
+before: Word [], ChemDraw [30172]
+
+$ renumber.py scan C:\renumbering\records\scratch\m4_native --cdx-cache C:\renumbering\fixtures\pack_a\build\cdx_cache
+figure1.cdxml: 4 reference, 0 protected, 0 uncertain
+manuscript.docx: 68 reference, 62 protected, 1 uncertain
+scheme1.cdxml: 3 reference, 5 protected, 0 uncertain
+scheme2.cdxml: 7 reference, 1 protected, 0 uncertain
+scheme3.cdxml: 3 reference, 0 protected, 0 uncertain
+si.docx: 44 reference, 28 protected, 1 uncertain
+0 items; C:\renumbering\records\scratch\m4_native\.renumber\manifest.json; C:\renumbering\records\scratch\m4_native\.renumber\occurrences.json
+[exit 0]
+
+ok    scan
+
+$ renumber.py decide --where class=uncertain,label=9 --as edit --by author --yes --reason fixture statement: both plain 9s refer to compound 9 --workspace C:\renumbering\records\scratch\m4_native\.renumber
+Selected 2: o0128, o0202
+Decisions changed: 2
+[exit 0]
+
+ok    decide
+
+$ renumber.py map --swap 7 12 --workspace C:\renumbering\records\scratch\m4_native\.renumber
+old -> new
+7a -> 12a
+7b -> 12b
+7c -> 12c
+12a -> 7a
+12b -> 7b
+12c -> 7c
+[exit 0]
+
+ok    map
+
+$ renumber.py preview --workspace C:\renumbering\records\scratch\m4_native\.renumber
+Preview: 63 edits, 0 unresolved, 0 manual.
+C:\renumbering\records\scratch\m4_native\.renumber\preview.html
+[exit 0]
+
+ok    preview: 63 edits, nothing unresolved
+
+$ renumber.py approve --by Test Author (fixture) --statement Fixture approval for the M4 run: swap series 7 and 12. --workspace C:\renumbering\records\scratch\m4_native\.renumber
+Approved plan 21fa527dfa5619f3b7881febdb5c2f5a1a7ccc6a5ee1d6b38ba77f587da6cc6d by Test Author (fixture).
+[exit 0]
+
+ok    approve
+
+$ renumber.py apply --workspace C:\renumbering\records\scratch\m4_native\.renumber
+Applied to C:\renumbering\records\scratch\m4_native\renumbered-21fa527d. Run verify to check this revision.
+[exit 0]
+
+ok    apply
+
+$ renumber.py verify --workspace C:\renumbering\records\scratch\m4_native\.renumber
+C:\renumbering\records\scratch\m4_native\renumbered-21fa527d: complete
+V1 sources: passed
+V2 set: passed
+V3 text: passed
+V4 format: passed
+V5 fields and changes: passed
+V6 objects: passed
+V7 drawings: passed
+V8 pictures: passed
+V9 opens: passed
+V10 layout: passed
+V11 leftovers: passed
+[exit 0]
+
+ok    verify: complete, all eleven checks passed
+
+$ renumber.py apply --workspace C:\renumbering\records\scratch\m4_native\.renumber
+already applied: C:\renumbering\records\scratch\m4_native\renumbered-21fa527d. Run verify to check this revision.
+[exit 0]
+
+ok    second apply says already applied
+
+        sha256 ec98993920d2aacf
+
+RESULT: PASS
+
+ok    independent checker on the revision: PASS
+
+ok    independent checker on the unchanged sources: FAIL (control)
+
+ok    source files unchanged
+
+ok    proof PDFs written
+
+object 2: word/media/image2.emf replaced with the original document's preview
+ok    stale preview seeded in one object
+
+$ renumber.py verify --workspace C:\renumbering\records\scratch\m4_native\.renumber
+C:\renumbering\records\scratch\m4_native\renumbered-21fa527d: not complete
+V1 sources: passed
+V2 set: passed
+V3 text: passed
+V4 format: passed
+V5 fields and changes: passed
+V6 objects: passed
+V7 drawings: passed
+V8 pictures: failed
+  manuscript.docx, inline object 2, preview: expected rendered text 'BrFBrNBrOHBOHFN12a12b12c27a,91%7b,78%7c,12%conditionsofScheme1,12h', found 'BrFBrNBrOHBOHFN7a7b7c212a,91%12b,78%12c,12%conditionsofScheme1,12h'
+V9 opens: passed
+V10 layout: passed
+V11 leftovers: passed
+[exit 2]
+
+ok    stale preview: verify stops, V8 failed and names manuscript.docx
+
+ok    stale preview: no completion register
+
+$ renumber.py verify --workspace C:\renumbering\records\scratch\m4_native\.renumber
+C:\renumbering\records\scratch\m4_native\renumbered-21fa527d: complete
+V1 sources: passed
+V2 set: passed
+V3 text: passed
+V4 format: passed
+V5 fields and changes: passed
+V6 objects: passed
+V7 drawings: passed
+V8 pictures: passed
+V9 opens: passed
+V10 layout: passed
+V11 leftovers: passed
+[exit 0]
+
+ok    after restoring the file: complete again
+
+after: Word [], ChemDraw [30172]
+
+ok    no Word or ChemDraw process left behind
+
+RESULT: PASS (17 checks)

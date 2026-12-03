@@ -1,0 +1,274 @@
+{
+ "missing": [],
+ "wrong_class": [],
+ "wrong_members": [],
+ "wrong_expectation": [],
+ "protected_as_reference": [],
+ "unkeyed_reference": [],
+ "items_missing": [],
+ "items_unexpected": [],
+ "uncertain": [
+  {
+   "key_id": "manuscript.p6.12",
+   "file": "manuscript.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "We found that inexpensive 1,10-phenanthroline (phen) allows the loading to be lo"
+  },
+  {
+   "key_id": "manuscript.p10.36",
+   "file": "manuscript.docx",
+   "text": "3a",
+   "rule": "U2",
+   "expected": false,
+   "context": "Optimization. We began with the reaction of 1a (1.0 mmol) and 2 (1.05 equiv) (Ta"
+  },
+  {
+   "key_id": "manuscript.p17.6",
+   "file": "manuscript.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "Table 2. Reactions of azide 1a with alkynes 2, 5a–c and 7, and of azide (S)-10.a"
+  },
+  {
+   "key_id": "manuscript.t2.r7.c2.1",
+   "file": "manuscript.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-10"
+  },
+  {
+   "key_id": "manuscript.t2.r7.c5.1",
+   "file": "manuscript.docx",
+   "text": "11",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-11"
+  },
+  {
+   "key_id": "manuscript.p20.6",
+   "file": "manuscript.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "Methylation of 3a with MeI (3 equiv) in MeCN at 80 °C gave triazolium iodide 9 i"
+  },
+  {
+   "key_id": "manuscript.p20.9",
+   "file": "manuscript.docx",
+   "text": "11",
+   "rule": "U3",
+   "expected": false,
+   "context": "Methylation of 3a with MeI (3 equiv) in MeCN at 80 °C gave triazolium iodide 9 i"
+  },
+  {
+   "key_id": "manuscript.p22.4",
+   "file": "manuscript.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "Figure 1. (a) Deuterium labeling with alkyne 7. (b) Triazolium salt 9 and chiral"
+  },
+  {
+   "key_id": "manuscript.p22.5",
+   "file": "manuscript.docx",
+   "text": "11",
+   "rule": "U3",
+   "expected": false,
+   "context": "Figure 1. (a) Deuterium labeling with alkyne 7. (b) Triazolium salt 9 and chiral"
+  },
+  {
+   "key_id": "si.p6.1",
+   "file": "si.docx",
+   "text": "1a-c",
+   "rule": "U2",
+   "expected": false,
+   "context": "Synthesis of Azides 1a-c and 10"
+  },
+  {
+   "key_id": "si.p6.2",
+   "file": "si.docx",
+   "text": "10",
+   "rule": "U2",
+   "expected": false,
+   "context": "Synthesis of Azides 1a-c and 10"
+  },
+  {
+   "key_id": "si.p10.2",
+   "file": "si.docx",
+   "text": "1c",
+   "rule": "U2",
+   "expected": false,
+   "context": "1-(Azidomethyl)-4-methoxybenzene (1c). From 4-methoxybenzyl chloride (0.68 mL, 5"
+  },
+  {
+   "key_id": "si.p11.2",
+   "file": "si.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-(1-Azidoethyl)benzene [(S)-10].3 DBU (1,8-diazabicyclo[5.4.0]undec-7-ene, 0."
+  },
+  {
+   "key_id": "si.p11.16",
+   "file": "si.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-(1-Azidoethyl)benzene [(S)-10].3 DBU (1,8-diazabicyclo[5.4.0]undec-7-ene, 0."
+  },
+  {
+   "key_id": "si.p11.25",
+   "file": "si.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-(1-Azidoethyl)benzene [(S)-10].3 DBU (1,8-diazabicyclo[5.4.0]undec-7-ene, 0."
+  },
+  {
+   "key_id": "si.p12.1",
+   "file": "si.docx",
+   "text": "3a–c",
+   "rule": "U2",
+   "expected": false,
+   "context": "Synthesis of Triazoles 3a–c and 6a–c"
+  },
+  {
+   "key_id": "si.p12.2",
+   "file": "si.docx",
+   "text": "6a–c",
+   "rule": "U2",
+   "expected": false,
+   "context": "Synthesis of Triazoles 3a–c and 6a–c"
+  },
+  {
+   "key_id": "si.t1.r8.c1.1",
+   "file": "si.docx",
+   "text": "8",
+   "rule": "U2",
+   "expected": false,
+   "context": "8"
+  },
+  {
+   "key_id": "si.t1.r9.c1.1",
+   "file": "si.docx",
+   "text": "11",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-11"
+  },
+  {
+   "key_id": "si.t1.r9.c2.1",
+   "file": "si.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-10"
+  },
+  {
+   "key_id": "si.p20.17",
+   "file": "si.docx",
+   "text": "4",
+   "rule": "U2",
+   "expected": false,
+   "context": "1-Benzyl-5-phenyl-1H-1,2,3-triazole (4). Azide 1a (266 mg, 2.0 mmol) and 2 (0.23"
+  },
+  {
+   "key_id": "si.p24.1",
+   "file": "si.docx",
+   "text": "7",
+   "rule": "U2",
+   "expected": false,
+   "context": "Deuterium Labeling: Compounds 7 and 8"
+  },
+  {
+   "key_id": "si.p24.2",
+   "file": "si.docx",
+   "text": "8",
+   "rule": "U2",
+   "expected": false,
+   "context": "Deuterium Labeling: Compounds 7 and 8"
+  },
+  {
+   "key_id": "si.p30.2",
+   "file": "si.docx",
+   "text": "11",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-4-Phenyl-1-(1-phenylethyl)-1H-1,2,3-triazole [(S)-11]. From (S)-10 (147 mg, "
+  },
+  {
+   "key_id": "si.p30.3",
+   "file": "si.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-4-Phenyl-1-(1-phenylethyl)-1H-1,2,3-triazole [(S)-11]. From (S)-10 (147 mg, "
+  },
+  {
+   "key_id": "si.p30.33",
+   "file": "si.docx",
+   "text": "11",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-4-Phenyl-1-(1-phenylethyl)-1H-1,2,3-triazole [(S)-11]. From (S)-10 (147 mg, "
+  },
+  {
+   "key_id": "si.p30.34",
+   "file": "si.docx",
+   "text": "10",
+   "rule": "U3",
+   "expected": false,
+   "context": "(S)-4-Phenyl-1-(1-phenylethyl)-1H-1,2,3-triazole [(S)-11]. From (S)-10 (147 mg, "
+  },
+  {
+   "key_id": "si.p39.3",
+   "file": "si.docx",
+   "text": "4",
+   "rule": "U2",
+   "expected": false,
+   "context": "Figure S7. 1H NMR spectrum of 4."
+  },
+  {
+   "key_id": "si.p43.2",
+   "file": "si.docx",
+   "text": "11",
+   "rule": "U3",
+   "expected": false,
+   "context": "Figure S11. HPLC traces of rac-11 and (S)-11."
+  },
+  {
+   "key_id": "si.p43.3",
+   "file": "si.docx",
+   "text": "11",
+   "rule": "U3",
+   "expected": false,
+   "context": "Figure S11. HPLC traces of rac-11 and (S)-11."
+  }
+ ],
+ "counts": {
+  "protected": 526,
+  "protected_ok": 524,
+  "intended": 259,
+  "intended_reference": 229,
+  "protected_uncertain": 2,
+  "intended_uncertain": 30,
+  "protected_not_listed": 75
+ },
+ "metrics": {
+  "intended": 259,
+  "found": 259,
+  "missing": 0,
+  "by_rule_reference": 229,
+  "queued_uncertain": 30,
+  "pre_review_accuracy": 0.8842,
+  "protected": 601,
+  "protected_kept": 599,
+  "protected_queued": 2,
+  "protected_as_reference": 0
+ },
+ "hard_failures": {}
+}

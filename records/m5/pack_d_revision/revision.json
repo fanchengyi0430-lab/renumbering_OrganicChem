@@ -1,0 +1,321 @@
+{
+  "embedded_reports": {
+    "manuscript.docx": {
+      "dialogs": [],
+      "leftover_chemdraw": [],
+      "objects": {
+        "1": [
+          {
+            "after": "6a, 96%",
+            "before": "3a, 96%",
+            "styles_after": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "after": "10, not detected",
+            "before": "4, not detected",
+            "styles_after": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "2": [
+          {
+            "after": "6b, 95%",
+            "before": "3b, 95%",
+            "styles_after": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "after": "6c, 97%",
+            "before": "3c, 97%",
+            "styles_after": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "3": [
+          {
+            "after": "(S)-4, 98% ee",
+            "before": "(S)-10, 98% ee",
+            "styles_after": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "word": {
+        "build": "16.0.20625",
+        "version": "16.0"
+      }
+    },
+    "si.docx": {
+      "dialogs": [],
+      "leftover_chemdraw": [],
+      "objects": {
+        "1": [
+          {
+            "after": "3a, 85% (6 h)",
+            "before": "6a, 85% (6 h)",
+            "styles_after": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "after": "3b, 93% (3 h)",
+            "before": "6b, 93% (3 h)",
+            "styles_after": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "after": "3c, 90% (2 h)",
+            "before": "6c, 90% (2 h)",
+            "styles_after": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "2": [
+          {
+            "after": "(S)-4, 98% ee",
+            "before": "(S)-10, 98% ee",
+            "styles_after": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            "styles_before": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "word": {
+        "build": "16.0.20625",
+        "version": "16.0"
+      }
+    }
+  },
+  "files": [
+    {
+      "edits": 1,
+      "file": "figure1.cdxml",
+      "method": "cdxml",
+      "revised_sha256": "51c53f68ac55744dffcc8c00c7ea04203d9168e4379f110b7b37d15f6454dbcf",
+      "source_sha256": "77560a5adc4596544e9c63dd308a9305d4e7c32ff42063e33140c83681e16eae"
+    },
+    {
+      "edits": 50,
+      "file": "manuscript.docx",
+      "method": "text+embedded",
+      "revised_sha256": "13b4f481ffa1d8ffbc2d2e6edcbc8da88bd6899d2ab54d1f30b22e17887bee59",
+      "source_sha256": "bfec2de21e81b477437a19cbac4c3f73e9f22c925288230e3c682ec75062b0ff"
+    },
+    {
+      "edits": 2,
+      "file": "scheme1.cdxml",
+      "method": "cdxml",
+      "revised_sha256": "9beeacb27b1f3367170be1331b5c80c6d5e3811f61ee008cde7f94825b7b5667",
+      "source_sha256": "c7f17628d343ec6d3b7b99622508a87ac96a025ff4e056fe49f56100e35fda93"
+    },
+    {
+      "edits": 2,
+      "file": "scheme2.cdxml",
+      "method": "cdxml",
+      "revised_sha256": "44d168570496bca05c6f0606d4ca6b8053d2b66916c80f9bfecd6d8257cc6712",
+      "source_sha256": "21bc9d7a0cb9603341c0883c32fe28c84b55e9472a56fda0a474a49c292ee434"
+    },
+    {
+      "edits": 3,
+      "file": "scheme3.cdxml",
+      "method": "cdxml",
+      "revised_sha256": "58d41279b756ac6ccb2e7eb54ae97ed1826bfe763cd55d74540174d0a0def678",
+      "source_sha256": "91fffaa6a4c9e7e687e17f5105f10ee2152e7d01e06b6cbcb1ac47552d830ebf"
+    },
+    {
+      "edits": 44,
+      "file": "si.docx",
+      "method": "text+embedded",
+      "revised_sha256": "c8aeeae88c7e2dc4aa5b4c9995853d6a6b96fc656e5bdb6297d1cc72c523c536",
+      "source_sha256": "10910e3cc7eeca72dcf7bae375a50fe4387e5953dfa8035b1193396d2adc8cef"
+    }
+  ],
+  "plan_sha256": "4418e960df0b6ef863470c235cbc620d1aafe3f900fc84c99c70b911ec16787e",
+  "schema": 1,
+  "status": "applied, not verified",
+  "tool": {
+    "name": "renumber-compounds",
+    "version": "0.1.0"
+  },
+  "word": {
+    "build": "16.0.20625",
+    "version": "16.0"
+  }
+}

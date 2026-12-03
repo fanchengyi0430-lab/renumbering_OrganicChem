@@ -1,0 +1,180 @@
+# Pack A, the miniature paper. Specification and answer key in one file.
+# Written by the lead before any reader or writer exists. The builder renders it; it does not edit it.
+#
+# Inline tags. Every tag renders as its TEXT with the stated formatting, and is one answer-key entry.
+#   {c:TEXT}            compound reference, bold. TEXT is the label.
+#   {c:TEXT=A,B,C}      compound range or list written as one token, bold. A,B,C are its members.
+#   {cp:TEXT}           compound reference the author forgot to make bold. Plain.
+#   {p:TEXT}            protected lookalike. Plain. Must never be edited.
+#   {pb:TEXT}           protected lookalike in bold.
+#   {ps:TEXT}           protected lookalike in superscript (a citation).
+#   {fn:N}              a real Word footnote reference; its text is under "footnotes". Not an answer-key entry.
+# Text outside tags is plain. Completeness rule, enforced by the builder: after tags are removed,
+# no whole token matching a label in use (1-12 with an optional a-c suffix) may remain untagged.
+# A whole token has no letter or digit on either side. "2H", "K2CO3" and "S1" are not whole tokens.
+
+pack: A
+title: "A Miniature Paper for Renumbering Tests"
+
+compounds:
+  - {id: C01,  label: "1",   smiles: "COc1ccc(Br)cc1",                name: 4-bromoanisole}
+  - {id: C02,  label: "2",   smiles: "OB(O)c1ccccc1",                 name: phenylboronic acid}
+  - {id: C03,  label: "3",   smiles: "COc1ccc(cc1)-c1ccccc1",         name: 4-methoxybiphenyl}
+  - {id: C04,  label: "4",   smiles: "C[C@H](O)c1ccccc1",             name: (S)-1-phenylethanol, checks: [stereo]}
+  - {id: C05,  label: "5",   smiles: "C[N+](C)(C)Cc1ccccc1.[Br-]",    name: benzyltrimethylammonium bromide, checks: [charge]}
+  - {id: C06,  label: "6",   smiles: "[2H]C(=O)c1ccccc1",             name: benzaldehyde-d1, checks: [isotope]}
+  - {id: C07a, label: "7a",  smiles: "Cc1ccc(Br)cc1",                 name: 4-bromotoluene}
+  - {id: C07b, label: "7b",  smiles: "Fc1ccc(Br)cc1",                 name: 1-bromo-4-fluorobenzene}
+  - {id: C07c, label: "7c",  smiles: "N#Cc1ccc(Br)cc1",               name: 4-bromobenzonitrile}
+  - {id: C08,  label: "8",   smiles: "CC1(C)OB(OC1(C)C)c1ccccc1",     name: phenylboronic acid pinacol ester}
+  - {id: C09,  label: "9",   smiles: "c1ccc(cc1)-c1ccccc1",           name: biphenyl}
+  - {id: C10,  label: "10",  smiles: "c1ccc(cc1)-c1ccncc1",           name: 4-phenylpyridine}
+  - {id: C11,  label: "11",  smiles: "c1ccc(cc1)-c1cccs1",            name: 2-phenylthiophene}
+  - {id: C12a, label: "12a", smiles: "Cc1ccc(cc1)-c1ccccc1",          name: 4-methylbiphenyl}
+  - {id: C12b, label: "12b", smiles: "Fc1ccc(cc1)-c1ccccc1",          name: 4-fluorobiphenyl}
+  - {id: C12c, label: "12c", smiles: "N#Cc1ccc(cc1)-c1ccccc1",        name: 4-cyanobiphenyl}
+
+# Drawings. Each structure has one caption directly beneath it. Captions use the inline tags.
+# "text" entries are free captions (conditions over an arrow). Layout is the builder's choice.
+drawings:
+  scheme1:
+    file: scheme1.cdxml
+    arrow_after: [C01, C02]
+    structures:
+      - {compound: C01, caption: "{c:1}"}
+      - {compound: C02, caption: "{c:2}"}
+      - {compound: C03, caption: "{c:3}, 87%"}
+    text:
+      - "{p:Pd(PPh3)4} ({p:5 mol %}), K2CO3 ({p:2 equiv})"
+      - "{p:1,4-dioxane}, 80 °C, {p:12 h}"
+  scheme2:
+    file: scheme2.cdxml
+    arrow_after: [C07a, C07b, C07c, C02]
+    structures:
+      - {compound: C07a, caption: "{c:7a}"}
+      - {compound: C07b, caption: "{c:7b}"}
+      - {compound: C07c, caption: "{c:7c}"}
+      - {compound: C02,  caption: "{c:2}"}
+      - {compound: C12a, caption: "{c:12a}, 91%"}
+      - {compound: C12b, caption: "{c:12b}, 78%"}
+      - {compound: C12c, caption: "{c:12c}, {p:12%}"}
+    text:
+      - "conditions of {p:Scheme 1}, {p:12 h}"
+  scheme3:
+    file: scheme3.cdxml
+    structures:
+      - {compound: C04, caption: "(S)-{c:4}"}
+      - {compound: C05, caption: "{c:5}"}
+      - {compound: C06, caption: "{c:6}"}
+  figure1:
+    file: figure1.cdxml
+    structures:
+      - {compound: C08, caption: "{c:8}"}
+      - {compound: C09, caption: "{c:9}"}
+      - {compound: C10, caption: "{c:10}"}
+      - {compound: C11, caption: "{c:11}"}
+
+# Embedded copies. "made_by: applications" means Word and ChemDraw themselves produce the object,
+# the way an author does by copying a drawing in ChemDraw and pasting it into Word.
+# "made_by: toolkit" means cdxml_toolkit's embedder writes the object into the package.
+embedded:
+  M-E1: {document: manuscript, drawing: scheme1, made_by: toolkit}
+  M-E2: {document: manuscript, drawing: scheme2, made_by: applications}
+  M-E3: {document: manuscript, drawing: figure1, made_by: applications}
+  S-E1: {document: si,         drawing: scheme2, made_by: toolkit}
+  S-E2: {document: si,         drawing: scheme3, made_by: applications}
+
+documents:
+  manuscript:
+    file: manuscript.docx
+    header: "Miniature paper A"
+    footer: "Page {PAGE}"          # {PAGE} is a Word page-number field, not a tag
+    body:
+      - {style: Title, text: "A Miniature Paper for Renumbering Tests"}
+      - {style: Heading 1, text: "Abstract"}
+      - {text: "We report a palladium-catalyzed coupling of aryl bromides {c:7a–c=7a,7b,7c} with boronic acid {c:2} that gives biaryls {c:12a–c=12a,12b,12c} in up to 91% yield."}
+      - {style: Heading 1, text: "Introduction"}
+      - {text: "Biaryls are common in medicinal chemistry.{ps:1,2} Our earlier work{ps:3} used aryl iodides. Here we extend it to bromides {c:7a–c=7a,7b,7c}. As shown in {p:Scheme 1}, bromide {c:1} couples with boronic acid {c:2} to give biaryl {c:3}."}
+      - {embed: M-E1}
+      - {style: Caption, text: "{pb:Scheme 1}. Model coupling of {c:1} and {c:2}."}
+      - {style: Heading 1, text: "Results"}
+      - {text: "We first optimized the coupling of {c:1} with {c:2} ({p:Table 1}). With {p:Pd(OAc)2}, compound {c:3} was formed in only {p:7%} yield after {p:2 h} ({p:entry 1}). With {p:5 mol %} {p:Pd(PPh3)4} and {p:2 equiv} of K2CO3 in {p:1,4-dioxane} at 80 °C for {p:12 h}, the yield of {c:3} rose to 87% ({p:entry 3})."}
+      - {style: Caption, text: "{pb:Table 1}. Optimization of the coupling of {c:1} with {c:2}."}
+      - table:
+          - ["entry", "catalyst (mol %)", "time (h)", "yield of {c:3} (%)"]
+          - ["{p:1}", "{p:Pd(OAc)2} ({p:5})", "{p:2}", "{p:7}"]
+          - ["{p:2}", "{p:Pd(PPh3)4} ({p:1})", "{p:12}", "45"]
+          - ["{p:3}", "{p:Pd(PPh3)4} ({p:5})", "{p:12}", "87"]
+          - ["{p:4}", "{p:Pd(PPh3)4} ({p:10})", "{p:12}", "88"]
+      - {text: "With optimized conditions in hand, we examined bromides {c:7a}, {c:7b} and {c:7c} ({p:Scheme 2} and {p:Table 2}). Tolyl bromide {c:7a} gave {c:12a} in 91% yield, and fluoride {c:7b} gave {c:12b} in 78% yield.{fn:1} Nitrile {c:7c} was sluggish and gave {c:12c} in only {p:12%} yield after {p:12 h}."}
+      - {embed: M-E2}
+      - {style: Caption, text: "{pb:Scheme 2}. Coupling of {c:7a–c=7a,7b,7c} to give {c:12a–c=12a,12b,12c}."}
+      - {style: Caption, text: "{pb:Table 2}. Scope of the coupling."}
+      - table:
+          - ["entry", "bromide", "product", "yield (%)"]
+          - ["{p:1}", "{c:7a}", "{c:12a}", "91"]
+          - ["{p:2}", "{c:7b}", "{c:12b}", "78"]
+          - ["{p:3}", "{c:7c}", "{c:12c}", "{p:12}"]
+      - {text: "Boronate {c:8} could replace {c:2} without loss of yield, and heteroaryl products {c:10} and {c:11} were also accessible ({p:Figure 1}). Compound {cp:9} was observed as a byproduct in {p:9%} yield.{ps:7}"}
+      - {embed: M-E3}
+      - {style: Caption, text: "{pb:Figure 1}. Boronate {c:8}, byproduct {c:9} and heteroaryl products {c:10} and {c:11}."}
+      - {text: "Alcohol {c:4}, ammonium salt {c:5} and deuterated aldehyde {c:6} were prepared as controls ({p:Scheme S2} in the Supporting Information). Alcohol {c:4} was dried over {p:4 Å} molecular sieves, and salt {c:5} was recrystallized from {p:2-propanol}. The {p:C7} methyl signal of {c:7a} appears at {p:2.31 ppm} and that of {c:12a} at {p:2.39 ppm}."}
+      - {style: Heading 1, text: "Conclusion"}
+      - {text: "Bromides {c:7a–c=7a,7b,7c} are converted to biaryls {c:12a–c=12a,12b,12c} in {p:1} step. Compounds {c:12a} and {c:12b} are known;{ps:9} {c:12c} was characterized fully."}
+      - {style: Heading 1, text: "References"}
+      - {text: "{p:(1)} Able, A. J. Test Synth. 2019, {p:11}, 100."}
+      - {text: "{p:(2)} Baker, B. J. Test Synth. 2020, {p:12}, 250."}
+      - {text: "{p:(3)} Chen, C. Test Lett. 2021, {p:3}, 77."}
+      - {text: "{p:(4)} Diaz, D. Test Lett. 2021, {p:3}, 410."}
+      - {text: "{p:(5)} Evans, E. Org. Test 2022, {p:8}, 15."}
+      - {text: "{p:(6)} Fox, F. Org. Test 2022, {p:8}, 902."}
+      - {text: "{p:(7)} Gray, G. Test Lett. 2023, {p:7}, 77."}
+      - {text: "{p:(8)} Hall, H. J. Test Synth. 2024, 16, 31."}
+      - {text: "{p:(9)} Iyer, I. J. Test Synth. 2025, 17, 640."}
+    footnotes:
+      "1": "Yields refer to isolated material. The yield of {c:12c} was determined by {p:1H NMR} against an internal standard."
+
+  si:
+    file: si.docx
+    header: "Miniature paper A · Supporting Information"
+    footer: "S{PAGE}"
+    body:
+      - {style: Title, text: "Supporting Information"}
+      - {style: Heading 1, text: "General"}
+      - {text: "{p:1H NMR} spectra were recorded at 400 MHz in CDCl3 (δ {p:7.26 ppm}). Extracts were dried over Na2SO4."}
+      - {text: "General Procedure A. Aryl bromide ({p:1.0 mmol}), boronic acid {c:2} ({p:1.2 mmol}), {p:Pd(PPh3)4} ({p:5 mol %}) and K2CO3 ({p:2 equiv}) were stirred in {p:1,4-dioxane} ({p:5 mL}) at 80 °C for {p:12 h}. The mixture was extracted with EtOAc ({p:3 × 10 mL})."}
+      - {embed: S-E1}
+      - {style: Caption, text: "{pb:Scheme S1}. Bromides {c:7a–c=7a,7b,7c} and biaryls {c:12a–c=12a,12b,12c}."}
+      - {style: Heading 1, text: "Procedures"}
+      - {text: "{pb:4-Methoxybiphenyl} ({c:3}). Prepared from {c:1} (187 mg, {p:1.0 mmol}) by General Procedure A. White solid (160 mg, 87%). {p:1H NMR} (400 MHz, CDCl3) δ {p:7.55} (d, J = {p:8.0 Hz}, 2H), {p:7.42} (t, J = {p:7.5 Hz}, 2H), {p:6.98} (d, J = {p:8.0 Hz}, 2H), {p:3.86} (s, 3H)."}
+      - {text: "{pb:4-Methylbiphenyl} ({c:12a}). Prepared from {c:7a} (171 mg, {p:1.0 mmol}) by General Procedure A. Colorless oil (153 mg, 91%). {p:1H NMR} (400 MHz, CDCl3) δ {p:7.58} (d, 2H), {p:7.49} (d, 2H), {p:7.25} (d, 2H), {p:2.39} (s, 3H). Data match the literature.{ps:9}"}
+      - {text: "{pb:4-Fluorobiphenyl} ({c:12b}). Prepared from {c:7b} (175 mg, {p:1.0 mmol}) by General Procedure A. White solid (134 mg, 78%). {p:19F NMR} (376 MHz, CDCl3) δ {p:−116.2}."}
+      - {text: "{pb:4-Cyanobiphenyl} ({c:12c}). Prepared from {c:7c} (182 mg, {p:1.0 mmol}) by General Procedure A, heated for 24 h. Yield {p:12%} by {p:1H NMR}; {p:11 mg} was isolated by preparative TLC."}
+      - {text: "{pb:(S)-1-Phenylethanol} ({c:4}). Obtained by reduction of acetophenone;{ps:4} 96% ee. [α]D −45 (c {p:1.0}, CHCl3)."}
+      - {text: "{pb:Benzyltrimethylammonium bromide} ({c:5}). Recrystallized from {p:2-propanol}."}
+      - {text: "{pb:Benzaldehyde-d1} ({c:6}). 98% D by {p:1H NMR}."}
+      - {text: "Boronate {c:8} was purchased. Compounds {c:10} and {c:11} were prepared from the corresponding bromides and {c:2} by General Procedure A. Biphenyl ({cp:9}) was isolated as a byproduct (14 mg, {p:9%})."}
+      - {embed: S-E2}
+      - {style: Caption, text: "{pb:Scheme S2}. Control substrates {c:4}, {c:5} and {c:6}."}
+      - {style: Caption, text: "{pb:Table S1}. Summary of isolated products."}
+      - table:
+          - ["compound", "bromide", "mass (mg)", "yield (%)"]
+          - ["{c:3}", "{c:1}", "160", "87"]
+          - ["{c:12a}", "{c:7a}", "153", "91"]
+          - ["{c:12b}", "{c:7b}", "134", "78"]
+          - ["{c:12c}", "{c:7c}", "{p:11}", "{p:12}"]
+      - {style: Heading 1, text: "Spectra"}
+      - {style: Caption, text: "{pb:Figure S1}. {p:1H NMR} spectrum of {c:3}."}
+      - {style: Caption, text: "{pb:Figure S2}. {p:1H NMR} spectrum of {c:12a}."}
+      - {style: Caption, text: "{pb:Figure S3}. {p:19F NMR} spectrum of {c:12b}."}
+      - {style: Caption, text: "{pb:Figure S4}. {p:1H NMR} spectrum of {c:12c}."}
+      - {style: Caption, text: "{pb:Figure S5}. {p:1H NMR} spectrum of {c:4}."}
+
+# M1 trial. Two simultaneous swaps: 7a with 12a, and 4 with 6. The second swap is there because
+# scheme3 carries the stereo wedge, the charged salt and the deuterium label, and the M1 pass
+# condition says those must survive an edit. Only single-label references are in scope for M1.
+# Range tokens such as 7a–c are left unchanged and listed as "not handled in M1"; ranges are M3 work.
+m1_trial:
+  mapping: {"7a": "12a", "12a": "7a", "4": "6", "6": "4"}
+  in_scope: "every {c:...} and {cp:...} tag whose text is exactly 7a, 12a, 4 or 6: in both documents, in scheme2.cdxml and scheme3.cdxml, and in embedded M-E2, S-E1 (scheme2) and S-E2 (scheme3)"
+  untouched: "every other tag (including every p, pb and ps tag that contains 4, 6, 7 or 12), every range token, scheme1, figure1, and embedded M-E1 and M-E3"

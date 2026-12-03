@@ -1,0 +1,16 @@
+.venv/
+# Third-party checkout used as a dependency and reference. Not ours to commit.
+chemdraw-skill-main/
+__pycache__/
+*.pyc
+.pytest_cache/
+.renumber/
+~$*
+*.tmp
+records/scratch/
+# Word lock files and local agent state
+.claude/
+.venv39/
+# Real papers from the group. Test input only; never committed.
+tests/from group/
+records/real/

@@ -1,0 +1,216 @@
+# Pack C, the holdout miniature paper. Specification and answer key in one file.
+# Written by an author who has not seen the reader's or the writer's code, and who has read only
+# Pack A's spec.yaml and README.md. The builder renders it; it does not edit it.
+#
+# Inline tags, exactly as in Pack A. Every tag renders as its TEXT with the stated formatting,
+# and is one answer-key entry.
+#   {c:TEXT}            compound reference, bold. TEXT is the label.
+#   {c:TEXT=A,B,C}      compound range or list written as one token, bold. A,B,C are its members.
+#   {cp:TEXT}           compound reference the author forgot to make bold. Plain.
+#   {p:TEXT}            protected lookalike. Plain. Must never be edited.
+#   {pb:TEXT}           protected lookalike in bold.
+#   {ps:TEXT}           protected lookalike in superscript (a citation or a table footnote mark).
+#   {fn:N}              a real Word footnote reference; its text is under "footnotes". Not an answer-key entry.
+# Text outside tags is plain. Completeness rule: after tags are removed, no whole token matching a
+# label in use may remain untagged. Labels in use here: 1, 2, 3a-3d, 4-9, 10a-10c, 11, 12, 13.
+# This file goes further than the rule asks: no untagged whole token of the form 1-16 with an
+# optional a-d suffix remains anywhere, so "3", "10", "14", "15" and "16" are tagged as well.
+# A whole token has no letter or digit on either side. "4H", "NaHCO3" and "S2" are not whole tokens.
+
+pack: C
+title: "Reductive Amination of Aldehydes with Morpholine: A Holdout Miniature Paper"
+
+compounds:
+  - {id: C01,  label: "1",   smiles: "C1COCCN1",                          name: morpholine}
+  - {id: C02,  label: "2",   smiles: "O=CC1CCCCC1",                       name: cyclohexanecarbaldehyde}
+  - {id: C03a, label: "3a",  smiles: "O=Cc1ccc(Cl)cc1",                   name: 4-chlorobenzaldehyde}
+  - {id: C03b, label: "3b",  smiles: "COc1ccc(C=O)cc1",                   name: 4-methoxybenzaldehyde}
+  - {id: C03c, label: "3c",  smiles: "O=Cc1cccs1",                        name: thiophene-2-carbaldehyde}
+  - {id: C03d, label: "3d",  smiles: "CN(C)c1ccc(C=O)cc1",                name: 4-(dimethylamino)benzaldehyde}
+  - {id: C04,  label: "4",   smiles: "C1CCC(CC1)CN1CCOCC1",               name: 4-(cyclohexylmethyl)morpholine}
+  - {id: C05,  label: "5",   smiles: "OCC1CCCCC1",                        name: cyclohexylmethanol}
+  - {id: C06,  label: "6",   smiles: "C(=C1CCCCC1)N1CCOCC1",              name: 4-(cyclohexylidenemethyl)morpholine}
+  - {id: C07,  label: "7",   smiles: "OC(=O)C1CCCCC1",                    name: cyclohexanecarboxylic acid}
+  - {id: C08,  label: "8",   smiles: "C1CCC(CC1)C[NH+]1CCOCC1.[Cl-]",     name: 4-(cyclohexylmethyl)morpholin-4-ium chloride, checks: [charge]}
+  - {id: C09,  label: "9",   smiles: "OC[C@@H]1CCCN1CC1CCCCC1",           name: "[(2S)-1-(cyclohexylmethyl)pyrrolidin-2-yl]methanol", checks: [stereo]}
+  - {id: C10a, label: "10a", smiles: "Clc1ccc(CN2CCOCC2)cc1",             name: 4-(4-chlorobenzyl)morpholine}
+  - {id: C10b, label: "10b", smiles: "COc1ccc(CN2CCOCC2)cc1",             name: 4-(4-methoxybenzyl)morpholine}
+  - {id: C10c, label: "10c", smiles: "C(N1CCOCC1)c1cccs1",                name: 4-(thiophen-2-ylmethyl)morpholine}
+  - {id: C11,  label: "11",  smiles: "O=C(N1CCOCC1)c1ccc(Cl)cc1",         name: (4-chlorophenyl)(morpholino)methanone}
+  - {id: C12,  label: "12",  smiles: "[2H]C([2H])(N1CCOCC1)c1ccc(Cl)cc1", name: 4-(4-chlorobenzyl-d2)morpholine, checks: [isotope]}
+  - {id: C13,  label: "13",  smiles: "C1CCC(CC1)CN1CCCCC1",               name: 1-(cyclohexylmethyl)piperidine}
+
+# Drawings. Each structure has one caption directly beneath it, starting with its label.
+# "text" entries are free captions (conditions over an arrow). Layout is the builder's choice.
+# Note for the lead: scheme2 puts the reagent reference {c:1} in a free text line, the way authors
+# write a numbered reagent over an arrow. Pack A has no compound tag in a text line.
+drawings:
+  scheme1:
+    file: scheme1.cdxml
+    arrow_after: [C02, C01]
+    structures:
+      - {compound: C02, caption: "{c:2}"}
+      - {compound: C01, caption: "{c:1} ({p:1.2 equiv})"}
+      - {compound: C04, caption: "{c:4}, 92%"}
+    text:
+      - "{p:NaBH(OAc)3} ({p:1.5 equiv}), AcOH ({p:1 equiv})"
+      - "DCE, rt, {p:2 h}"
+  scheme2:
+    file: scheme2.cdxml
+    arrow_after: [C03a, C03b, C03c, C03d]
+    structures:
+      - {compound: C03a, caption: "{c:3a}"}
+      - {compound: C03b, caption: "{c:3b}"}
+      - {compound: C03c, caption: "{c:3c}"}
+      - {compound: C03d, caption: "{c:3d}"}
+      - {compound: C10a, caption: "{c:10a}, 88%"}
+      - {compound: C10b, caption: "{c:10b}, 81%"}
+      - {compound: C10c, caption: "{c:10c}, {p:10%}"}
+    text:
+      - "{c:1} ({p:1.2 equiv}), {p:NaBH(OAc)3}, AcOH"
+      - "DCE, rt, {p:2–16 h}"
+  scheme3:
+    file: scheme3.cdxml
+    arrow_after: [C11]
+    structures:
+      - {compound: C11, caption: "{c:11}"}
+      - {compound: C12, caption: "{c:12}, 82%, {p:>98% D}"}
+    text:
+      - "{p:LiAlD4} ({p:2 equiv})"
+      - "THF, reflux, {p:3 h}"
+  figure1:
+    file: figure1.cdxml
+    structures:
+      - {compound: C05, caption: "{c:5}, {p:2–5%}"}
+      - {compound: C06, caption: "{c:6}, {p:<3%}"}
+      - {compound: C07, caption: "{c:7}, {p:7%}"}
+      - {compound: C08, caption: "{c:8}, 92%"}
+      - {compound: C09, caption: "{c:9}, 84%"}
+      - {compound: C13, caption: "{c:13}, 84%"}
+
+# Embedded copies. "made_by: applications" means Word and ChemDraw themselves produce the object;
+# "made_by: toolkit" means cdxml_toolkit's embedder writes the object into the package.
+# scheme2 is embedded in both documents, once by each route.
+embedded:
+  M-E1: {document: manuscript, drawing: scheme1, made_by: applications}
+  M-E2: {document: manuscript, drawing: scheme2, made_by: toolkit}
+  M-E3: {document: manuscript, drawing: figure1, made_by: applications}
+  S-E1: {document: si,         drawing: scheme2, made_by: applications}
+  S-E2: {document: si,         drawing: scheme3, made_by: toolkit}
+
+documents:
+  manuscript:
+    file: manuscript.docx
+    header: "Miniature paper C"
+    footer: "Page {PAGE}"          # {PAGE} is a Word page-number field, not a tag
+    body:
+      - {style: Title, text: "Reductive Amination of Aldehydes with Morpholine: A Holdout Miniature Paper"}
+      - {style: Heading 1, text: "Abstract"}
+      - {text: "Aldehydes {c:3a–d=3a,3b,3c,3d} were combined with morpholine ({c:1}) and {p:NaBH(OAc)3} to furnish tertiary amines {c:10a–c=10a,10b,10c} in {p:10–88%} yield; the model pair {c:2}/{c:1} delivered amine {c:4} in 92% yield on a {p:13 mmol} scale."}
+      - {style: Heading 1, text: "Introduction"}
+      - {text: "Reductive amination remains the workhorse route to tertiary amines,{ps:1–3} and triacetoxyborohydride reagents are favoured because they spare most aldehydes from direct reduction.{ps:4,5} In a programme on morpholine-containing fragments (see ref. {p:6} for a review) we needed a protocol that tolerated both the aliphatic aldehyde {c:2} and the aromatic aldehydes {c:3=3a,3b,3c,3d}. {p:Scheme 1} summarises the model reaction: aldehyde {c:2} and amine {c:1} give the known amine {c:4}{ps:7} in a single operation."}
+      - {embed: M-E1}
+      - {style: Caption, text: "{pb:Scheme 1.} Model reductive amination of {c:2} with {c:1} ({p:1.2 equiv})."}
+      - {style: Heading 1, text: "Results and Discussion"}
+      - {text: "Screening began with {c:2} ({p:1.0 mmol}) and {p:1.2 equiv} of {c:1} in {p:1,2-dichloroethane} ({p:Table 1}). Sodium borohydride in methanol returned mostly alcohol {c:5}, and {c:4} was isolated in only {p:4%} yield after {p:4 h} ({p:entry 1}).{fn:1} Cyanoborohydride at pH {p:6} was cleaner ({p:entry 2}), but enamine {c:6} persisted, and acid {c:7} appeared when the flask was left open to air; in {p:entry 3} the three side products {c:5–7=5,6,7} together made up {p:16%} of the crude mixture. Switching to {p:NaBH(OAc)3} ({p:1.5 equiv}) suppressed {c:5} to {p:5%} and raised {c:4} to 81% ({p:entry 4}), and one equivalent of acetic acid brought the yield to 92% within {p:2 h} ({p:entry 5}). {p:Entries 6 and 7} show that neither {p:Ti(OiPr)4} nor {p:3 Å} molecular sieves helped; the borohydride reagents of {p:entries 1–3} were not pursued. Using {p:2 equiv} of {c:2} did not change the outcome, and the reaction was repeated on a {p:13 mmol} scale ({p:1.46 g} of {c:2}) without loss of yield."}
+      - {style: Caption, text: "{pb:Table 1.} Optimisation of the formation of {c:4} from {c:2} and {c:1}.{ps:a}"}
+      - table:
+          - ["entry", "reductant (equiv)", "additive", "t (h)", "{c:4} (%)", "{c:5} (%)"]
+          - ["{p:1}", "NaBH4 ({p:1.0})", "none", "{p:4}", "{p:4}", "71"]
+          - ["{p:2}", "NaBH3CN ({p:1.5})", "AcOH, pH {p:6}", "{p:16}", "58", "{p:9}"]
+          - ["{p:3}", "NaBH3CN ({p:1.5})", "none, open flask", "{p:16}", "49", "{p:7}{ps:b}"]
+          - ["{p:4}", "{p:NaBH(OAc)3} ({p:1.5})", "none", "{p:4}", "81", "{p:5}"]
+          - ["{pb:5}", "{pb:NaBH(OAc)3} ({pb:1.5})", "{pb:AcOH (1 equiv)}", "{pb:2}", "{pb:92}", "{pb:2}"]
+          - ["{p:6}", "{p:NaBH(OAc)3} ({p:1.5})", "{p:Ti(OiPr)4} ({p:1.1})", "{p:2}", "77", "{p:3}"]
+          - ["{p:7}", "{p:NaBH(OAc)3} ({p:1.5})", "{p:3 Å} MS", "{p:2}", "90", "{p:2}"]
+      - {text: "{ps:a} Conditions: {c:2} ({p:1.0 mmol}), {c:1} ({p:1.2 mmol}), DCE ({p:4 mL}), rt; yields by GC against dodecane. {ps:b} Acid {c:7} ({p:7%}) was also detected."}
+      - {text: "The conditions of {p:entry 5} were then applied to aromatic aldehydes ({p:Scheme 2} and {p:Table 2}). Chloro aldehyde {c:3a} and anisaldehyde {c:3b} reacted smoothly, giving {c:10a} (88%) and {c:10b} (81%), respectively. Thiophene {c:3c} was less cooperative: after {p:16 h} only {p:10%} of {c:10c} had formed, and extending the time to {p:3 d} did not help.{fn:2} The electron-rich aldehyde {c:3d} gave no isolable amine, so the product series ends at {c:10c}; of the four substrates {c:3a–d=3a,3b,3c,3d}, only {c:3a,b=3a,3b} are synthetically useful at present."}
+      - {embed: M-E2}
+      - {style: Caption, text: "{pb:Scheme 2.} Scope: aldehydes {c:3a–d=3a,3b,3c,3d} and amines {c:10a–c=10a,10b,10c}. Conditions as in {p:Table 1}, {p:entry 5}."}
+      - {style: Caption, text: "{pb:Table 2.} Aromatic aldehydes.{ps:a}"}
+      - table:
+          - ["entry", "aldehyde", "R", "product", "t (h)", "yield (%)"]
+          - ["{p:1}", "{c:3a}", "{p:4-ClC6H4}", "{c:10a}", "{p:2}", "88"]
+          - ["{p:2}", "{c:3b}", "{p:4-MeOC6H4}", "{c:10b}", "{p:2}", "81"]
+          - ["{p:3}", "{c:3c}", "{p:2-thienyl}", "{c:10c}", "{p:16}", "{p:10}{ps:b}"]
+          - ["{p:4}", "{c:3d}", "{p:4-Me2NC6H4}", "–", "{p:16}", "<{p:5}{ps:c}"]
+          - ["{p:5}", "{c:2}", "c-C6H11", "{c:4}", "{p:2}", "92"]
+      - {text: "{ps:a} On a {p:1.0 mmol} scale; isolated yields. {ps:b} After {p:3 d}: {p:11%}. {ps:c} Conversion by {p:1H NMR}; aldehyde {cp:3d} was recovered."}
+      - {text: "The minor components of the model reaction were identified by independent synthesis ({p:Figure 1}). Alcohol {c:5} arises from direct reduction of {c:2}, whereas enamine {c:6} is the dehydration product of the hemiaminal;{ps:8} acid {c:7} was removed by a wash with {p:1 M} NaOH. Amine {c:4} is an oil that darkens on storage at {p:4 °C}, so it was converted to its hydrochloride {c:8} ({c:4}·HCl), which is stable for at least {p:8 weeks}. With L-prolinol in place of {c:1}, aldehyde {c:2} gave amino alcohol (S)-{c:9} in 84% yield without erosion of optical purity (>99:{p:1} er), and piperidine gave {c:13}. {cp:13} was the only product that could be distilled (bp {p:112 °C} at {p:12 mmHg})."}
+      - {embed: M-E3}
+      - {style: Caption, text: "{pb:Figure 1.} Side products {c:5–7=5,6,7}, hydrochloride {c:8}, and amines {c:9} and {c:13}."}
+      - {text: "To check the origin of the benzylic hydrogens, amide {c:11} was reduced with {p:LiAlD4} ({p:Scheme S2}), which gave the dideuterated amine {c:12} (that is, {c:10a}-d2) with {p:>98% D} at {p:C-7}. In the {p:1H NMR} spectrum of {c:10a} the benzylic singlet appears at {p:3.44 ppm}; it is absent for {c:12}, whose {p:2H NMR} spectrum shows one resonance at {p:3.4 ppm}. No deuterium was found in {c:10a} prepared with {p:NaBH(OAc)3} in CD3OD, in line with {p:eq 1} of ref. {p:9}."}
+      - {text: "A comparison with literature protocols ({p:refs 4–6}) is given in {p:Tables S1 and S2}. Compounds {c:4}, {c:10a} and {c:10b} are known;{ps:7,10} {c:8}, {c:9} and {c:10c} are new, and {cp:12} has been reported only as a mixture of isotopologues.{ps:11}"}
+      - {style: Heading 1, text: "Conclusion"}
+      - {text: "In {p:2} steps from commercial material, or {p:1} step when the amine is purchased, aldehydes {c:2} and {c:3a–c=3a,3b,3c} are converted to morpholines {c:4} and {c:10=10a,10b,10c} ({p:Schemes 1 and 2}). The method fails for {c:3d}, and work to address this limitation is under way."}
+      - {style: Heading 1, text: "References"}
+      - {text: "{p:1.} Okafor, N.; Brandt, L. Amine Synth. Rev. 2015, {p:9}, 1201–1230."}
+      - {text: "{p:2.} Sørensen, K. J. Prep. Chem. 2017, {p:12}, 88."}
+      - {text: "{p:3.} Whitcombe, R. Org. Methods 2018, {p:4}({p:2}), 310–318."}
+      - {text: "{p:4.} Halloran, P.; Vega, M. J. Prep. Chem. 2019, {p:14}, 4410."}
+      - {text: "{p:5.} Ueda, T. In Hydride Reagents; Marchetti, G., Ed.; Tern Press: Leeds, 2020; Vol. {p:2}, pp {p:5–13}."}
+      - {text: "{p:6.} Castellanos, D. Fragment Chem. 2021, {p:3}, {p:15–42}."}
+      - {text: "{p:7.} Lindqvist, A. Acta Synth. 1987, 41, {p:7}."}
+      - {text: "{p:8.} Moreau, J.; Adeyemi, F. Org. Methods 2022, {p:8}, 2203."}
+      - {text: "{p:9.} Petrov, S. Hydride Lett. 2023, {p:9}, {p:1}."}
+      - {text: "{p:10.} Nakagawa, H. J. Prep. Chem. 2024, 19, 655."}
+      - {text: "{p:11.} Ellery, V. Isotope Commun. 2025, {p:11}, 1040."}
+    footnotes:
+      "1": "GC yields; see {p:Table 1}, footnote a. Alcohol {c:5} co-elutes with dodecane on the {p:5%} phenyl column, so a wax column was used for {p:entries 1–4}."
+      "2": "Thiophene {c:3c} is consumed slowly; {p:2-thienylmethanol} ({p:6%}) was the main by-product. The value for {c:10c} is the mean of {p:3} runs."
+
+  si:
+    file: si.docx
+    header: "Miniature paper C · Supporting Information"
+    footer: "S{PAGE}"
+    body:
+      - {style: Title, text: "Supporting Information"}
+      - {style: Heading 1, text: "{p:1.} General Information"}
+      - {text: "Reactions were run under nitrogen ({p:1 atm}) in oven-dried glassware. {p:1H NMR} ({p:400 MHz}) and {p:13C NMR} ({p:101 MHz}) spectra were recorded in CDCl3 and referenced to residual solvent (δ {p:7.26} and {p:77.16}, respectively); {p:2H NMR} spectra were recorded at {p:61 MHz} in CHCl3. {p:1,2-Dichloroethane} (DCE) was dried over {p:3 Å} molecular sieves. Flash chromatography used silica gel (40–63 µm). GC was run on a {p:5%} phenyl column (30 m × 0.25 mm); the retention times of {c:2}, {c:4} and {c:5} were {p:3.1}, {p:7.9} and {p:4.4 min}."}
+      - {style: Heading 1, text: "{p:2.} General Procedures"}
+      - {text: "{pb:General Procedure 1} (reductive amination). The aldehyde ({p:1.0 mmol}) and morpholine ({c:1}; 105 µL, {p:1.2 mmol}, {p:1.2 equiv}) were stirred in DCE ({p:4 mL}) for {p:10 min}. Acetic acid (57 µL, {p:1.0 mmol}) and then {p:NaBH(OAc)3} (318 mg, {p:1.5 mmol}) were added in {p:3} portions over {p:5 min}. After {p:2 h} at rt the mixture was quenched with saturated NaHCO3 ({p:5 mL}), extracted with CH2Cl2 ({p:3 x 8 mL}), washed with {p:1 M} NaOH ({p:2 mL}), dried ({p:Na2SO4}) and concentrated."}
+      - {text: "{pb:General Procedure 2} (hydrochloride formation). The amine (0.50 mmol) in Et2O ({p:3 mL}) was treated at {p:0–5 °C} with HCl ({p:2 M} in Et2O, 0.30 mL, {p:1.2 equiv}); the solid was collected and washed with cold Et2O ({p:2 × 1 mL})."}
+      - {embed: S-E1}
+      - {style: Caption, text: "{pb:Scheme S1.} Substrates {c:3a–d=3a,3b,3c,3d} and products {c:10a–c=10a,10b,10c} of {p:General Procedure 1}."}
+      - {style: Heading 1, text: "{p:3.} Compound Data"}
+      - {text: "{c:4}: {pb:4-(Cyclohexylmethyl)morpholine}. From {c:2} ({p:1.46 g}, {p:13.0 mmol}) and {c:1} ({p:1.36 mL}, {p:15.6 mmol}) by {p:General Procedure 1} at {p:13} times the usual scale. Pale yellow oil ({p:2.19 g}, 92%). Rf {p:0.4} ({p:9}:{p:1} CH2Cl2/MeOH). {p:1H NMR} ({p:400 MHz}, CDCl3) δ {p:3.69} (t, J = {p:4.6 Hz}, 4H), {p:2.37} (br s, 4H), {p:2.10} (d, J = {p:7.2 Hz}, 2H), {p:1.80–1.62} (m, 5H), {p:1.47} (m, 1H), {p:1.28–1.10} (m, 3H), 0.86 (m, 2H). {p:13C NMR} ({p:101 MHz}, CDCl3) δ {p:67.1}, {p:66.0}, {p:54.3}, {p:34.8}, {p:31.9}, {p:26.8}, {p:26.1}. HRMS (ESI) m/z calcd for C11H22NO [M + H]+ 184.1696, found 184.1699. The data agree with those reported.{ps:7}"}
+      - {text: "{c:8}: {pb:4-(Cyclohexylmethyl)morpholin-4-ium chloride} ({c:4}·HCl). From {c:4} (92 mg, 0.50 mmol) by {p:General Procedure 2}. White solid (101 mg, 92%), mp 238–240 °C (dec). {p:1H NMR} ({p:400 MHz}, D2O) δ {p:4.08} (br d, 2H), {p:3.79} (br t, 2H), {p:3.50} (br d, 2H), {p:3.14} (br t, 2H), {p:3.01} (d, J = {p:6.8 Hz}, 2H). Anal. calcd for C11H22ClNO: C, {p:60.12}; H, {p:10.09}; N, {p:6.37}. Found: C, 60.01; H, {p:10.15}; N, {p:6.33}."}
+      - {text: "Side products {c:5-7=5,6,7}. Cyclohexylmethanol ({c:5}) and cyclohexanecarboxylic acid ({c:7}) were purchased and used as GC standards. Enamine {cp:6} was prepared from {c:2} ({p:5.0 mmol}) and {c:1} ({p:6.0 mmol}) in toluene ({p:10 mL}) with azeotropic removal of water ({p:6 h}); it hydrolyses on silica and was used crude. {p:1H NMR} (C6D6) δ {p:5.36} (s, 1H, {p:H-1})."}
+      - {text: "{c:10a}: {pb:4-(4-Chlorobenzyl)morpholine}. From {p:4-chlorobenzaldehyde} ({c:3a}; 141 mg, {p:1.0 mmol}) by {p:General Procedure 1}. Colourless oil (186 mg, 88%). {p:1H NMR} ({p:400 MHz}, CDCl3) δ {p:7.28} (s, 4H), {p:3.70} (t, J = {p:4.7 Hz}, 4H), {p:3.44} (s, 2H), {p:2.42} (t, J = {p:4.7 Hz}, 4H). The data match the literature.{ps:10}"}
+      - {text: "{c:10b}: {pb:4-(4-Methoxybenzyl)morpholine}. From anisaldehyde ({c:3b}; 136 mg, {p:1.0 mmol}) by {p:General Procedure 1}. Colourless oil (168 mg, 81%). {p:1H NMR} ({p:400 MHz}, CDCl3) δ {p:7.22} (d, J = {p:8.6 Hz}, 2H), {p:6.85} (d, J = {p:8.6 Hz}, 2H), {p:3.80} (s, 3H), {p:3.69} (m, 4H), {p:3.43} (s, 2H), {p:2.41} (m, 4H)."}
+      - {text: "{c:10c}: {pb:4-(Thiophen-2-ylmethyl)morpholine}. From {p:thiophene-2-carbaldehyde} ({c:3c}; 112 mg, {p:1.0 mmol}) by {p:General Procedure 1}, stirring for {p:16 h}. Preparative TLC ({p:4}:{p:1} hexanes/EtOAc, {p:2} elutions) gave a yellow oil (18 mg, {p:10%}). A second run stirred for {p:3 d} gave 20 mg ({p:11%}). {cp:10c} is volatile and should not be kept under high vacuum for more than {p:10 min}."}
+      - {text: "Attempted reaction of {p:4-(dimethylamino)benzaldehyde} ({c:3d}). {p:General Procedure 1} with {c:3d} (149 mg, {p:1.0 mmol}) gave, after {p:16 h} or {p:3 d}, less than {p:5%} conversion; {c:3d} (139 mg, 93%) was recovered."}
+      - {text: "(S)-{c:9}: {pb:[(2S)-1-(Cyclohexylmethyl)pyrrolidin-2-yl]methanol}. From {c:2} (112 mg, {p:1.0 mmol}) and L-prolinol (121 mg, {p:1.2 mmol}) by {p:General Procedure 1}. Colourless oil (166 mg, 84%). [α]D {p:−38.5} (c {p:0.9}, CHCl3); er {p:99.5}:{p:0.5} by HPLC on a chiral column (hexane/EtOH 95:{p:5}, {p:1.0 mL/min}); tR {p:9.2 min} for (S)-{c:9} and {p:11.6 min} for ent-{c:9}."}
+      - {text: "{c:13}: {pb:1-(Cyclohexylmethyl)piperidine}. From {c:2} ({p:1.12 g}, {p:10.0 mmol}) and piperidine ({p:1.19 mL}, {p:12.0 mmol}) at {p:10} times the scale of {p:General Procedure 1}. Kugelrohr distillation ({p:112 °C}, {p:12 mmHg}) gave a colourless liquid ({p:1.52 g}, 84%). The {p:13C NMR} spectrum of {cp:13} shows {p:8} signals: δ {p:66.2}, {p:55.1}, {p:35.6}, {p:32.0}, {p:26.9}, {p:26.2}, {p:26.1}, {p:24.6}."}
+      - {text: "{c:11}: {pb:(4-Chlorophenyl)(morpholino)methanone}. From {p:4-chlorobenzoyl chloride} ({p:1.75 g}, {p:10.0 mmol}), {c:1} ({p:1.05 mL}, {p:12 mmol}) and Et3N ({p:1.7 mL}) in CH2Cl2 (20 mL) at 0 °C for {p:1 h}. White solid ({p:2.12 g}, 94%), mp 74–76 °C."}
+      - {text: "{c:12}: {pb:4-[(4-Chlorophenyl)(2H2)methyl]morpholine} ({c:10a}-d2). {p:LiAlD4} (84 mg, {p:2.0 mmol}, {p:2 equiv}) was added at 0 °C to {c:11} (226 mg, {p:1.0 mmol}) in THF ({p:5 mL}), and the mixture was heated at reflux for {p:3 h} ({p:Scheme S2}). Fieser work-up (0.08 mL of water, 0.08 mL of {p:15%} NaOH, 0.25 mL of water) and filtration through Celite gave {c:12} as a colourless oil (175 mg, 82%). {p:2H NMR} ({p:61 MHz}, CHCl3) δ {p:3.4} (br s). HRMS (ESI) m/z calcd for C11H13D2ClNO [M + H]+ 214.0962, found 214.0958; the ratio of {c:12} to {c:10a} was 98:{p:2} by MS."}
+      - {embed: S-E2}
+      - {style: Caption, text: "{pb:Scheme S2.} Reduction of amide {c:11} to the labelled amine {c:12}."}
+      - {style: Caption, text: "{pb:Table S1.} Isolated products."}
+      - table:
+          - ["compound", "from", "procedure", "mass (mg)", "yield (%)"]
+          - ["{c:4}", "{c:2}", "{p:1}", "2190", "92"]
+          - ["{c:8}", "{c:4}", "{p:2}", "101", "92"]
+          - ["{c:9}", "{c:2}", "{p:1}", "166", "84"]
+          - ["{c:10a}", "{c:3a}", "{p:1}", "186", "88"]
+          - ["{c:10b}", "{c:3b}", "{p:1}", "168", "81"]
+          - ["{c:10c}", "{c:3c}", "{p:1}", "18", "{p:10}"]
+          - ["{c:12}", "{c:11}", "–", "175", "82"]
+          - ["{c:13}", "{c:2}", "{p:1}", "1520", "84"]
+      - {style: Caption, text: "{pb:Table S2.} Literature protocols applied to the synthesis of {c:4}."}
+      - table:
+          - ["entry", "ref.", "reductant", "T (°C)", "t (h)", "yield (%)"]
+          - ["{p:1}", "{p:4}", "NaBH3CN", "25", "{p:16}", "58"]
+          - ["{p:2}", "{p:5}", "{p:NaBH(OAc)3}", "25", "{p:4}", "81"]
+          - ["{p:3}", "{p:6}", "H2, {p:10% Pd/C}", "40", "{p:12}", "64"]
+          - ["{p:4}", "{p:7}", "HCO2H", "100", "{p:8}", "37"]
+          - ["{p:5}", "this work", "{p:NaBH(OAc)3}, AcOH", "25", "{p:2}", "92"]
+      - {style: Heading 1, text: "{p:4.} Spectra"}
+      - {style: Caption, text: "{pb:Figure S1.} {p:1H NMR} spectrum of {c:4} ({p:400 MHz}, CDCl3)."}
+      - {style: Caption, text: "{pb:Figure S2.} {p:13C NMR} spectrum of {c:4}."}
+      - {style: Caption, text: "{pb:Figure S3.} {p:1H NMR} spectrum of {c:8} in D2O."}
+      - {style: Caption, text: "{pb:Figure S4.} {p:1H NMR} spectra of {c:10a} (top) and {c:12} (bottom); the signal at {p:3.44 ppm} is missing in the lower trace."}
+      - {style: Caption, text: "{pb:Figure S5.} {p:2H NMR} spectrum of {c:12}."}
+      - {style: Caption, text: "{pb:Figure S6.} HPLC traces of {c:9}: racemate (top) and (S)-{c:9} (bottom)."}
+      - {style: Caption, text: "{pb:Figure S7.} {p:13C NMR} spectrum of {c:13}."}
+      - {text: "Spectra of {c:10b} and {c:10c} are shown in {p:Figures S8 and S9}; those of {c:3a–d=3a,3b,3c,3d} matched commercial samples."}

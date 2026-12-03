@@ -1,0 +1,27 @@
+{
+ "intended": 131,
+ "found": 130,
+ "missing": 0,
+ "by_rule_reference": 124,
+ "queued_uncertain": 6,
+ "pre_review_accuracy": 0.9538,
+ "protected": 147,
+ "protected_kept": 147,
+ "protected_queued": 0,
+ "protected_as_reference": 0
+}
+missing: 0
+wrong_class: 0
+wrong_members: 0
+wrong_expectation: 0
+protected_as_reference: 0
+unkeyed_reference: 0
+items_missing: 0
+items_unexpected: 0
+uncertain intended (6):
+    {"key_id": "manuscript.p11.9", "file": "manuscript.docx", "text": "12b", "rule": "U2", "expected": true, "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 "}
+    {"key_id": "manuscript.p20.4", "file": "manuscript.docx", "text": "12a", "rule": "U3", "expected": true, "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b ar"}
+    {"key_id": "B05.1", "file": "manuscript.docx", "text": "12a", "rule": "U3", "expected": true, "context": "Under air, the yield of 12a fell to 60%."}
+    {"key_id": "si.p15.5", "file": "si.docx", "text": "9", "rule": "U2", "expected": false, "context": "Boronate 8 was purchased. Compounds 10 and 11 were prepared from the correspondi"}
+    {"key_id": "B16.1", "file": "si.docx", "text": "12a", "rule": "U2", "expected": true, "context": "Synthesis of 12a from 7a"}
+    {"key_id": "B16.2", "file": "si.docx", "text": "7a", "rule": "U2", "expected": true, "context": "Synthesis of 12a from 7a"}

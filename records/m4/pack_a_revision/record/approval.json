@@ -1,0 +1,39 @@
+{
+  "approved_by": "Test Author (fixture)",
+  "at": "2026-12-03T17:08:54.712096+00:00",
+  "inputs": {
+    "decisions_sha256": "1320636be1faaf4e1d828d14e493f21ef9cfe2c5ddd418d554e9914df70f9d23",
+    "manifest_sha256": "ad96b06da05eda1e0a99eb5dd729c48b7b6f2997c69952bb8f3b106bada5a261",
+    "mapping_sha256": "10d9fe89aac3cd099c3be1729e06ca7d32c691489efb229ee6858724216b339e",
+    "occurrences_sha256": "5132f19556e2d607957dc99906381f2dde331af25b48f270920decfa85a9dc8b"
+  },
+  "plan_sha256": "21fa527dfa5619f3b7881febdb5c2f5a1a7ccc6a5ee1d6b38ba77f587da6cc6d",
+  "schema": 1,
+  "sources": [
+    {
+      "file": "figure1.cdxml",
+      "sha256": "ae3043c6fa1a613e81f4dbb084376057b6d2ddbfe2202f27f3e5f57d0512f515"
+    },
+    {
+      "file": "manuscript.docx",
+      "sha256": "6b58511162376f60e9a62e74a9ea659d9f4e8b9f8f5853b1fe73005f9b9e8eee"
+    },
+    {
+      "file": "scheme1.cdxml",
+      "sha256": "0b85b569fb11a19472e287a3e3eb29278895e90689620673690d899da6dacbcc"
+    },
+    {
+      "file": "scheme2.cdxml",
+      "sha256": "d48df77c697ef48f42883b962c036b08245d106f4521727c9ada3ed64335b9e6"
+    },
+    {
+      "file": "scheme3.cdxml",
+      "sha256": "1a4f02f38b02f43352282b909ade82c72a38e0dd5ac45eca375b51ed2295286b"
+    },
+    {
+      "file": "si.docx",
+      "sha256": "edf20b8036205184e7fabc29a46617293122453313f2e26191d828fd99800536"
+    }
+  ],
+  "statement": "Fixture approval for the M4 run: swap series 7 and 12."
+}

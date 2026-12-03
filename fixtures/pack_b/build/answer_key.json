@@ -1,0 +1,4424 @@
+{
+  "pack": "B",
+  "stale_location": true,
+  "entries": [
+    {
+      "id": "manuscript.p3.1",
+      "container": "manuscript.docx",
+      "passage": "p3",
+      "location": {
+        "story": "body",
+        "block": 3,
+        "paragraph": 3
+      },
+      "kind": "c",
+      "text": "7a–c",
+      "members": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "start": 58,
+      "end": 62,
+      "context": "We report a palladium-catalyzed coupling of aryl bromides 7a–c with boronic acid 2 that gives biaryls 12a–c in up to 91% yield.",
+      "mutation": "B01"
+    },
+    {
+      "id": "manuscript.p3.2",
+      "container": "manuscript.docx",
+      "passage": "p3",
+      "location": {
+        "story": "body",
+        "block": 3,
+        "paragraph": 3
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 81,
+      "end": 82,
+      "context": "We report a palladium-catalyzed coupling of aryl bromides 7a–c with boronic acid 2 that gives biaryls 12a–c in up to 91% yield."
+    },
+    {
+      "id": "manuscript.p3.3",
+      "container": "manuscript.docx",
+      "passage": "p3",
+      "location": {
+        "story": "body",
+        "block": 3,
+        "paragraph": 3
+      },
+      "kind": "c",
+      "text": "12a–c",
+      "members": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "start": 102,
+      "end": 107,
+      "context": "We report a palladium-catalyzed coupling of aryl bromides 7a–c with boronic acid 2 that gives biaryls 12a–c in up to 91% yield."
+    },
+    {
+      "id": "manuscript.p5.1",
+      "container": "manuscript.docx",
+      "passage": "p5",
+      "location": {
+        "story": "body",
+        "block": 5,
+        "paragraph": 5
+      },
+      "kind": "ps",
+      "text": "1,2",
+      "members": [],
+      "start": 42,
+      "end": 45,
+      "context": "Biaryls are common in medicinal chemistry.1,2 Our earlier work3 used aryl iodides. Here we extend it to bromides 7a–c. As shown in Scheme 1, bromide 1 couples with boronic acid 2 to give biaryl 3."
+    },
+    {
+      "id": "manuscript.p5.2",
+      "container": "manuscript.docx",
+      "passage": "p5",
+      "location": {
+        "story": "body",
+        "block": 5,
+        "paragraph": 5
+      },
+      "kind": "ps",
+      "text": "3",
+      "members": [],
+      "start": 62,
+      "end": 63,
+      "context": "Biaryls are common in medicinal chemistry.1,2 Our earlier work3 used aryl iodides. Here we extend it to bromides 7a–c. As shown in Scheme 1, bromide 1 couples with boronic acid 2 to give biaryl 3."
+    },
+    {
+      "id": "manuscript.p5.3",
+      "container": "manuscript.docx",
+      "passage": "p5",
+      "location": {
+        "story": "body",
+        "block": 5,
+        "paragraph": 5
+      },
+      "kind": "c",
+      "text": "7a–c",
+      "members": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "start": 113,
+      "end": 117,
+      "context": "Biaryls are common in medicinal chemistry.1,2 Our earlier work3 used aryl iodides. Here we extend it to bromides 7a–c. As shown in Scheme 1, bromide 1 couples with boronic acid 2 to give biaryl 3."
+    },
+    {
+      "id": "manuscript.p5.4",
+      "container": "manuscript.docx",
+      "passage": "p5",
+      "location": {
+        "story": "body",
+        "block": 5,
+        "paragraph": 5
+      },
+      "kind": "p",
+      "text": "Scheme 1",
+      "members": [],
+      "start": 131,
+      "end": 139,
+      "context": "Biaryls are common in medicinal chemistry.1,2 Our earlier work3 used aryl iodides. Here we extend it to bromides 7a–c. As shown in Scheme 1, bromide 1 couples with boronic acid 2 to give biaryl 3."
+    },
+    {
+      "id": "manuscript.p5.5",
+      "container": "manuscript.docx",
+      "passage": "p5",
+      "location": {
+        "story": "body",
+        "block": 5,
+        "paragraph": 5
+      },
+      "kind": "c",
+      "text": "1",
+      "members": [],
+      "start": 149,
+      "end": 150,
+      "context": "Biaryls are common in medicinal chemistry.1,2 Our earlier work3 used aryl iodides. Here we extend it to bromides 7a–c. As shown in Scheme 1, bromide 1 couples with boronic acid 2 to give biaryl 3."
+    },
+    {
+      "id": "manuscript.p5.6",
+      "container": "manuscript.docx",
+      "passage": "p5",
+      "location": {
+        "story": "body",
+        "block": 5,
+        "paragraph": 5
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 177,
+      "end": 178,
+      "context": "Biaryls are common in medicinal chemistry.1,2 Our earlier work3 used aryl iodides. Here we extend it to bromides 7a–c. As shown in Scheme 1, bromide 1 couples with boronic acid 2 to give biaryl 3."
+    },
+    {
+      "id": "manuscript.p5.7",
+      "container": "manuscript.docx",
+      "passage": "p5",
+      "location": {
+        "story": "body",
+        "block": 5,
+        "paragraph": 5
+      },
+      "kind": "c",
+      "text": "3",
+      "members": [],
+      "start": 194,
+      "end": 195,
+      "context": "Biaryls are common in medicinal chemistry.1,2 Our earlier work3 used aryl iodides. Here we extend it to bromides 7a–c. As shown in Scheme 1, bromide 1 couples with boronic acid 2 to give biaryl 3."
+    },
+    {
+      "id": "manuscript.p7.1",
+      "container": "manuscript.docx",
+      "passage": "p7",
+      "location": {
+        "story": "body",
+        "block": 7,
+        "paragraph": 7
+      },
+      "kind": "pb",
+      "text": "Scheme 1",
+      "members": [],
+      "start": 0,
+      "end": 8,
+      "context": "Scheme 1. Model coupling of 1 and 2."
+    },
+    {
+      "id": "manuscript.p7.2",
+      "container": "manuscript.docx",
+      "passage": "p7",
+      "location": {
+        "story": "body",
+        "block": 7,
+        "paragraph": 7
+      },
+      "kind": "c",
+      "text": "1",
+      "members": [],
+      "start": 28,
+      "end": 29,
+      "context": "Scheme 1. Model coupling of 1 and 2."
+    },
+    {
+      "id": "manuscript.p7.3",
+      "container": "manuscript.docx",
+      "passage": "p7",
+      "location": {
+        "story": "body",
+        "block": 7,
+        "paragraph": 7
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 34,
+      "end": 35,
+      "context": "Scheme 1. Model coupling of 1 and 2."
+    },
+    {
+      "id": "manuscript.p9.1",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "c",
+      "text": "1",
+      "members": [],
+      "start": 35,
+      "end": 36,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.2",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 42,
+      "end": 43,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.3",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "Table 1",
+      "members": [],
+      "start": 45,
+      "end": 52,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.4",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "Pd(OAc)2",
+      "members": [],
+      "start": 60,
+      "end": 68,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.5",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "c",
+      "text": "3",
+      "members": [],
+      "start": 79,
+      "end": 80,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.6",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "7%",
+      "members": [],
+      "start": 100,
+      "end": 102,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.7",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "2 h",
+      "members": [],
+      "start": 115,
+      "end": 118,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.8",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "entry 1",
+      "members": [],
+      "start": 120,
+      "end": 127,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.9",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "5 mol %",
+      "members": [],
+      "start": 135,
+      "end": 142,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.10",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "Pd(PPh3)4",
+      "members": [],
+      "start": 143,
+      "end": 152,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.11",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "2 equiv",
+      "members": [],
+      "start": 157,
+      "end": 164,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.12",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "1,4-dioxane",
+      "members": [],
+      "start": 177,
+      "end": 188,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.13",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "12 h",
+      "members": [],
+      "start": 202,
+      "end": 206,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.14",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "c",
+      "text": "3",
+      "members": [],
+      "start": 221,
+      "end": 222,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p9.15",
+      "container": "manuscript.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "entry 3",
+      "members": [],
+      "start": 236,
+      "end": 243,
+      "context": "We first optimized the coupling of 1 with 2 (Table 1). With Pd(OAc)2, compound 3 was formed in only 7% yield after 2 h (entry 1). With 5 mol % Pd(PPh3)4 and 2 equiv of K2CO3 in 1,4-dioxane at 80 °C for 12 h, the yield of 3 rose to 87% (entry 3)."
+    },
+    {
+      "id": "manuscript.p10.1",
+      "container": "manuscript.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "pb",
+      "text": "Table 1",
+      "members": [],
+      "start": 0,
+      "end": 7,
+      "context": "Table 1. Optimization of the coupling of 1 with 2."
+    },
+    {
+      "id": "manuscript.p10.2",
+      "container": "manuscript.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "c",
+      "text": "1",
+      "members": [],
+      "start": 41,
+      "end": 42,
+      "context": "Table 1. Optimization of the coupling of 1 with 2."
+    },
+    {
+      "id": "manuscript.p10.3",
+      "container": "manuscript.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 48,
+      "end": 49,
+      "context": "Table 1. Optimization of the coupling of 1 with 2."
+    },
+    {
+      "id": "manuscript.t1.r1.c4.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r1.c4",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 1,
+        "column": 4
+      },
+      "kind": "c",
+      "text": "3",
+      "members": [],
+      "start": 9,
+      "end": 10,
+      "context": "yield of 3 (%)"
+    },
+    {
+      "id": "manuscript.t1.r2.c1.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r2.c1",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 2,
+        "column": 1
+      },
+      "kind": "p",
+      "text": "1",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "1"
+    },
+    {
+      "id": "manuscript.t1.r2.c2.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r2.c2",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 2,
+        "column": 2
+      },
+      "kind": "p",
+      "text": "Pd(OAc)2",
+      "members": [],
+      "start": 0,
+      "end": 8,
+      "context": "Pd(OAc)2 (5)"
+    },
+    {
+      "id": "manuscript.t1.r2.c2.2",
+      "container": "manuscript.docx",
+      "passage": "t1.r2.c2",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 2,
+        "column": 2
+      },
+      "kind": "p",
+      "text": "5",
+      "members": [],
+      "start": 10,
+      "end": 11,
+      "context": "Pd(OAc)2 (5)"
+    },
+    {
+      "id": "manuscript.t1.r2.c3.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r2.c3",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 2,
+        "column": 3
+      },
+      "kind": "p",
+      "text": "2",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "2"
+    },
+    {
+      "id": "manuscript.t1.r2.c4.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r2.c4",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 2,
+        "column": 4
+      },
+      "kind": "p",
+      "text": "7",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "7"
+    },
+    {
+      "id": "manuscript.t1.r3.c1.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r3.c1",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 3,
+        "column": 1
+      },
+      "kind": "p",
+      "text": "2",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "2"
+    },
+    {
+      "id": "manuscript.t1.r3.c2.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r3.c2",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 3,
+        "column": 2
+      },
+      "kind": "p",
+      "text": "Pd(PPh3)4",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Pd(PPh3)4 (1)"
+    },
+    {
+      "id": "manuscript.t1.r3.c2.2",
+      "container": "manuscript.docx",
+      "passage": "t1.r3.c2",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 3,
+        "column": 2
+      },
+      "kind": "p",
+      "text": "1",
+      "members": [],
+      "start": 11,
+      "end": 12,
+      "context": "Pd(PPh3)4 (1)"
+    },
+    {
+      "id": "manuscript.t1.r3.c3.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r3.c3",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 3,
+        "column": 3
+      },
+      "kind": "p",
+      "text": "12",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "12"
+    },
+    {
+      "id": "manuscript.t1.r4.c1.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r4.c1",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 4,
+        "column": 1
+      },
+      "kind": "p",
+      "text": "3",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "3"
+    },
+    {
+      "id": "manuscript.t1.r4.c2.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r4.c2",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 4,
+        "column": 2
+      },
+      "kind": "p",
+      "text": "Pd(PPh3)4",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Pd(PPh3)4 (5)"
+    },
+    {
+      "id": "manuscript.t1.r4.c2.2",
+      "container": "manuscript.docx",
+      "passage": "t1.r4.c2",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 4,
+        "column": 2
+      },
+      "kind": "p",
+      "text": "5",
+      "members": [],
+      "start": 11,
+      "end": 12,
+      "context": "Pd(PPh3)4 (5)"
+    },
+    {
+      "id": "manuscript.t1.r4.c3.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r4.c3",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 4,
+        "column": 3
+      },
+      "kind": "p",
+      "text": "12",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "12"
+    },
+    {
+      "id": "manuscript.t1.r5.c1.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r5.c1",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 5,
+        "column": 1
+      },
+      "kind": "p",
+      "text": "4",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "4"
+    },
+    {
+      "id": "manuscript.t1.r5.c2.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r5.c2",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 5,
+        "column": 2
+      },
+      "kind": "p",
+      "text": "Pd(PPh3)4",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Pd(PPh3)4 (10)"
+    },
+    {
+      "id": "manuscript.t1.r5.c2.2",
+      "container": "manuscript.docx",
+      "passage": "t1.r5.c2",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 5,
+        "column": 2
+      },
+      "kind": "p",
+      "text": "10",
+      "members": [],
+      "start": 11,
+      "end": 13,
+      "context": "Pd(PPh3)4 (10)"
+    },
+    {
+      "id": "manuscript.t1.r5.c3.1",
+      "container": "manuscript.docx",
+      "passage": "t1.r5.c3",
+      "location": {
+        "story": "table",
+        "block": 11,
+        "table": 1,
+        "row": 5,
+        "column": 3
+      },
+      "kind": "p",
+      "text": "12",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "12"
+    },
+    {
+      "id": "manuscript.p11.1",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 56,
+      "end": 58,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p11.2",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "7b",
+      "members": [],
+      "start": 60,
+      "end": 62,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p11.3",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "7c",
+      "members": [],
+      "start": 67,
+      "end": 69,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p11.4",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "p",
+      "text": "Scheme 2",
+      "members": [],
+      "start": 71,
+      "end": 79,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "mutation": "B08",
+      "expect_class": "protected",
+      "expect_flags": [
+        "field_result"
+      ]
+    },
+    {
+      "id": "manuscript.p11.5",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "p",
+      "text": "Table 2",
+      "members": [],
+      "start": 84,
+      "end": 91,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p11.6",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 108,
+      "end": 110,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p11.7",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 116,
+      "end": 119,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "mutation": "B02"
+    },
+    {
+      "id": "manuscript.p11.8",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "7b",
+      "members": [],
+      "start": 147,
+      "end": 149,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "mutation": "B03"
+    },
+    {
+      "id": "manuscript.p11.9",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "12b",
+      "members": [],
+      "start": 155,
+      "end": 158,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "mutation": "B04",
+      "expect_class": "uncertain"
+    },
+    {
+      "id": "manuscript.fn1.1",
+      "container": "manuscript.docx",
+      "passage": "fn1",
+      "location": {
+        "story": "footnote",
+        "number": "1"
+      },
+      "kind": "c",
+      "text": "12c",
+      "members": [],
+      "start": 48,
+      "end": 51,
+      "context": "Yields refer to isolated material. The yield of 12c was determined by 1H NMR against an internal standard."
+    },
+    {
+      "id": "manuscript.fn1.2",
+      "container": "manuscript.docx",
+      "passage": "fn1",
+      "location": {
+        "story": "footnote",
+        "number": "1"
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 70,
+      "end": 76,
+      "context": "Yields refer to isolated material. The yield of 12c was determined by 1H NMR against an internal standard."
+    },
+    {
+      "id": "manuscript.p11.10",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "7c",
+      "members": [],
+      "start": 182,
+      "end": 184,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p11.11",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "12c",
+      "members": [],
+      "start": 207,
+      "end": 210,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p11.12",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "p",
+      "text": "12%",
+      "members": [],
+      "start": 219,
+      "end": 222,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p11.13",
+      "container": "manuscript.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 11
+      },
+      "kind": "p",
+      "text": "12 h",
+      "members": [],
+      "start": 235,
+      "end": 239,
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield.1 Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h."
+    },
+    {
+      "id": "manuscript.p13.1",
+      "container": "manuscript.docx",
+      "passage": "p13",
+      "location": {
+        "story": "body",
+        "block": 14,
+        "paragraph": 13
+      },
+      "kind": "pb",
+      "text": "Scheme 2",
+      "members": [],
+      "start": 0,
+      "end": 8,
+      "context": "Scheme 2. Coupling of 7a–c to give 12a–c."
+    },
+    {
+      "id": "manuscript.p13.2",
+      "container": "manuscript.docx",
+      "passage": "p13",
+      "location": {
+        "story": "body",
+        "block": 14,
+        "paragraph": 13
+      },
+      "kind": "c",
+      "text": "7a–c",
+      "members": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "start": 22,
+      "end": 26,
+      "context": "Scheme 2. Coupling of 7a–c to give 12a–c."
+    },
+    {
+      "id": "manuscript.p13.3",
+      "container": "manuscript.docx",
+      "passage": "p13",
+      "location": {
+        "story": "body",
+        "block": 14,
+        "paragraph": 13
+      },
+      "kind": "c",
+      "text": "12a–c",
+      "members": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "start": 35,
+      "end": 40,
+      "context": "Scheme 2. Coupling of 7a–c to give 12a–c."
+    },
+    {
+      "id": "manuscript.p14.1",
+      "container": "manuscript.docx",
+      "passage": "p14",
+      "location": {
+        "story": "body",
+        "block": 15,
+        "paragraph": 14
+      },
+      "kind": "pb",
+      "text": "Table 2",
+      "members": [],
+      "start": 0,
+      "end": 7,
+      "context": "Table 2. Scope of the coupling."
+    },
+    {
+      "id": "manuscript.t2.r2.c1.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r2.c1",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 2,
+        "column": 1
+      },
+      "kind": "p",
+      "text": "1",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "1"
+    },
+    {
+      "id": "manuscript.t2.r2.c2.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r2.c2",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 2,
+        "column": 2
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7a"
+    },
+    {
+      "id": "manuscript.t2.r2.c3.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r2.c3",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 2,
+        "column": 3
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12a"
+    },
+    {
+      "id": "manuscript.t2.r3.c1.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r3.c1",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 3,
+        "column": 1
+      },
+      "kind": "p",
+      "text": "2",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "2"
+    },
+    {
+      "id": "manuscript.t2.r3.c2.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r3.c2",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 3,
+        "column": 2
+      },
+      "kind": "c",
+      "text": "7b",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7b"
+    },
+    {
+      "id": "manuscript.t2.r3.c3.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r3.c3",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 3,
+        "column": 3
+      },
+      "kind": "c",
+      "text": "12b",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12b"
+    },
+    {
+      "id": "manuscript.t2.r4.c1.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r4.c1",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 4,
+        "column": 1
+      },
+      "kind": "p",
+      "text": "3",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "3"
+    },
+    {
+      "id": "manuscript.t2.r4.c2.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r4.c2",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 4,
+        "column": 2
+      },
+      "kind": "c",
+      "text": "7c",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7c"
+    },
+    {
+      "id": "manuscript.t2.r4.c3.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r4.c3",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 4,
+        "column": 3
+      },
+      "kind": "c",
+      "text": "12c",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12c"
+    },
+    {
+      "id": "manuscript.t2.r4.c4.1",
+      "container": "manuscript.docx",
+      "passage": "t2.r4.c4",
+      "location": {
+        "story": "table",
+        "block": 16,
+        "table": 2,
+        "row": 4,
+        "column": 4
+      },
+      "kind": "p",
+      "text": "12",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "12"
+    },
+    {
+      "id": "manuscript.p15.1",
+      "container": "manuscript.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 15
+      },
+      "kind": "c",
+      "text": "8",
+      "members": [],
+      "start": 9,
+      "end": 10,
+      "context": "Boronate 8 could replace 2 without loss of yield, and heteroaryl products 10 and 11 were also accessible (Figure 1).",
+      "mutation": "B06"
+    },
+    {
+      "id": "manuscript.p15.2",
+      "container": "manuscript.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 15
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 25,
+      "end": 26,
+      "context": "Boronate 8 could replace 2 without loss of yield, and heteroaryl products 10 and 11 were also accessible (Figure 1).",
+      "mutation": "B06"
+    },
+    {
+      "id": "manuscript.p15.3",
+      "container": "manuscript.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 15
+      },
+      "kind": "c",
+      "text": "10",
+      "members": [],
+      "start": 74,
+      "end": 76,
+      "context": "Boronate 8 could replace 2 without loss of yield, and heteroaryl products 10 and 11 were also accessible (Figure 1).",
+      "mutation": "B06"
+    },
+    {
+      "id": "manuscript.p15.4",
+      "container": "manuscript.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 15
+      },
+      "kind": "c",
+      "text": "11",
+      "members": [],
+      "start": 81,
+      "end": 83,
+      "context": "Boronate 8 could replace 2 without loss of yield, and heteroaryl products 10 and 11 were also accessible (Figure 1).",
+      "mutation": "B06"
+    },
+    {
+      "id": "manuscript.p15.5",
+      "container": "manuscript.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 15
+      },
+      "kind": "p",
+      "text": "Figure 1",
+      "members": [],
+      "start": 106,
+      "end": 114,
+      "context": "Boronate 8 could replace 2 without loss of yield, and heteroaryl products 10 and 11 were also accessible (Figure 1).",
+      "mutation": "B06"
+    },
+    {
+      "id": "manuscript.p17.1",
+      "container": "manuscript.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 19,
+        "paragraph": 17
+      },
+      "kind": "pb",
+      "text": "Figure 1",
+      "members": [],
+      "start": 0,
+      "end": 8,
+      "context": "Figure 1. Boronate 8, byproduct 9 and heteroaryl products 10 and 11."
+    },
+    {
+      "id": "manuscript.p17.2",
+      "container": "manuscript.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 19,
+        "paragraph": 17
+      },
+      "kind": "c",
+      "text": "8",
+      "members": [],
+      "start": 19,
+      "end": 20,
+      "context": "Figure 1. Boronate 8, byproduct 9 and heteroaryl products 10 and 11."
+    },
+    {
+      "id": "manuscript.p17.3",
+      "container": "manuscript.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 19,
+        "paragraph": 17
+      },
+      "kind": "c",
+      "text": "9",
+      "members": [],
+      "start": 32,
+      "end": 33,
+      "context": "Figure 1. Boronate 8, byproduct 9 and heteroaryl products 10 and 11."
+    },
+    {
+      "id": "manuscript.p17.4",
+      "container": "manuscript.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 19,
+        "paragraph": 17
+      },
+      "kind": "c",
+      "text": "10",
+      "members": [],
+      "start": 58,
+      "end": 60,
+      "context": "Figure 1. Boronate 8, byproduct 9 and heteroaryl products 10 and 11."
+    },
+    {
+      "id": "manuscript.p17.5",
+      "container": "manuscript.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 19,
+        "paragraph": 17
+      },
+      "kind": "c",
+      "text": "11",
+      "members": [],
+      "start": 65,
+      "end": 67,
+      "context": "Figure 1. Boronate 8, byproduct 9 and heteroaryl products 10 and 11."
+    },
+    {
+      "id": "manuscript.p18.1",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "c",
+      "text": "4",
+      "members": [],
+      "start": 8,
+      "end": 9,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.2",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "c",
+      "text": "5",
+      "members": [],
+      "start": 25,
+      "end": 26,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.3",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "c",
+      "text": "6",
+      "members": [],
+      "start": 51,
+      "end": 52,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.4",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "p",
+      "text": "Scheme S2",
+      "members": [],
+      "start": 80,
+      "end": 89,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.5",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "c",
+      "text": "4",
+      "members": [],
+      "start": 130,
+      "end": 131,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.6",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "p",
+      "text": "4 Å",
+      "members": [],
+      "start": 147,
+      "end": 150,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.7",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "c",
+      "text": "5",
+      "members": [],
+      "start": 178,
+      "end": 179,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.8",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "p",
+      "text": "2-propanol",
+      "members": [],
+      "start": 204,
+      "end": 214,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.9",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "p",
+      "text": "C7",
+      "members": [],
+      "start": 220,
+      "end": 222,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.10",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 240,
+      "end": 242,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.11",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "p",
+      "text": "2.31 ppm",
+      "members": [],
+      "start": 254,
+      "end": 262,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.12",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 275,
+      "end": 278,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p18.13",
+      "container": "manuscript.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 20,
+        "paragraph": 18
+      },
+      "kind": "p",
+      "text": "2.39 ppm",
+      "members": [],
+      "start": 282,
+      "end": 290,
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm."
+    },
+    {
+      "id": "manuscript.p20.1",
+      "container": "manuscript.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 20
+      },
+      "kind": "c",
+      "text": "7a–c",
+      "members": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "start": 9,
+      "end": 13,
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully."
+    },
+    {
+      "id": "manuscript.p20.2",
+      "container": "manuscript.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 20
+      },
+      "kind": "c",
+      "text": "12a–c",
+      "members": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "start": 39,
+      "end": 44,
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully."
+    },
+    {
+      "id": "manuscript.p20.3",
+      "container": "manuscript.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 20
+      },
+      "kind": "p",
+      "text": "1",
+      "members": [],
+      "start": 48,
+      "end": 49,
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully."
+    },
+    {
+      "id": "manuscript.p20.4",
+      "container": "manuscript.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 20
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 66,
+      "end": 69,
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully.",
+      "mutation": "B09",
+      "expect_class": "uncertain",
+      "expect_flags": [
+        "field_result"
+      ]
+    },
+    {
+      "id": "manuscript.p20.5",
+      "container": "manuscript.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 20
+      },
+      "kind": "c",
+      "text": "12b",
+      "members": [],
+      "start": 74,
+      "end": 77,
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully."
+    },
+    {
+      "id": "manuscript.p20.6",
+      "container": "manuscript.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 20
+      },
+      "kind": "ps",
+      "text": "9",
+      "members": [],
+      "start": 88,
+      "end": 89,
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully."
+    },
+    {
+      "id": "manuscript.p20.7",
+      "container": "manuscript.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 20
+      },
+      "kind": "c",
+      "text": "12c",
+      "members": [],
+      "start": 90,
+      "end": 93,
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully."
+    },
+    {
+      "id": "manuscript.p22.1",
+      "container": "manuscript.docx",
+      "passage": "p22",
+      "location": {
+        "story": "body",
+        "block": 24,
+        "paragraph": 22
+      },
+      "kind": "p",
+      "text": "(1)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(1) Able, A. J. Test Synth. 2019, 11, 100."
+    },
+    {
+      "id": "manuscript.p22.2",
+      "container": "manuscript.docx",
+      "passage": "p22",
+      "location": {
+        "story": "body",
+        "block": 24,
+        "paragraph": 22
+      },
+      "kind": "p",
+      "text": "11",
+      "members": [],
+      "start": 34,
+      "end": 36,
+      "context": "(1) Able, A. J. Test Synth. 2019, 11, 100."
+    },
+    {
+      "id": "manuscript.p23.1",
+      "container": "manuscript.docx",
+      "passage": "p23",
+      "location": {
+        "story": "body",
+        "block": 25,
+        "paragraph": 23
+      },
+      "kind": "p",
+      "text": "(2)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(2) Baker, B. J. Test Synth. 2020, 12, 250."
+    },
+    {
+      "id": "manuscript.p23.2",
+      "container": "manuscript.docx",
+      "passage": "p23",
+      "location": {
+        "story": "body",
+        "block": 25,
+        "paragraph": 23
+      },
+      "kind": "p",
+      "text": "12",
+      "members": [],
+      "start": 35,
+      "end": 37,
+      "context": "(2) Baker, B. J. Test Synth. 2020, 12, 250."
+    },
+    {
+      "id": "manuscript.p24.1",
+      "container": "manuscript.docx",
+      "passage": "p24",
+      "location": {
+        "story": "body",
+        "block": 26,
+        "paragraph": 24
+      },
+      "kind": "p",
+      "text": "(3)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(3) Chen, C. Test Lett. 2021, 3, 77."
+    },
+    {
+      "id": "manuscript.p24.2",
+      "container": "manuscript.docx",
+      "passage": "p24",
+      "location": {
+        "story": "body",
+        "block": 26,
+        "paragraph": 24
+      },
+      "kind": "p",
+      "text": "3",
+      "members": [],
+      "start": 30,
+      "end": 31,
+      "context": "(3) Chen, C. Test Lett. 2021, 3, 77."
+    },
+    {
+      "id": "manuscript.p25.1",
+      "container": "manuscript.docx",
+      "passage": "p25",
+      "location": {
+        "story": "body",
+        "block": 27,
+        "paragraph": 25
+      },
+      "kind": "p",
+      "text": "(4)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(4) Diaz, D. Test Lett. 2021, 3, 410."
+    },
+    {
+      "id": "manuscript.p25.2",
+      "container": "manuscript.docx",
+      "passage": "p25",
+      "location": {
+        "story": "body",
+        "block": 27,
+        "paragraph": 25
+      },
+      "kind": "p",
+      "text": "3",
+      "members": [],
+      "start": 30,
+      "end": 31,
+      "context": "(4) Diaz, D. Test Lett. 2021, 3, 410."
+    },
+    {
+      "id": "manuscript.p26.1",
+      "container": "manuscript.docx",
+      "passage": "p26",
+      "location": {
+        "story": "body",
+        "block": 28,
+        "paragraph": 26
+      },
+      "kind": "p",
+      "text": "(5)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(5) Evans, E. Org. Test 2022, 8, 15."
+    },
+    {
+      "id": "manuscript.p26.2",
+      "container": "manuscript.docx",
+      "passage": "p26",
+      "location": {
+        "story": "body",
+        "block": 28,
+        "paragraph": 26
+      },
+      "kind": "p",
+      "text": "8",
+      "members": [],
+      "start": 30,
+      "end": 31,
+      "context": "(5) Evans, E. Org. Test 2022, 8, 15."
+    },
+    {
+      "id": "manuscript.p27.1",
+      "container": "manuscript.docx",
+      "passage": "p27",
+      "location": {
+        "story": "body",
+        "block": 29,
+        "paragraph": 27
+      },
+      "kind": "p",
+      "text": "(6)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(6) Fox, F. Org. Test 2022, 8, 902."
+    },
+    {
+      "id": "manuscript.p27.2",
+      "container": "manuscript.docx",
+      "passage": "p27",
+      "location": {
+        "story": "body",
+        "block": 29,
+        "paragraph": 27
+      },
+      "kind": "p",
+      "text": "8",
+      "members": [],
+      "start": 28,
+      "end": 29,
+      "context": "(6) Fox, F. Org. Test 2022, 8, 902."
+    },
+    {
+      "id": "manuscript.p28.1",
+      "container": "manuscript.docx",
+      "passage": "p28",
+      "location": {
+        "story": "body",
+        "block": 30,
+        "paragraph": 28
+      },
+      "kind": "p",
+      "text": "(7)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(7) Gray, G. Test Lett. 2023, 7, 77."
+    },
+    {
+      "id": "manuscript.p28.2",
+      "container": "manuscript.docx",
+      "passage": "p28",
+      "location": {
+        "story": "body",
+        "block": 30,
+        "paragraph": 28
+      },
+      "kind": "p",
+      "text": "7",
+      "members": [],
+      "start": 30,
+      "end": 31,
+      "context": "(7) Gray, G. Test Lett. 2023, 7, 77."
+    },
+    {
+      "id": "manuscript.p29.1",
+      "container": "manuscript.docx",
+      "passage": "p29",
+      "location": {
+        "story": "body",
+        "block": 31,
+        "paragraph": 29
+      },
+      "kind": "p",
+      "text": "(8)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(8) Hall, H. J. Test Synth. 2024, 16, 31."
+    },
+    {
+      "id": "manuscript.p30.1",
+      "container": "manuscript.docx",
+      "passage": "p30",
+      "location": {
+        "story": "body",
+        "block": 32,
+        "paragraph": 30
+      },
+      "kind": "p",
+      "text": "(9)",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "(9) Iyer, I. J. Test Synth. 2025, 17, 640."
+    },
+    {
+      "id": "B05.1",
+      "container": "manuscript.docx",
+      "passage": "B05",
+      "location": {
+        "story": "body"
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 24,
+      "end": 27,
+      "mutation": "B05",
+      "context": "Under air, the yield of 12a fell to 60%.",
+      "expect_class": "uncertain",
+      "expect_flags": [
+        "tracked_insert"
+      ]
+    },
+    {
+      "id": "B07.1",
+      "container": "manuscript.docx",
+      "passage": "B07",
+      "location": {
+        "story": "textbox"
+      },
+      "kind": "c",
+      "text": "10",
+      "members": [],
+      "start": 6,
+      "end": 8,
+      "mutation": "B07",
+      "context": "Note: 10 and 11 are new compounds."
+    },
+    {
+      "id": "B07.2",
+      "container": "manuscript.docx",
+      "passage": "B07",
+      "location": {
+        "story": "textbox"
+      },
+      "kind": "c",
+      "text": "11",
+      "members": [],
+      "start": 13,
+      "end": 15,
+      "mutation": "B07",
+      "context": "Note: 10 and 11 are new compounds."
+    },
+    {
+      "id": "B11.1",
+      "container": "manuscript.docx",
+      "passage": "B11",
+      "location": {
+        "story": "endnote"
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 20,
+      "end": 22,
+      "mutation": "B11",
+      "context": "Iodide analogues of 7a were not examined."
+    },
+    {
+      "id": "B12.1",
+      "container": "manuscript.docx",
+      "passage": "B12",
+      "location": {
+        "story": "comment"
+      },
+      "kind": "u",
+      "text": "7c",
+      "members": [],
+      "start": 7,
+      "end": 9,
+      "mutation": "B12",
+      "context": "Should 7c get a new number?",
+      "expect_class": "uncertain",
+      "expect_flags": [
+        "comment"
+      ]
+    },
+    {
+      "id": "si.p3.1",
+      "container": "si.docx",
+      "passage": "p3",
+      "location": {
+        "story": "body",
+        "block": 3,
+        "paragraph": 3
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 0,
+      "end": 6,
+      "context": "1H NMR spectra were recorded at 400 MHz in CDCl3 (δ 7.26 ppm). Extracts were dried over Na2SO4."
+    },
+    {
+      "id": "si.p3.2",
+      "container": "si.docx",
+      "passage": "p3",
+      "location": {
+        "story": "body",
+        "block": 3,
+        "paragraph": 3
+      },
+      "kind": "p",
+      "text": "7.26 ppm",
+      "members": [],
+      "start": 52,
+      "end": 60,
+      "context": "1H NMR spectra were recorded at 400 MHz in CDCl3 (δ 7.26 ppm). Extracts were dried over Na2SO4."
+    },
+    {
+      "id": "si.p4.1",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "1.0 mmol",
+      "members": [],
+      "start": 35,
+      "end": 43,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.2",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 59,
+      "end": 60,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.3",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "1.2 mmol",
+      "members": [],
+      "start": 62,
+      "end": 70,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.4",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "Pd(PPh3)4",
+      "members": [],
+      "start": 73,
+      "end": 82,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.5",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "5 mol %",
+      "members": [],
+      "start": 84,
+      "end": 91,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.6",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "2 equiv",
+      "members": [],
+      "start": 104,
+      "end": 111,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.7",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "1,4-dioxane",
+      "members": [],
+      "start": 129,
+      "end": 140,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.8",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "5 mL",
+      "members": [],
+      "start": 142,
+      "end": 146,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.9",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "12 h",
+      "members": [],
+      "start": 161,
+      "end": 165,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p4.10",
+      "container": "si.docx",
+      "passage": "p4",
+      "location": {
+        "story": "body",
+        "block": 4,
+        "paragraph": 4
+      },
+      "kind": "p",
+      "text": "3 × 10 mL",
+      "members": [],
+      "start": 205,
+      "end": 214,
+      "context": "General Procedure A. Aryl bromide (1.0 mmol), boronic acid 2 (1.2 mmol), Pd(PPh3)4 (5 mol %) and K2CO3 (2 equiv) were stirred in 1,4-dioxane (5 mL) at 80 °C for 12 h. The mixture was extracted with EtOAc (3 × 10 mL)."
+    },
+    {
+      "id": "si.p6.1",
+      "container": "si.docx",
+      "passage": "p6",
+      "location": {
+        "story": "body",
+        "block": 6,
+        "paragraph": 6
+      },
+      "kind": "pb",
+      "text": "Scheme S1",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Scheme S1. Bromides 7a-c and biaryls 12a–c.",
+      "mutation": "B14"
+    },
+    {
+      "id": "si.p6.2",
+      "container": "si.docx",
+      "passage": "p6",
+      "location": {
+        "story": "body",
+        "block": 6,
+        "paragraph": 6
+      },
+      "kind": "c",
+      "text": "7a-c",
+      "members": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "start": 20,
+      "end": 24,
+      "context": "Scheme S1. Bromides 7a-c and biaryls 12a–c.",
+      "mutation": "B14"
+    },
+    {
+      "id": "si.p6.3",
+      "container": "si.docx",
+      "passage": "p6",
+      "location": {
+        "story": "body",
+        "block": 6,
+        "paragraph": 6
+      },
+      "kind": "c",
+      "text": "12a–c",
+      "members": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "start": 37,
+      "end": 42,
+      "context": "Scheme S1. Bromides 7a-c and biaryls 12a–c.",
+      "mutation": "B14"
+    },
+    {
+      "id": "si.p8.1",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "pb",
+      "text": "4-Methoxybiphenyl",
+      "members": [],
+      "start": 0,
+      "end": 17,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.2",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "c",
+      "text": "3",
+      "members": [],
+      "start": 19,
+      "end": 20,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H).",
+      "mutation": "B15",
+      "expect_class": "reference"
+    },
+    {
+      "id": "si.p8.3",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "c",
+      "text": "1",
+      "members": [],
+      "start": 37,
+      "end": 38,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.4",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "1.0 mmol",
+      "members": [],
+      "start": 48,
+      "end": 56,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.5",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 109,
+      "end": 115,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.6",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "7.55",
+      "members": [],
+      "start": 135,
+      "end": 139,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.7",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "8.0 Hz",
+      "members": [],
+      "start": 148,
+      "end": 154,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.8",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "7.42",
+      "members": [],
+      "start": 161,
+      "end": 165,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.9",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "7.5 Hz",
+      "members": [],
+      "start": 174,
+      "end": 180,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.10",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "6.98",
+      "members": [],
+      "start": 187,
+      "end": 191,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.11",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "8.0 Hz",
+      "members": [],
+      "start": 200,
+      "end": 206,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p8.12",
+      "container": "si.docx",
+      "passage": "p8",
+      "location": {
+        "story": "body",
+        "block": 8,
+        "paragraph": 8
+      },
+      "kind": "p",
+      "text": "3.86",
+      "members": [],
+      "start": 213,
+      "end": 217,
+      "context": "4-Methoxybiphenyl (3). Prepared from 1 (187 mg, 1.0 mmol) by General Procedure A. White solid (160 mg, 87%). 1H NMR (400 MHz, CDCl3) δ 7.55 (d, J = 8.0 Hz, 2H), 7.42 (t, J = 7.5 Hz, 2H), 6.98 (d, J = 8.0 Hz, 2H), 3.86 (s, 3H)."
+    },
+    {
+      "id": "si.p9.1",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "pb",
+      "text": "4-Methylbiphenyl",
+      "members": [],
+      "start": 0,
+      "end": 16,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.2",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 18,
+      "end": 21,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.3",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 38,
+      "end": 40,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.4",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "1.0 mmol",
+      "members": [],
+      "start": 50,
+      "end": 58,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.5",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 113,
+      "end": 119,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.6",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "7.58",
+      "members": [],
+      "start": 139,
+      "end": 143,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.7",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "7.49",
+      "members": [],
+      "start": 153,
+      "end": 157,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.8",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "7.25",
+      "members": [],
+      "start": 167,
+      "end": 171,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.9",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "p",
+      "text": "2.39",
+      "members": [],
+      "start": 181,
+      "end": 185,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p9.10",
+      "container": "si.docx",
+      "passage": "p9",
+      "location": {
+        "story": "body",
+        "block": 9,
+        "paragraph": 9
+      },
+      "kind": "ps",
+      "text": "9",
+      "members": [],
+      "start": 221,
+      "end": 222,
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9"
+    },
+    {
+      "id": "si.p10.1",
+      "container": "si.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "pb",
+      "text": "4-Fluorobiphenyl",
+      "members": [],
+      "start": 0,
+      "end": 16,
+      "context": "4-Fluorobiphenyl (12b). Prepared from 7b (175 mg, 1.0 mmol) by General Procedure A. White solid (134 mg, 78%). 19F NMR (376 MHz, CDCl3) δ −116.2."
+    },
+    {
+      "id": "si.p10.2",
+      "container": "si.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "c",
+      "text": "12b",
+      "members": [],
+      "start": 18,
+      "end": 21,
+      "context": "4-Fluorobiphenyl (12b). Prepared from 7b (175 mg, 1.0 mmol) by General Procedure A. White solid (134 mg, 78%). 19F NMR (376 MHz, CDCl3) δ −116.2."
+    },
+    {
+      "id": "si.p10.3",
+      "container": "si.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "c",
+      "text": "7b",
+      "members": [],
+      "start": 38,
+      "end": 40,
+      "context": "4-Fluorobiphenyl (12b). Prepared from 7b (175 mg, 1.0 mmol) by General Procedure A. White solid (134 mg, 78%). 19F NMR (376 MHz, CDCl3) δ −116.2."
+    },
+    {
+      "id": "si.p10.4",
+      "container": "si.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "p",
+      "text": "1.0 mmol",
+      "members": [],
+      "start": 50,
+      "end": 58,
+      "context": "4-Fluorobiphenyl (12b). Prepared from 7b (175 mg, 1.0 mmol) by General Procedure A. White solid (134 mg, 78%). 19F NMR (376 MHz, CDCl3) δ −116.2."
+    },
+    {
+      "id": "si.p10.5",
+      "container": "si.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "p",
+      "text": "19F NMR",
+      "members": [],
+      "start": 111,
+      "end": 118,
+      "context": "4-Fluorobiphenyl (12b). Prepared from 7b (175 mg, 1.0 mmol) by General Procedure A. White solid (134 mg, 78%). 19F NMR (376 MHz, CDCl3) δ −116.2."
+    },
+    {
+      "id": "si.p10.6",
+      "container": "si.docx",
+      "passage": "p10",
+      "location": {
+        "story": "body",
+        "block": 10,
+        "paragraph": 10
+      },
+      "kind": "p",
+      "text": "−116.2",
+      "members": [],
+      "start": 138,
+      "end": 144,
+      "context": "4-Fluorobiphenyl (12b). Prepared from 7b (175 mg, 1.0 mmol) by General Procedure A. White solid (134 mg, 78%). 19F NMR (376 MHz, CDCl3) δ −116.2."
+    },
+    {
+      "id": "si.p11.1",
+      "container": "si.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 11,
+        "paragraph": 11
+      },
+      "kind": "pb",
+      "text": "4-Cyanobiphenyl",
+      "members": [],
+      "start": 0,
+      "end": 15,
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC."
+    },
+    {
+      "id": "si.p11.2",
+      "container": "si.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 11,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "12c",
+      "members": [],
+      "start": 17,
+      "end": 20,
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC."
+    },
+    {
+      "id": "si.p11.3",
+      "container": "si.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 11,
+        "paragraph": 11
+      },
+      "kind": "c",
+      "text": "7c",
+      "members": [],
+      "start": 37,
+      "end": 39,
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC."
+    },
+    {
+      "id": "si.p11.4",
+      "container": "si.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 11,
+        "paragraph": 11
+      },
+      "kind": "p",
+      "text": "1.0 mmol",
+      "members": [],
+      "start": 49,
+      "end": 57,
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC."
+    },
+    {
+      "id": "si.p11.5",
+      "container": "si.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 11,
+        "paragraph": 11
+      },
+      "kind": "p",
+      "text": "12%",
+      "members": [],
+      "start": 106,
+      "end": 109,
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC."
+    },
+    {
+      "id": "si.p11.6",
+      "container": "si.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 11,
+        "paragraph": 11
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 113,
+      "end": 119,
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC."
+    },
+    {
+      "id": "si.p11.7",
+      "container": "si.docx",
+      "passage": "p11",
+      "location": {
+        "story": "body",
+        "block": 11,
+        "paragraph": 11
+      },
+      "kind": "p",
+      "text": "11 mg",
+      "members": [],
+      "start": 121,
+      "end": 126,
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC."
+    },
+    {
+      "id": "si.p12.1",
+      "container": "si.docx",
+      "passage": "p12",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 12
+      },
+      "kind": "pb",
+      "text": "(S)-1-Phenylethanol",
+      "members": [],
+      "start": 0,
+      "end": 19,
+      "context": "(S)-1-Phenylethanol (4). Obtained by reduction of acetophenone;4 96% ee. [α]D −45 (c 1.0, CHCl3)."
+    },
+    {
+      "id": "si.p12.2",
+      "container": "si.docx",
+      "passage": "p12",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 12
+      },
+      "kind": "c",
+      "text": "4",
+      "members": [],
+      "start": 21,
+      "end": 22,
+      "context": "(S)-1-Phenylethanol (4). Obtained by reduction of acetophenone;4 96% ee. [α]D −45 (c 1.0, CHCl3)."
+    },
+    {
+      "id": "si.p12.3",
+      "container": "si.docx",
+      "passage": "p12",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 12
+      },
+      "kind": "ps",
+      "text": "4",
+      "members": [],
+      "start": 63,
+      "end": 64,
+      "context": "(S)-1-Phenylethanol (4). Obtained by reduction of acetophenone;4 96% ee. [α]D −45 (c 1.0, CHCl3)."
+    },
+    {
+      "id": "si.p12.4",
+      "container": "si.docx",
+      "passage": "p12",
+      "location": {
+        "story": "body",
+        "block": 12,
+        "paragraph": 12
+      },
+      "kind": "p",
+      "text": "1.0",
+      "members": [],
+      "start": 85,
+      "end": 88,
+      "context": "(S)-1-Phenylethanol (4). Obtained by reduction of acetophenone;4 96% ee. [α]D −45 (c 1.0, CHCl3)."
+    },
+    {
+      "id": "si.p13.1",
+      "container": "si.docx",
+      "passage": "p13",
+      "location": {
+        "story": "body",
+        "block": 13,
+        "paragraph": 13
+      },
+      "kind": "pb",
+      "text": "Benzyltrimethylammonium bromide",
+      "members": [],
+      "start": 0,
+      "end": 31,
+      "context": "Benzyltrimethylammonium bromide (5). Recrystallized from 2-propanol."
+    },
+    {
+      "id": "si.p13.2",
+      "container": "si.docx",
+      "passage": "p13",
+      "location": {
+        "story": "body",
+        "block": 13,
+        "paragraph": 13
+      },
+      "kind": "c",
+      "text": "5",
+      "members": [],
+      "start": 33,
+      "end": 34,
+      "context": "Benzyltrimethylammonium bromide (5). Recrystallized from 2-propanol."
+    },
+    {
+      "id": "si.p13.3",
+      "container": "si.docx",
+      "passage": "p13",
+      "location": {
+        "story": "body",
+        "block": 13,
+        "paragraph": 13
+      },
+      "kind": "p",
+      "text": "2-propanol",
+      "members": [],
+      "start": 57,
+      "end": 67,
+      "context": "Benzyltrimethylammonium bromide (5). Recrystallized from 2-propanol."
+    },
+    {
+      "id": "si.p14.1",
+      "container": "si.docx",
+      "passage": "p14",
+      "location": {
+        "story": "body",
+        "block": 14,
+        "paragraph": 14
+      },
+      "kind": "pb",
+      "text": "Benzaldehyde-d1",
+      "members": [],
+      "start": 0,
+      "end": 15,
+      "context": "Benzaldehyde-d1 (6). 98% D by 1H NMR."
+    },
+    {
+      "id": "si.p14.2",
+      "container": "si.docx",
+      "passage": "p14",
+      "location": {
+        "story": "body",
+        "block": 14,
+        "paragraph": 14
+      },
+      "kind": "c",
+      "text": "6",
+      "members": [],
+      "start": 17,
+      "end": 18,
+      "context": "Benzaldehyde-d1 (6). 98% D by 1H NMR."
+    },
+    {
+      "id": "si.p14.3",
+      "container": "si.docx",
+      "passage": "p14",
+      "location": {
+        "story": "body",
+        "block": 14,
+        "paragraph": 14
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 30,
+      "end": 36,
+      "context": "Benzaldehyde-d1 (6). 98% D by 1H NMR."
+    },
+    {
+      "id": "si.p15.1",
+      "container": "si.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 15,
+        "paragraph": 15
+      },
+      "kind": "c",
+      "text": "8",
+      "members": [],
+      "start": 9,
+      "end": 10,
+      "context": "Boronate 8 was purchased. Compounds 10 and 11 were prepared from the corresponding bromides and 2 by General Procedure A. Biphenyl (9) was isolated as a byproduct (14 mg, 9%)."
+    },
+    {
+      "id": "si.p15.2",
+      "container": "si.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 15,
+        "paragraph": 15
+      },
+      "kind": "c",
+      "text": "10",
+      "members": [],
+      "start": 36,
+      "end": 38,
+      "context": "Boronate 8 was purchased. Compounds 10 and 11 were prepared from the corresponding bromides and 2 by General Procedure A. Biphenyl (9) was isolated as a byproduct (14 mg, 9%)."
+    },
+    {
+      "id": "si.p15.3",
+      "container": "si.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 15,
+        "paragraph": 15
+      },
+      "kind": "c",
+      "text": "11",
+      "members": [],
+      "start": 43,
+      "end": 45,
+      "context": "Boronate 8 was purchased. Compounds 10 and 11 were prepared from the corresponding bromides and 2 by General Procedure A. Biphenyl (9) was isolated as a byproduct (14 mg, 9%)."
+    },
+    {
+      "id": "si.p15.4",
+      "container": "si.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 15,
+        "paragraph": 15
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 96,
+      "end": 97,
+      "context": "Boronate 8 was purchased. Compounds 10 and 11 were prepared from the corresponding bromides and 2 by General Procedure A. Biphenyl (9) was isolated as a byproduct (14 mg, 9%)."
+    },
+    {
+      "id": "si.p15.5",
+      "container": "si.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 15,
+        "paragraph": 15
+      },
+      "kind": "cp",
+      "text": "9",
+      "members": [],
+      "start": 132,
+      "end": 133,
+      "context": "Boronate 8 was purchased. Compounds 10 and 11 were prepared from the corresponding bromides and 2 by General Procedure A. Biphenyl (9) was isolated as a byproduct (14 mg, 9%)."
+    },
+    {
+      "id": "si.p15.6",
+      "container": "si.docx",
+      "passage": "p15",
+      "location": {
+        "story": "body",
+        "block": 15,
+        "paragraph": 15
+      },
+      "kind": "p",
+      "text": "9%",
+      "members": [],
+      "start": 171,
+      "end": 173,
+      "context": "Boronate 8 was purchased. Compounds 10 and 11 were prepared from the corresponding bromides and 2 by General Procedure A. Biphenyl (9) was isolated as a byproduct (14 mg, 9%)."
+    },
+    {
+      "id": "si.p17.1",
+      "container": "si.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 17
+      },
+      "kind": "pb",
+      "text": "Scheme S2",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Scheme S2. Control substrates 4, 5 and 6."
+    },
+    {
+      "id": "si.p17.2",
+      "container": "si.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 17
+      },
+      "kind": "c",
+      "text": "4",
+      "members": [],
+      "start": 30,
+      "end": 31,
+      "context": "Scheme S2. Control substrates 4, 5 and 6."
+    },
+    {
+      "id": "si.p17.3",
+      "container": "si.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 17
+      },
+      "kind": "c",
+      "text": "5",
+      "members": [],
+      "start": 33,
+      "end": 34,
+      "context": "Scheme S2. Control substrates 4, 5 and 6."
+    },
+    {
+      "id": "si.p17.4",
+      "container": "si.docx",
+      "passage": "p17",
+      "location": {
+        "story": "body",
+        "block": 17,
+        "paragraph": 17
+      },
+      "kind": "c",
+      "text": "6",
+      "members": [],
+      "start": 39,
+      "end": 40,
+      "context": "Scheme S2. Control substrates 4, 5 and 6."
+    },
+    {
+      "id": "si.p18.1",
+      "container": "si.docx",
+      "passage": "p18",
+      "location": {
+        "story": "body",
+        "block": 18,
+        "paragraph": 18
+      },
+      "kind": "pb",
+      "text": "Table S1",
+      "members": [],
+      "start": 0,
+      "end": 8,
+      "context": "Table S1. Summary of isolated products."
+    },
+    {
+      "id": "si.t1.r2.c1.1",
+      "container": "si.docx",
+      "passage": "t1.r2.c1",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 2,
+        "column": 1
+      },
+      "kind": "c",
+      "text": "3",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "3"
+    },
+    {
+      "id": "si.t1.r2.c2.1",
+      "container": "si.docx",
+      "passage": "t1.r2.c2",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 2,
+        "column": 2
+      },
+      "kind": "c",
+      "text": "1",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "1"
+    },
+    {
+      "id": "si.t1.r3.c1.1",
+      "container": "si.docx",
+      "passage": "t1.r3.c1",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 3,
+        "column": 1
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12a"
+    },
+    {
+      "id": "si.t1.r3.c2.1",
+      "container": "si.docx",
+      "passage": "t1.r3.c2",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 3,
+        "column": 2
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7a"
+    },
+    {
+      "id": "si.t1.r4.c1.1",
+      "container": "si.docx",
+      "passage": "t1.r4.c1",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 4,
+        "column": 1
+      },
+      "kind": "c",
+      "text": "12b",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12b"
+    },
+    {
+      "id": "si.t1.r4.c2.1",
+      "container": "si.docx",
+      "passage": "t1.r4.c2",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 4,
+        "column": 2
+      },
+      "kind": "c",
+      "text": "7b",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7b"
+    },
+    {
+      "id": "si.t1.r5.c1.1",
+      "container": "si.docx",
+      "passage": "t1.r5.c1",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 5,
+        "column": 1
+      },
+      "kind": "c",
+      "text": "12c",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12c",
+      "mutation": "B13"
+    },
+    {
+      "id": "si.t1.r5.c2.1",
+      "container": "si.docx",
+      "passage": "t1.r5.c2",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 5,
+        "column": 2
+      },
+      "kind": "c",
+      "text": "7c",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7c"
+    },
+    {
+      "id": "si.t1.r5.c3.1",
+      "container": "si.docx",
+      "passage": "t1.r5.c3",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 5,
+        "column": 3
+      },
+      "kind": "p",
+      "text": "11",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "11"
+    },
+    {
+      "id": "si.t1.r5.c4.1",
+      "container": "si.docx",
+      "passage": "t1.r5.c4",
+      "location": {
+        "story": "table",
+        "block": 19,
+        "table": 1,
+        "row": 5,
+        "column": 4
+      },
+      "kind": "p",
+      "text": "12",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "12"
+    },
+    {
+      "id": "si.p20.1",
+      "container": "si.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 21,
+        "paragraph": 20
+      },
+      "kind": "pb",
+      "text": "Figure S1",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Figure S1. 1H NMR spectrum of 3."
+    },
+    {
+      "id": "si.p20.2",
+      "container": "si.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 21,
+        "paragraph": 20
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 11,
+      "end": 17,
+      "context": "Figure S1. 1H NMR spectrum of 3."
+    },
+    {
+      "id": "si.p20.3",
+      "container": "si.docx",
+      "passage": "p20",
+      "location": {
+        "story": "body",
+        "block": 21,
+        "paragraph": 20
+      },
+      "kind": "c",
+      "text": "3",
+      "members": [],
+      "start": 30,
+      "end": 31,
+      "context": "Figure S1. 1H NMR spectrum of 3."
+    },
+    {
+      "id": "si.p21.1",
+      "container": "si.docx",
+      "passage": "p21",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 21
+      },
+      "kind": "pb",
+      "text": "Figure S2",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Figure S2. 1H NMR spectrum of 12a."
+    },
+    {
+      "id": "si.p21.2",
+      "container": "si.docx",
+      "passage": "p21",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 21
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 11,
+      "end": 17,
+      "context": "Figure S2. 1H NMR spectrum of 12a."
+    },
+    {
+      "id": "si.p21.3",
+      "container": "si.docx",
+      "passage": "p21",
+      "location": {
+        "story": "body",
+        "block": 22,
+        "paragraph": 21
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 30,
+      "end": 33,
+      "context": "Figure S2. 1H NMR spectrum of 12a."
+    },
+    {
+      "id": "si.p22.1",
+      "container": "si.docx",
+      "passage": "p22",
+      "location": {
+        "story": "body",
+        "block": 23,
+        "paragraph": 22
+      },
+      "kind": "pb",
+      "text": "Figure S3",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Figure S3. 19F NMR spectrum of 12b."
+    },
+    {
+      "id": "si.p22.2",
+      "container": "si.docx",
+      "passage": "p22",
+      "location": {
+        "story": "body",
+        "block": 23,
+        "paragraph": 22
+      },
+      "kind": "p",
+      "text": "19F NMR",
+      "members": [],
+      "start": 11,
+      "end": 18,
+      "context": "Figure S3. 19F NMR spectrum of 12b."
+    },
+    {
+      "id": "si.p22.3",
+      "container": "si.docx",
+      "passage": "p22",
+      "location": {
+        "story": "body",
+        "block": 23,
+        "paragraph": 22
+      },
+      "kind": "c",
+      "text": "12b",
+      "members": [],
+      "start": 31,
+      "end": 34,
+      "context": "Figure S3. 19F NMR spectrum of 12b."
+    },
+    {
+      "id": "si.p23.1",
+      "container": "si.docx",
+      "passage": "p23",
+      "location": {
+        "story": "body",
+        "block": 24,
+        "paragraph": 23
+      },
+      "kind": "pb",
+      "text": "Figure S4",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Figure S4. 1H NMR spectrum of 12c."
+    },
+    {
+      "id": "si.p23.2",
+      "container": "si.docx",
+      "passage": "p23",
+      "location": {
+        "story": "body",
+        "block": 24,
+        "paragraph": 23
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 11,
+      "end": 17,
+      "context": "Figure S4. 1H NMR spectrum of 12c."
+    },
+    {
+      "id": "si.p23.3",
+      "container": "si.docx",
+      "passage": "p23",
+      "location": {
+        "story": "body",
+        "block": 24,
+        "paragraph": 23
+      },
+      "kind": "c",
+      "text": "12c",
+      "members": [],
+      "start": 30,
+      "end": 33,
+      "context": "Figure S4. 1H NMR spectrum of 12c."
+    },
+    {
+      "id": "si.p24.1",
+      "container": "si.docx",
+      "passage": "p24",
+      "location": {
+        "story": "body",
+        "block": 25,
+        "paragraph": 24
+      },
+      "kind": "pb",
+      "text": "Figure S5",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Figure S5. 1H NMR spectrum of 4."
+    },
+    {
+      "id": "si.p24.2",
+      "container": "si.docx",
+      "passage": "p24",
+      "location": {
+        "story": "body",
+        "block": 25,
+        "paragraph": 24
+      },
+      "kind": "p",
+      "text": "1H NMR",
+      "members": [],
+      "start": 11,
+      "end": 17,
+      "context": "Figure S5. 1H NMR spectrum of 4."
+    },
+    {
+      "id": "si.p24.3",
+      "container": "si.docx",
+      "passage": "p24",
+      "location": {
+        "story": "body",
+        "block": 25,
+        "paragraph": 24
+      },
+      "kind": "c",
+      "text": "4",
+      "members": [],
+      "start": 30,
+      "end": 31,
+      "context": "Figure S5. 1H NMR spectrum of 4."
+    },
+    {
+      "id": "B16.1",
+      "container": "si.docx",
+      "passage": "B16",
+      "location": {
+        "story": "body"
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 13,
+      "end": 16,
+      "mutation": "B16",
+      "context": "Synthesis of 12a from 7a",
+      "expect_class": "uncertain"
+    },
+    {
+      "id": "B16.2",
+      "container": "si.docx",
+      "passage": "B16",
+      "location": {
+        "story": "body"
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 22,
+      "end": 24,
+      "mutation": "B16",
+      "context": "Synthesis of 12a from 7a",
+      "expect_class": "uncertain"
+    },
+    {
+      "id": "B17.1",
+      "container": "si.docx",
+      "passage": "B17",
+      "location": {
+        "story": "body"
+      },
+      "kind": "pb",
+      "text": "Figure S6",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "mutation": "B17",
+      "context": "Figure S6. Linked spectrum of 12b."
+    },
+    {
+      "id": "B17.2",
+      "container": "si.docx",
+      "passage": "B17",
+      "location": {
+        "story": "body"
+      },
+      "kind": "c",
+      "text": "12b",
+      "members": [],
+      "start": 30,
+      "end": 33,
+      "mutation": "B17",
+      "context": "Figure S6. Linked spectrum of 12b."
+    },
+    {
+      "id": "B18.1",
+      "container": "si.docx",
+      "passage": "B18",
+      "location": {
+        "story": "body"
+      },
+      "kind": "pb",
+      "text": "Figure S7",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "mutation": "B18",
+      "context": "Figure S7. A drawing from another program."
+    },
+    {
+      "id": "scheme1.C01.1",
+      "container": "embedded:scheme1",
+      "passage": "C01",
+      "location": {
+        "story": "caption",
+        "compound": "C01"
+      },
+      "kind": "c",
+      "text": "1",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "1"
+    },
+    {
+      "id": "scheme1.C02.1",
+      "container": "embedded:scheme1",
+      "passage": "C02",
+      "location": {
+        "story": "caption",
+        "compound": "C02"
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "2"
+    },
+    {
+      "id": "scheme1.C03.1",
+      "container": "embedded:scheme1",
+      "passage": "C03",
+      "location": {
+        "story": "caption",
+        "compound": "C03"
+      },
+      "kind": "c",
+      "text": "3",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "3, 87%"
+    },
+    {
+      "id": "scheme1.above1.1",
+      "container": "embedded:scheme1",
+      "passage": "above1",
+      "location": {
+        "story": "conditions",
+        "line": 1
+      },
+      "kind": "p",
+      "text": "Pd(PPh3)4",
+      "members": [],
+      "start": 0,
+      "end": 9,
+      "context": "Pd(PPh3)4 (5 mol %), K2CO3 (2 equiv)"
+    },
+    {
+      "id": "scheme1.above1.2",
+      "container": "embedded:scheme1",
+      "passage": "above1",
+      "location": {
+        "story": "conditions",
+        "line": 1
+      },
+      "kind": "p",
+      "text": "5 mol %",
+      "members": [],
+      "start": 11,
+      "end": 18,
+      "context": "Pd(PPh3)4 (5 mol %), K2CO3 (2 equiv)"
+    },
+    {
+      "id": "scheme1.above1.3",
+      "container": "embedded:scheme1",
+      "passage": "above1",
+      "location": {
+        "story": "conditions",
+        "line": 1
+      },
+      "kind": "p",
+      "text": "2 equiv",
+      "members": [],
+      "start": 28,
+      "end": 35,
+      "context": "Pd(PPh3)4 (5 mol %), K2CO3 (2 equiv)"
+    },
+    {
+      "id": "scheme1.above2.1",
+      "container": "embedded:scheme1",
+      "passage": "above2",
+      "location": {
+        "story": "conditions",
+        "line": 2
+      },
+      "kind": "p",
+      "text": "1,4-dioxane",
+      "members": [],
+      "start": 0,
+      "end": 11,
+      "context": "1,4-dioxane, 80 °C, 12 h"
+    },
+    {
+      "id": "scheme1.above2.2",
+      "container": "embedded:scheme1",
+      "passage": "above2",
+      "location": {
+        "story": "conditions",
+        "line": 2
+      },
+      "kind": "p",
+      "text": "12 h",
+      "members": [],
+      "start": 20,
+      "end": 24,
+      "context": "1,4-dioxane, 80 °C, 12 h"
+    },
+    {
+      "id": "scheme2.C07a.1",
+      "container": "scheme2.cdxml",
+      "passage": "C07a",
+      "location": {
+        "story": "caption",
+        "compound": "C07a"
+      },
+      "kind": "c",
+      "text": "7a",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7a"
+    },
+    {
+      "id": "scheme2.C07b.1",
+      "container": "scheme2.cdxml",
+      "passage": "C07b",
+      "location": {
+        "story": "caption",
+        "compound": "C07b"
+      },
+      "kind": "c",
+      "text": "7b",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7b"
+    },
+    {
+      "id": "scheme2.C07c.1",
+      "container": "scheme2.cdxml",
+      "passage": "C07c",
+      "location": {
+        "story": "caption",
+        "compound": "C07c"
+      },
+      "kind": "c",
+      "text": "7c",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "7c"
+    },
+    {
+      "id": "scheme2.C02.1",
+      "container": "scheme2.cdxml",
+      "passage": "C02",
+      "location": {
+        "story": "caption",
+        "compound": "C02"
+      },
+      "kind": "c",
+      "text": "2",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "2"
+    },
+    {
+      "id": "scheme2.C12a.1",
+      "container": "scheme2.cdxml",
+      "passage": "C12a",
+      "location": {
+        "story": "caption",
+        "compound": "C12a"
+      },
+      "kind": "c",
+      "text": "12a",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12a, 91%"
+    },
+    {
+      "id": "scheme2.C12b.1",
+      "container": "scheme2.cdxml",
+      "passage": "C12b",
+      "location": {
+        "story": "caption",
+        "compound": "C12b"
+      },
+      "kind": "c",
+      "text": "12b",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12b, 78%"
+    },
+    {
+      "id": "scheme2.C12c.1",
+      "container": "scheme2.cdxml",
+      "passage": "C12c",
+      "location": {
+        "story": "caption",
+        "compound": "C12c"
+      },
+      "kind": "c",
+      "text": "12c",
+      "members": [],
+      "start": 0,
+      "end": 3,
+      "context": "12c, 12%"
+    },
+    {
+      "id": "scheme2.C12c.2",
+      "container": "scheme2.cdxml",
+      "passage": "C12c",
+      "location": {
+        "story": "caption",
+        "compound": "C12c"
+      },
+      "kind": "p",
+      "text": "12%",
+      "members": [],
+      "start": 5,
+      "end": 8,
+      "context": "12c, 12%"
+    },
+    {
+      "id": "scheme2.above1.1",
+      "container": "scheme2.cdxml",
+      "passage": "above1",
+      "location": {
+        "story": "conditions",
+        "line": 1
+      },
+      "kind": "p",
+      "text": "Scheme 1",
+      "members": [],
+      "start": 14,
+      "end": 22,
+      "context": "conditions of Scheme 1, 12 h"
+    },
+    {
+      "id": "scheme2.above1.2",
+      "container": "scheme2.cdxml",
+      "passage": "above1",
+      "location": {
+        "story": "conditions",
+        "line": 1
+      },
+      "kind": "p",
+      "text": "12 h",
+      "members": [],
+      "start": 24,
+      "end": 28,
+      "context": "conditions of Scheme 1, 12 h"
+    },
+    {
+      "id": "figure1.C08.1",
+      "container": "figure1.cdxml",
+      "passage": "C08",
+      "location": {
+        "story": "caption",
+        "compound": "C08"
+      },
+      "kind": "c",
+      "text": "8",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "8"
+    },
+    {
+      "id": "figure1.C09.1",
+      "container": "figure1.cdxml",
+      "passage": "C09",
+      "location": {
+        "story": "caption",
+        "compound": "C09"
+      },
+      "kind": "c",
+      "text": "9",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "9"
+    },
+    {
+      "id": "figure1.C10.1",
+      "container": "figure1.cdxml",
+      "passage": "C10",
+      "location": {
+        "story": "caption",
+        "compound": "C10"
+      },
+      "kind": "c",
+      "text": "10",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "10"
+    },
+    {
+      "id": "figure1.C11.1",
+      "container": "figure1.cdxml",
+      "passage": "C11",
+      "location": {
+        "story": "caption",
+        "compound": "C11"
+      },
+      "kind": "c",
+      "text": "11",
+      "members": [],
+      "start": 0,
+      "end": 2,
+      "context": "11"
+    },
+    {
+      "id": "scheme3.C04.1",
+      "container": "embedded:scheme3",
+      "passage": "C04",
+      "location": {
+        "story": "caption",
+        "compound": "C04"
+      },
+      "kind": "c",
+      "text": "4",
+      "members": [],
+      "start": 4,
+      "end": 5,
+      "context": "(S)-4"
+    },
+    {
+      "id": "scheme3.C05.1",
+      "container": "embedded:scheme3",
+      "passage": "C05",
+      "location": {
+        "story": "caption",
+        "compound": "C05"
+      },
+      "kind": "c",
+      "text": "5",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "5"
+    },
+    {
+      "id": "scheme3.C06.1",
+      "container": "embedded:scheme3",
+      "passage": "C06",
+      "location": {
+        "story": "caption",
+        "compound": "C06"
+      },
+      "kind": "c",
+      "text": "6",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "6"
+    },
+    {
+      "id": "scheme3_dup.C04.1",
+      "container": "scheme3.cdxml",
+      "passage": "C04",
+      "location": {
+        "story": "caption",
+        "compound": "C04"
+      },
+      "kind": "c",
+      "text": "4",
+      "members": [],
+      "start": 4,
+      "end": 5,
+      "context": "(S)-4"
+    },
+    {
+      "id": "scheme3_dup.C05.1",
+      "container": "scheme3.cdxml",
+      "passage": "C05",
+      "location": {
+        "story": "caption",
+        "compound": "C05"
+      },
+      "kind": "c",
+      "text": "4",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "4",
+      "mutation": "B20"
+    },
+    {
+      "id": "scheme3_dup.C06.1",
+      "container": "scheme3.cdxml",
+      "passage": "C06",
+      "location": {
+        "story": "caption",
+        "compound": "C06"
+      },
+      "kind": "c",
+      "text": "6",
+      "members": [],
+      "start": 0,
+      "end": 1,
+      "context": "6"
+    }
+  ],
+  "items": [
+    {
+      "file": "manuscript.docx",
+      "detail_contains": "Compound 9",
+      "kind": "tracked_deletion",
+      "mutation": "B06"
+    },
+    {
+      "file": "manuscript.docx",
+      "detail_contains": null,
+      "kind": "picture",
+      "mutation": "B10"
+    },
+    {
+      "file": "si.docx",
+      "detail_contains": null,
+      "kind": "linked_object",
+      "mutation": "B17"
+    },
+    {
+      "file": "si.docx",
+      "detail_contains": null,
+      "kind": "unknown_object",
+      "mutation": "B18"
+    },
+    {
+      "file": "scheme1.cdx",
+      "detail_contains": null,
+      "kind": "unsupported_file",
+      "mutation": "B19"
+    },
+    {
+      "file": null,
+      "detail_contains": "4",
+      "kind": "duplicate_label",
+      "mutation": "B20"
+    },
+    {
+      "file": null,
+      "detail_contains": null,
+      "kind": "two_labels_one_structure",
+      "mutation": "B20"
+    },
+    {
+      "kind": "tracked_changes",
+      "file": "manuscript.docx",
+      "detail_contains": null,
+      "mutation": "B05",
+      "mutations": [
+        "B05",
+        "B06"
+      ]
+    }
+  ],
+  "drawings": [
+    {
+      "name": "scheme1",
+      "container": "embedded:scheme1",
+      "standalone": null,
+      "embedded": [
+        {
+          "file": "manuscript.docx",
+          "object": 1
+        }
+      ]
+    },
+    {
+      "name": "scheme2",
+      "container": "scheme2.cdxml",
+      "standalone": "scheme2.cdxml",
+      "embedded": [
+        {
+          "file": "manuscript.docx",
+          "object": 2
+        },
+        {
+          "file": "si.docx",
+          "object": 1
+        }
+      ]
+    },
+    {
+      "name": "figure1",
+      "container": "figure1.cdxml",
+      "standalone": "figure1.cdxml",
+      "embedded": []
+    },
+    {
+      "name": "scheme3",
+      "container": "embedded:scheme3",
+      "standalone": null,
+      "embedded": [
+        {
+          "file": "si.docx",
+          "object": 2
+        }
+      ]
+    },
+    {
+      "name": "scheme3_dup",
+      "container": "scheme3.cdxml",
+      "standalone": "scheme3.cdxml",
+      "embedded": []
+    }
+  ],
+  "totals": {
+    "total": 258,
+    "per_kind": {
+      "c": 115,
+      "cp": 1,
+      "p": 114,
+      "pb": 22,
+      "ps": 5,
+      "u": 1
+    },
+    "per_container": {
+      "manuscript.docx": {
+        "c": 58,
+        "cp": 0,
+        "p": 62,
+        "pb": 5,
+        "ps": 3,
+        "u": 1,
+        "total": 129
+      },
+      "si.docx": {
+        "c": 37,
+        "cp": 1,
+        "p": 44,
+        "pb": 17,
+        "ps": 2,
+        "u": 0,
+        "total": 101
+      },
+      "embedded:scheme1": {
+        "c": 3,
+        "cp": 0,
+        "p": 5,
+        "pb": 0,
+        "ps": 0,
+        "u": 0,
+        "total": 8
+      },
+      "scheme2.cdxml": {
+        "c": 7,
+        "cp": 0,
+        "p": 3,
+        "pb": 0,
+        "ps": 0,
+        "u": 0,
+        "total": 10
+      },
+      "figure1.cdxml": {
+        "c": 4,
+        "cp": 0,
+        "p": 0,
+        "pb": 0,
+        "ps": 0,
+        "u": 0,
+        "total": 4
+      },
+      "embedded:scheme3": {
+        "c": 3,
+        "cp": 0,
+        "p": 0,
+        "pb": 0,
+        "ps": 0,
+        "u": 0,
+        "total": 3
+      },
+      "scheme3.cdxml": {
+        "c": 3,
+        "cp": 0,
+        "p": 0,
+        "pb": 0,
+        "ps": 0,
+        "u": 0,
+        "total": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+$ renumber.py scan C:\renumbering\records\scratch\m4b --cdx-cache C:\renumbering\fixtures\pack_b\build\cdx_cache
+figure1.cdxml: 4 reference, 0 protected, 0 uncertain
+manuscript.docx: 65 reference, 61 protected, 4 uncertain
+scheme1.cdx: 0 reference, 0 protected, 0 uncertain
+scheme2.cdxml: 7 reference, 1 protected, 0 uncertain
+scheme3.cdxml: 3 reference, 0 protected, 0 uncertain
+si.docx: 45 reference, 30 protected, 3 uncertain
+8 items; C:\renumbering\records\scratch\m4b\.renumber\manifest.json; C:\renumbering\records\scratch\m4b\.renumber\occurrences.json
+[exit 0]
+
+occurrences identical to the recorded scan (id, text, context, class, rule): True 223
+items identical: True
+$ renumber.py decide o0095 o0172 o0173 o0195 --as edit --by agent --reason fixture run: compound label by context --workspace C:\renumbering\records\scratch\m4b\.renumber
+Selected 4: o0095, o0172, o0173, o0195
+Decisions changed: 4
+[exit 0]
+
+$ renumber.py decide o0098 o0136 o0156 --as manual --by agent --reason fixture run: tracked insertion, field result and comment are changed by hand --workspace C:\renumbering\records\scratch\m4b\.renumber
+Selected 3: o0098, o0136, o0156
+Decisions changed: 3
+[exit 0]
+
+$ renumber.py decide i001 i002 i005 i006 i007 i008 --as not-relevant --by agent --reason fixture run: no label in the mapping is involved --workspace C:\renumbering\records\scratch\m4b\.renumber
+Selected 6: i001, i002, i005, i006, i007, i008
+Decisions changed: 6
+[exit 0]
+
+$ renumber.py decide i003 i004 --as manual --by agent --reason fixture run: picture and .cdx need the source drawing --workspace C:\renumbering\records\scratch\m4b\.renumber
+Selected 2: i003, i004
+Decisions changed: 2
+[exit 0]
+
+$ renumber.py map --swap 7 12 --workspace C:\renumbering\records\scratch\m4b\.renumber
+old -> new
+7a -> 12a
+7b -> 12b
+7c -> 12c
+12a -> 7a
+12b -> 7b
+12c -> 7c
+[exit 0]
+
+$ renumber.py preview --workspace C:\renumbering\records\scratch\m4b\.renumber
+Preview: 66 edits, 0 unresolved, 5 manual.
+C:\renumbering\records\scratch\m4b\.renumber\preview.html
+[exit 0]
+
+$ renumber.py approve --by Test Author (fixture) --statement Fixture approval, Pack B on the rebuilt pack: swap series 7 and 12. --workspace C:\renumbering\records\scratch\m4b\.renumber
+Approved plan b7e7fffd2a71f7fc6621e804c96b9934efcbfbde574dc6b158a1c68f23685b8a by Test Author (fixture).
+[exit 0]
+
+$ renumber.py apply --workspace C:\renumbering\records\scratch\m4b\.renumber
+Applied to C:\renumbering\records\scratch\m4b\renumbered-b7e7fffd. Run verify to check this revision.
+[exit 0]
+
+$ renumber.py verify --workspace C:\renumbering\records\scratch\m4b\.renumber
+C:\renumbering\records\scratch\m4b\renumbered-b7e7fffd: complete
+V1 sources: passed
+V2 set: passed
+V3 text: passed
+V4 format: passed
+V5 fields and changes: passed
+V6 objects: passed
+V7 drawings: passed
+V8 pictures: passed
+V9 opens: passed
+V10 layout: passed
+V11 leftovers: passed
+Left for the author: 5 places the plan does not edit. They are listed in C:\renumbering\records\scratch\m4b\renumbered-b7e7fffd\record\verification.md.
+[exit 0]
+

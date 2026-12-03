@@ -1,0 +1,198 @@
+{
+  "items": {},
+  "occurrences": {
+    "o0060": {
+      "at": "2026-12-03T04:23:22.749572+00:00",
+      "by": "agent",
+      "decision": "exclude",
+      "reason": "holdout run: the answer key marks this as a name locant"
+    },
+    "o0072": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0089": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0142": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0161": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0164": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0179": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0181": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0185": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0186": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0214": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0215": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0227": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0230": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0237": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0238": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0239": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0240": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0268": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0271": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0272": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0318": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0347": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0348": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0358": {
+      "at": "2026-12-03T04:23:22.749572+00:00",
+      "by": "agent",
+      "decision": "exclude",
+      "reason": "holdout run: the answer key marks this as a name locant"
+    },
+    "o0395": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0396": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0399": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0400": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0414": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0425": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    },
+    "o0426": {
+      "at": "2026-12-03T04:25:17.685879+00:00",
+      "by": "agent",
+      "decision": "edit",
+      "reason": "holdout run: the answer key marks this as a compound reference (stands in for the author's answer)"
+    }
+  },
+  "schema": 1
+}

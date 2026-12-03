@@ -1,0 +1,65 @@
+{
+  "pack": "B",
+  "files": [
+    {
+      "name": "answer_key.json",
+      "size": 115552,
+      "sha256": "4fd826363be5b2b83f5acea9ccbf689fcf0009a8a3e46c5e88fc517bd7b3affb"
+    },
+    {
+      "name": "cdx_cache/0965309eca32bfdd471aeb80cc7fbcbc9d4b999f7f26ac2e79b38938e0c5132c.cdxml",
+      "size": 11910,
+      "sha256": "96f1ffe8594d185a84ff5a130906cf3aa5df43b2a8cc545257264003857b6987"
+    },
+    {
+      "name": "cdx_cache/09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71.cdxml",
+      "size": 18578,
+      "sha256": "3c4f65c96dca47b2aad6147c5b1600d55c9712913b98169349c4e2549cdc6322"
+    },
+    {
+      "name": "cdx_cache/3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426.cdxml",
+      "size": 18578,
+      "sha256": "56c4b6db19156ef5133ff4c49db46807e47fe4fe8138d5e054d4a5314ee4b303"
+    },
+    {
+      "name": "cdx_cache/313d092d7f2d4467fbbe5dbb3bcb6948d18243c2cd3b381bf1edc0b4207590f1.cdxml",
+      "size": 10453,
+      "sha256": "571e188ffeeca5feccd0e91e06d919e4c3d8470df344168dc294ce5887aa46d0"
+    },
+    {
+      "name": "cdx_cache/c2e92bc844d3225efdb4a0110533c6a2c4837db05b4b2947920d0107fb98c157.cdxml",
+      "size": 8688,
+      "sha256": "a08f59db322e352bacaf62e02942462bfdc55ab2fe04a06000967528f9d14679"
+    },
+    {
+      "name": "figure1.cdxml",
+      "size": 11901,
+      "sha256": "ae3043c6fa1a613e81f4dbb084376057b6d2ddbfe2202f27f3e5f57d0512f515"
+    },
+    {
+      "name": "manuscript.docx",
+      "size": 92046,
+      "sha256": "5df6fca6c823ff2525128365c22819406c5822c549dcae5027fe573eea76eff7"
+    },
+    {
+      "name": "scheme1.cdx",
+      "size": 5128,
+      "sha256": "06b28fb8cb70d2e8d4033d35d7237602a72547f5df208edc75f41837dae644c0"
+    },
+    {
+      "name": "scheme2.cdxml",
+      "size": 18569,
+      "sha256": "d48df77c697ef48f42883b962c036b08245d106f4521727c9ada3ed64335b9e6"
+    },
+    {
+      "name": "scheme3.cdxml",
+      "size": 8679,
+      "sha256": "3aca6a0f01d18c7448d3c296fb7152478c5d80b8a37ca06dae7e026a90bca095"
+    },
+    {
+      "name": "si.docx",
+      "size": 67402,
+      "sha256": "5221513a35572476fb0f013b492178da753a01192042f03ed347d7b6b78cf29d"
+    }
+  ]
+}

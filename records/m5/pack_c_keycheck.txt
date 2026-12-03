@@ -1,0 +1,64 @@
+{
+ "intended": 209,
+ "found": 209,
+ "missing": 2,
+ "by_rule_reference": 192,
+ "queued_uncertain": 17,
+ "pre_review_accuracy": 0.91,
+ "protected": 450,
+ "protected_kept": 411,
+ "protected_queued": 31,
+ "protected_as_reference": 8
+}
+missing: 2
+    {"key_id": "manuscript.p5.9", "file": "manuscript.docx", "kind": "docx", "context": "Reductive amination remains the workhorse route to tertiary amines,1–3", "text": "4", "tag": "c", "why": "no token at this span", "overlapping": []}
+    {"key_id": "manuscript.p12.16", "file": "manuscript.docx", "kind": "docx", "context": "The conditions of entry 5 were then applied to aromatic aldehydes (Sch", "text": "3a,b", "tag": "c", "why": "no token at this span", "overlapping": [["3a", 434, 436, "reference"]]}
+wrong_class: 0
+wrong_members: 2
+    {"key_id": "manuscript.p5.5", "file": "manuscript.docx", "kind": "docx", "context": "Reductive amination remains the workhorse route to tertiary amines,1–3", "text": "3", "tag": "c", "got": [], "occ": "o0087"}
+    {"key_id": "manuscript.p23.6", "file": "manuscript.docx", "kind": "docx", "context": "In 2 steps from commercial material, or 1 step when the amine is purch", "text": "10", "tag": "c", "got": [], "occ": "o0262"}
+wrong_expectation: 0
+protected_as_reference: 8
+    {"key_id": "si.p10.2", "file": "si.docx", "kind": "docx", "context": "4: 4-(Cyclohexylmethyl)morpholine. From 2 (1.46 g, 13.0 mmol) and 1 (1", "text": "4-(Cyclohexylmethyl)morpholine", "tag": "pb", "got": [["o0334", "4", "R1"]]}
+    {"key_id": "si.p11.2", "file": "si.docx", "kind": "docx", "context": "8: 4-(Cyclohexylmethyl)morpholin-4-ium chloride (4·HCl). From 4 (92 mg", "text": "4-(Cyclohexylmethyl)morpholin-4-ium chloride", "tag": "pb", "got": [["o0344", "4", "R1"], ["o0345", "4", "P4"]]}
+    {"key_id": "si.p13.2", "file": "si.docx", "kind": "docx", "context": "10a: 4-(4-Chlorobenzyl)morpholine. From 4-chlorobenzaldehyde (3a; 141 ", "text": "4-(4-Chlorobenzyl)morpholine", "tag": "pb", "got": [["o0361", "4", "R1"], ["o0362", "4", "P4"]]}
+    {"key_id": "si.p14.2", "file": "si.docx", "kind": "docx", "context": "10b: 4-(4-Methoxybenzyl)morpholine. From anisaldehyde (3b; 136 mg, 1.0", "text": "4-(4-Methoxybenzyl)morpholine", "tag": "pb", "got": [["o0368", "4", "R1"], ["o0369", "4", "P4"]]}
+    {"key_id": "si.p15.2", "file": "si.docx", "kind": "docx", "context": "10c: 4-(Thiophen-2-ylmethyl)morpholine. From thiophene-2-carbaldehyde ", "text": "4-(Thiophen-2-ylmethyl)morpholine", "tag": "pb", "got": [["o0373", "4", "R1"], ["o0374", "2", "P4"]]}
+    {"key_id": "si.p17.2", "file": "si.docx", "kind": "docx", "context": "(S)-9: [(2S)-1-(Cyclohexylmethyl)pyrrolidin-2-yl]methanol. From 2 (112", "text": "[(2S)-1-(Cyclohexylmethyl)pyrrolidin-2-yl]methanol", "tag": "pb", "got": [["o0394", "1", "R1"], ["o0395", "2", "P4"]]}
+    {"key_id": "si.p18.2", "file": "si.docx", "kind": "docx", "context": "13: 1-(Cyclohexylmethyl)piperidine. From 2 (1.12 g, 10.0 mmol) and pip", "text": "1-(Cyclohexylmethyl)piperidine", "tag": "pb", "got": [["o0402", "1", "R1"]]}
+    {"key_id": "si.p20.2", "file": "si.docx", "kind": "docx", "context": "12: 4-[(4-Chlorophenyl)(2H2)methyl]morpholine (10a-d2). LiAlD4 (84 mg,", "text": "4-[(4-Chlorophenyl)(2H2)methyl]morpholine", "tag": "pb", "got": [["o0416", "4", "R1"], ["o0417", "4", "P4"]]}
+unkeyed_reference: 9
+    {"occ": "o0179", "file": "manuscript.docx", "where": {"kind": "docx", "para": 59, "part": "word/document.xml", "story": "body"}, "text": "3a", "rule": "R1", "context": "The conditions of entry 5 were then applied to aromatic aldehydes (Sch"}
+    {"occ": "o0334", "file": "si.docx", "where": {"kind": "docx", "para": 9, "part": "word/document.xml", "story": "body"}, "text": "4", "rule": "R1", "context": "4: 4-(Cyclohexylmethyl)morpholine. From 2 (1.46 g, 13.0 mmol) and 1 (1"}
+    {"occ": "o0344", "file": "si.docx", "where": {"kind": "docx", "para": 10, "part": "word/document.xml", "story": "body"}, "text": "4", "rule": "R1", "context": "8: 4-(Cyclohexylmethyl)morpholin-4-ium chloride (4·HCl). From 4 (92 mg"}
+    {"occ": "o0361", "file": "si.docx", "where": {"kind": "docx", "para": 12, "part": "word/document.xml", "story": "body"}, "text": "4", "rule": "R1", "context": "10a: 4-(4-Chlorobenzyl)morpholine. From 4-chlorobenzaldehyde (3a; 141 "}
+    {"occ": "o0368", "file": "si.docx", "where": {"kind": "docx", "para": 13, "part": "word/document.xml", "story": "body"}, "text": "4", "rule": "R1", "context": "10b: 4-(4-Methoxybenzyl)morpholine. From anisaldehyde (3b; 136 mg, 1.0"}
+    {"occ": "o0373", "file": "si.docx", "where": {"kind": "docx", "para": 14, "part": "word/document.xml", "story": "body"}, "text": "4", "rule": "R1", "context": "10c: 4-(Thiophen-2-ylmethyl)morpholine. From thiophene-2-carbaldehyde "}
+    {"occ": "o0394", "file": "si.docx", "where": {"kind": "docx", "para": 16, "part": "word/document.xml", "story": "body"}, "text": "1", "rule": "R1", "context": "(S)-9: [(2S)-1-(Cyclohexylmethyl)pyrrolidin-2-yl]methanol. From 2 (112"}
+    {"occ": "o0402", "file": "si.docx", "where": {"kind": "docx", "para": 17, "part": "word/document.xml", "story": "body"}, "text": "1", "rule": "R1", "context": "13: 1-(Cyclohexylmethyl)piperidine. From 2 (1.12 g, 10.0 mmol) and pip"}
+    {"occ": "o0416", "file": "si.docx", "where": {"kind": "docx", "para": 19, "part": "word/document.xml", "story": "body"}, "text": "4", "rule": "R1", "context": "12: 4-[(4-Chlorophenyl)(2H2)methyl]morpholine (10a-d2). LiAlD4 (84 mg,"}
+items_missing: 0
+items_unexpected: 5
+    {"kind": "unparsed_label", "file": "manuscript.docx", "detail": "Unparsed bold label '3a,b' in 'The conditions of entry 5 were then applied to aromatic aldehydes (Scheme 2 and Table 2). Chloro aldehyde 3a and anisaldehyde 3b reacted smoothly, giving 10a (88%) and 10b (81%), respectively. Thiophene 3c was less cooperative: after 16 h only 10% of 10c had formed, and extending the time to 3 d did not help. The electron-rich aldehyde 3d gave no isolable amine, so the product series ends at 10c; of the four substrates 3a–d, only 3a,b are synthetically useful at present.'."}
+    {"kind": "unparsed_label", "file": "manuscript.docx", "detail": "Unparsed bold label '4·HCl' in 'The minor components of the model reaction were identified by independent synthesis (Figure 1). Alcohol 5 arises from direct reduction of 2, whereas enamine 6 is the dehydration product of the hemiaminal;8 acid 7 was removed by a wash with 1 M NaOH. Amine 4 is an oil that darkens on storage at 4 °C, so it was converted to its hydrochloride 8 (4·HCl), which is stable for at least 8 weeks. With L-prolinol in place of 1, aldehyde 2 gave amino alcohol (S)-9 in 84% yield without erosion of optical purity (>99:1 er), and piperidine gave 13. 13 was the only product that could be distilled (bp 112 °C at 12 mmHg).'."}
+    {"kind": "unparsed_label", "file": "manuscript.docx", "detail": "Unparsed bold label '10a-d2' in 'To check the origin of the benzylic hydrogens, amide 11 was reduced with LiAlD4 (Scheme S2), which gave the dideuterated amine 12 (that is, 10a-d2) with >98% D at C-7. In the 1H NMR spectrum of 10a the benzylic singlet appears at 3.44 ppm; it is absent for 12, whose 2H NMR spectrum shows one resonance at 3.4 ppm. No deuterium was found in 10a prepared with NaBH(OAc)3 in CD3OD, in line with eq 1 of ref. 9.'."}
+    {"kind": "unparsed_label", "file": "si.docx", "detail": "Unparsed bold label '4·HCl' in '8: 4-(Cyclohexylmethyl)morpholin-4-ium chloride (4·HCl). From 4 (92 mg, 0.50 mmol) by General Procedure 2. White solid (101 mg, 92%), mp 238–240 °C (dec). 1H NMR (400 MHz, D2O) δ 4.08 (br d, 2H), 3.79 (br t, 2H), 3.50 (br d, 2H), 3.14 (br t, 2H), 3.01 (d, J = 6.8 Hz, 2H). Anal. calcd for C11H22ClNO: C, 60.12; H, 10.09; N, 6.37. Found: C, 60.01; H, 10.15; N, 6.33.'."}
+    {"kind": "unparsed_label", "file": "si.docx", "detail": "Unparsed bold label '10a-d2' in '12: 4-[(4-Chlorophenyl)(2H2)methyl]morpholine (10a-d2). LiAlD4 (84 mg, 2.0 mmol, 2 equiv) was added at 0 °C to 11 (226 mg, 1.0 mmol) in THF (5 mL), and the mixture was heated at reflux for 3 h (Scheme S2). Fieser work-up (0.08 mL of water, 0.08 mL of 15% NaOH, 0.25 mL of water) and filtration through Celite gave 12 as a colourless oil (175 mg, 82%). 2H NMR (61 MHz, CHCl3) δ 3.4 (br s). HRMS (ESI) m/z calcd for C11H13D2ClNO [M + H]+ 214.0962, found 214.0958; the ratio of 12 to 10a was 98:2 by MS.'."}
+uncertain intended (17):
+    {"key_id": "manuscript.p5.5", "file": "manuscript.docx", "text": "3", "rule": "U1", "expected": false, "context": "Reductive amination remains the workhorse route to tertiary amines,1–3 and triac"}
+    {"key_id": "manuscript.p16.8", "file": "manuscript.docx", "text": "3d", "rule": "U2", "expected": false, "context": "a On a 1.0 mmol scale; isolated yields. b After 3 d: 11%. c Conversion by 1H NMR"}
+    {"key_id": "manuscript.p17.11", "file": "manuscript.docx", "text": "4", "rule": "U3", "expected": false, "context": "The minor components of the model reaction were identified by independent synthe"}
+    {"key_id": "manuscript.p17.15", "file": "manuscript.docx", "text": "9", "rule": "U3", "expected": false, "context": "The minor components of the model reaction were identified by independent synthe"}
+    {"key_id": "manuscript.p17.18", "file": "manuscript.docx", "text": "13", "rule": "U2", "expected": false, "context": "The minor components of the model reaction were identified by independent synthe"}
+    {"key_id": "manuscript.p20.5", "file": "manuscript.docx", "text": "10a", "rule": "U3", "expected": false, "context": "To check the origin of the benzylic hydrogens, amide 11 was reduced with LiAlD4 "}
+    {"key_id": "manuscript.p21.10", "file": "manuscript.docx", "text": "12", "rule": "U2", "expected": false, "context": "A comparison with literature protocols (refs 4–6) is given in Tables S1 and S2. "}
+    {"key_id": "manuscript.p23.6", "file": "manuscript.docx", "text": "10", "rule": "U1", "expected": false, "context": "In 2 steps from commercial material, or 1 step when the amine is purchased, alde"}
+    {"key_id": "si.p11.3", "file": "si.docx", "text": "4", "rule": "U3", "expected": false, "context": "8: 4-(Cyclohexylmethyl)morpholin-4-ium chloride (4·HCl). From 4 (92 mg, 0.50 mmo"}
+    {"key_id": "si.p12.4", "file": "si.docx", "text": "6", "rule": "U2", "expected": false, "context": "Side products 5-7. Cyclohexylmethanol (5) and cyclohexanecarboxylic acid (7) wer"}
+    {"key_id": "si.p15.14", "file": "si.docx", "text": "10c", "rule": "U2", "expected": false, "context": "10c: 4-(Thiophen-2-ylmethyl)morpholine. From thiophene-2-carbaldehyde (3c; 112 m"}
+    {"key_id": "si.p17.1", "file": "si.docx", "text": "9", "rule": "U3", "expected": false, "context": "(S)-9: [(2S)-1-(Cyclohexylmethyl)pyrrolidin-2-yl]methanol. From 2 (112 mg, 1.0 m"}
+    {"key_id": "si.p17.14", "file": "si.docx", "text": "9", "rule": "U3", "expected": false, "context": "(S)-9: [(2S)-1-(Cyclohexylmethyl)pyrrolidin-2-yl]methanol. From 2 (112 mg, 1.0 m"}
+    {"key_id": "si.p17.16", "file": "si.docx", "text": "9", "rule": "U3", "expected": false, "context": "(S)-9: [(2S)-1-(Cyclohexylmethyl)pyrrolidin-2-yl]methanol. From 2 (112 mg, 1.0 m"}
+    {"key_id": "si.p18.14", "file": "si.docx", "text": "13", "rule": "U2", "expected": false, "context": "13: 1-(Cyclohexylmethyl)piperidine. From 2 (1.12 g, 10.0 mmol) and piperidine (1"}
+    {"key_id": "si.p20.3", "file": "si.docx", "text": "10a", "rule": "U3", "expected": false, "context": "12: 4-[(4-Chlorophenyl)(2H2)methyl]morpholine (10a-d2). LiAlD4 (84 mg, 2.0 mmol,"}
+    {"key_id": "si.p31.3", "file": "si.docx", "text": "9", "rule": "U3", "expected": false, "context": "Figure S6. HPLC traces of 9: racemate (top) and (S)-9 (bottom)."}

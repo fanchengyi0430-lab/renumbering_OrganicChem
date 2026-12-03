@@ -1,0 +1,2054 @@
+{
+  "edits": [
+    {
+      "context": "We report a palladium-catalyzed coupling of aryl bromides 7a–c with boronic acid 2 that gives biaryls 12a–c in up to 91% yield.",
+      "end": 62,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "members_old": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "new": "12a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0055",
+      "old": "7a–c",
+      "start": 58,
+      "where": {
+        "kind": "docx",
+        "para": 2,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "We report a palladium-catalyzed coupling of aryl bromides 7a–c with boronic acid 2 that gives biaryls 12a–c in up to 91% yield.",
+      "end": 107,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "members_old": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "new": "7a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0057",
+      "old": "12a–c",
+      "start": 102,
+      "where": {
+        "kind": "docx",
+        "para": 2,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Biaryls are common in medicinal chemistry.1,2 Our earlier work3 used aryl iodides. Here we extend it to bromides 7a–c. As shown in Scheme 1, bromide 1 couples with boronic acid 2 to give biaryl 3.",
+      "end": 117,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "members_old": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "new": "12a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0060",
+      "old": "7a–c",
+      "start": 113,
+      "where": {
+        "kind": "docx",
+        "para": 4,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 58,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0099",
+      "old": "7a",
+      "start": 56,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 62,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12b"
+      ],
+      "members_old": [
+        "7b"
+      ],
+      "new": "12b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0100",
+      "old": "7b",
+      "start": 60,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 69,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12c"
+      ],
+      "members_old": [
+        "7c"
+      ],
+      "new": "12c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0101",
+      "old": "7c",
+      "start": 67,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 110,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0104",
+      "old": "7a",
+      "start": 108,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 119,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0105",
+      "old": "12a",
+      "start": 116,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 149,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12b"
+      ],
+      "members_old": [
+        "7b"
+      ],
+      "new": "12b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0106",
+      "old": "7b",
+      "start": 147,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 158,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0107",
+      "old": "12b",
+      "start": 155,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 183,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12c"
+      ],
+      "members_old": [
+        "7c"
+      ],
+      "new": "12c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0108",
+      "old": "7c",
+      "start": 181,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "With optimized conditions in hand, we examined bromides 7a, 7b and 7c (Scheme 2 and Table 2). Tolyl bromide 7a gave 12a in 91% yield, and fluoride 7b gave 12b in 78% yield. Nitrile 7c was sluggish and gave 12c in only 12% yield after 12 h.",
+      "end": 209,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0109",
+      "old": "12c",
+      "start": 206,
+      "where": {
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "7a",
+      "end": 2,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0032",
+      "old": "7a",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 2,
+        "kind": "embedded",
+        "object": 2,
+        "ole_part": "word/embeddings/oleObject2.bin",
+        "para": 31,
+        "role": "caption",
+        "text_id": "1038"
+      }
+    },
+    {
+      "context": "7b",
+      "end": 2,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12b"
+      ],
+      "members_old": [
+        "7b"
+      ],
+      "new": "12b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0033",
+      "old": "7b",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 2,
+        "kind": "embedded",
+        "object": 2,
+        "ole_part": "word/embeddings/oleObject2.bin",
+        "para": 31,
+        "role": "caption",
+        "text_id": "1074"
+      }
+    },
+    {
+      "context": "7c",
+      "end": 2,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12c"
+      ],
+      "members_old": [
+        "7c"
+      ],
+      "new": "12c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0034",
+      "old": "7c",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 2,
+        "kind": "embedded",
+        "object": 2,
+        "ole_part": "word/embeddings/oleObject2.bin",
+        "para": 31,
+        "role": "caption",
+        "text_id": "1114"
+      }
+    },
+    {
+      "context": "12a, 91%",
+      "end": 3,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0036",
+      "old": "12a",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 2,
+        "kind": "embedded",
+        "object": 2,
+        "ole_part": "word/embeddings/oleObject2.bin",
+        "para": 31,
+        "role": "caption",
+        "text_id": "1211"
+      }
+    },
+    {
+      "context": "12b, 78%",
+      "end": 3,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0037",
+      "old": "12b",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 2,
+        "kind": "embedded",
+        "object": 2,
+        "ole_part": "word/embeddings/oleObject2.bin",
+        "para": 31,
+        "role": "caption",
+        "text_id": "1268"
+      }
+    },
+    {
+      "context": "12c, 12%",
+      "end": 3,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0038",
+      "old": "12c",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "3078f09688e0dcea8108b7701a7b78c82a2a4c52b8a921ea8790f78900af9426",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 2,
+        "kind": "embedded",
+        "object": 2,
+        "ole_part": "word/embeddings/oleObject2.bin",
+        "para": 31,
+        "role": "caption",
+        "text_id": "1329"
+      }
+    },
+    {
+      "context": "Scheme 2. Coupling of 7a–c to give 12a–c.",
+      "end": 26,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "members_old": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "new": "12a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0111",
+      "old": "7a–c",
+      "start": 22,
+      "where": {
+        "kind": "docx",
+        "para": 32,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Scheme 2. Coupling of 7a–c to give 12a–c.",
+      "end": 40,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "members_old": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "new": "7a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0112",
+      "old": "12a–c",
+      "start": 35,
+      "where": {
+        "kind": "docx",
+        "para": 32,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "7a",
+      "end": 2,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0115",
+      "old": "7a",
+      "start": 0,
+      "where": {
+        "col": 2,
+        "kind": "docx",
+        "para": 39,
+        "part": "word/document.xml",
+        "row": 2,
+        "story": "table",
+        "table": 2
+      }
+    },
+    {
+      "context": "12a",
+      "end": 3,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0116",
+      "old": "12a",
+      "start": 0,
+      "where": {
+        "col": 3,
+        "kind": "docx",
+        "para": 40,
+        "part": "word/document.xml",
+        "row": 2,
+        "story": "table",
+        "table": 2
+      }
+    },
+    {
+      "context": "7b",
+      "end": 2,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12b"
+      ],
+      "members_old": [
+        "7b"
+      ],
+      "new": "12b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0118",
+      "old": "7b",
+      "start": 0,
+      "where": {
+        "col": 2,
+        "kind": "docx",
+        "para": 43,
+        "part": "word/document.xml",
+        "row": 3,
+        "story": "table",
+        "table": 2
+      }
+    },
+    {
+      "context": "12b",
+      "end": 3,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0119",
+      "old": "12b",
+      "start": 0,
+      "where": {
+        "col": 3,
+        "kind": "docx",
+        "para": 44,
+        "part": "word/document.xml",
+        "row": 3,
+        "story": "table",
+        "table": 2
+      }
+    },
+    {
+      "context": "7c",
+      "end": 2,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12c"
+      ],
+      "members_old": [
+        "7c"
+      ],
+      "new": "12c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0121",
+      "old": "7c",
+      "start": 0,
+      "where": {
+        "col": 2,
+        "kind": "docx",
+        "para": 47,
+        "part": "word/document.xml",
+        "row": 4,
+        "story": "table",
+        "table": 2
+      }
+    },
+    {
+      "context": "12c",
+      "end": 3,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0122",
+      "old": "12c",
+      "start": 0,
+      "where": {
+        "col": 3,
+        "kind": "docx",
+        "para": 48,
+        "part": "word/document.xml",
+        "row": 4,
+        "story": "table",
+        "table": 2
+      }
+    },
+    {
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm.",
+      "end": 242,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0142",
+      "old": "7a",
+      "start": 240,
+      "where": {
+        "kind": "docx",
+        "para": 53,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Alcohol 4, ammonium salt 5 and deuterated aldehyde 6 were prepared as controls (Scheme S2 in the Supporting Information). Alcohol 4 was dried over 4 Å molecular sieves, and salt 5 was recrystallized from 2-propanol. The C7 methyl signal of 7a appears at 2.31 ppm and that of 12a at 2.39 ppm.",
+      "end": 278,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0143",
+      "old": "12a",
+      "start": 275,
+      "where": {
+        "kind": "docx",
+        "para": 53,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully.",
+      "end": 13,
+      "file": "manuscript.docx",
+      "members_new": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "members_old": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "new": "12a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0144",
+      "old": "7a–c",
+      "start": 9,
+      "where": {
+        "kind": "docx",
+        "para": 55,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully.",
+      "end": 44,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "members_old": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "new": "7a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0145",
+      "old": "12a–c",
+      "start": 39,
+      "where": {
+        "kind": "docx",
+        "para": 55,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully.",
+      "end": 69,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0147",
+      "old": "12a",
+      "start": 66,
+      "where": {
+        "kind": "docx",
+        "para": 55,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully.",
+      "end": 77,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0148",
+      "old": "12b",
+      "start": 74,
+      "where": {
+        "kind": "docx",
+        "para": 55,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Bromides 7a–c are converted to biaryls 12a–c in 1 step. Compounds 12a and 12b are known;9 12c was characterized fully.",
+      "end": 93,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0150",
+      "old": "12c",
+      "start": 90,
+      "where": {
+        "kind": "docx",
+        "para": 55,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "\tYields refer to isolated material. The yield of 12c was determined by 1H NMR against an internal standard.",
+      "end": 52,
+      "file": "manuscript.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0164",
+      "old": "12c",
+      "start": 49,
+      "where": {
+        "kind": "docx",
+        "note": "1",
+        "para": 2,
+        "part": "word/footnotes.xml",
+        "story": "footnote"
+      }
+    },
+    {
+      "context": "7a",
+      "end": 2,
+      "file": "scheme2.cdxml",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0013",
+      "old": "7a",
+      "start": 0,
+      "where": {
+        "kind": "cdxml",
+        "role": "caption",
+        "text_id": "1038"
+      }
+    },
+    {
+      "context": "7b",
+      "end": 2,
+      "file": "scheme2.cdxml",
+      "members_new": [
+        "12b"
+      ],
+      "members_old": [
+        "7b"
+      ],
+      "new": "12b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0014",
+      "old": "7b",
+      "start": 0,
+      "where": {
+        "kind": "cdxml",
+        "role": "caption",
+        "text_id": "1074"
+      }
+    },
+    {
+      "context": "7c",
+      "end": 2,
+      "file": "scheme2.cdxml",
+      "members_new": [
+        "12c"
+      ],
+      "members_old": [
+        "7c"
+      ],
+      "new": "12c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0015",
+      "old": "7c",
+      "start": 0,
+      "where": {
+        "kind": "cdxml",
+        "role": "caption",
+        "text_id": "1114"
+      }
+    },
+    {
+      "context": "12a, 91%",
+      "end": 3,
+      "file": "scheme2.cdxml",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0017",
+      "old": "12a",
+      "start": 0,
+      "where": {
+        "kind": "cdxml",
+        "role": "caption",
+        "text_id": "1211"
+      }
+    },
+    {
+      "context": "12b, 78%",
+      "end": 3,
+      "file": "scheme2.cdxml",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0018",
+      "old": "12b",
+      "start": 0,
+      "where": {
+        "kind": "cdxml",
+        "role": "caption",
+        "text_id": "1268"
+      }
+    },
+    {
+      "context": "12c, 12%",
+      "end": 3,
+      "file": "scheme2.cdxml",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0019",
+      "old": "12c",
+      "start": 0,
+      "where": {
+        "kind": "cdxml",
+        "role": "caption",
+        "text_id": "1329"
+      }
+    },
+    {
+      "context": "7a",
+      "end": 2,
+      "file": "si.docx",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0044",
+      "old": "7a",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 1,
+        "kind": "embedded",
+        "object": 1,
+        "ole_part": "word/embeddings/oleObject1.bin",
+        "para": 4,
+        "role": "caption",
+        "text_id": "1038"
+      }
+    },
+    {
+      "context": "7b",
+      "end": 2,
+      "file": "si.docx",
+      "members_new": [
+        "12b"
+      ],
+      "members_old": [
+        "7b"
+      ],
+      "new": "12b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0045",
+      "old": "7b",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 1,
+        "kind": "embedded",
+        "object": 1,
+        "ole_part": "word/embeddings/oleObject1.bin",
+        "para": 4,
+        "role": "caption",
+        "text_id": "1074"
+      }
+    },
+    {
+      "context": "7c",
+      "end": 2,
+      "file": "si.docx",
+      "members_new": [
+        "12c"
+      ],
+      "members_old": [
+        "7c"
+      ],
+      "new": "12c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0046",
+      "old": "7c",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 1,
+        "kind": "embedded",
+        "object": 1,
+        "ole_part": "word/embeddings/oleObject1.bin",
+        "para": 4,
+        "role": "caption",
+        "text_id": "1114"
+      }
+    },
+    {
+      "context": "12a, 91%",
+      "end": 3,
+      "file": "si.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0048",
+      "old": "12a",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 1,
+        "kind": "embedded",
+        "object": 1,
+        "ole_part": "word/embeddings/oleObject1.bin",
+        "para": 4,
+        "role": "caption",
+        "text_id": "1211"
+      }
+    },
+    {
+      "context": "12b, 78%",
+      "end": 3,
+      "file": "si.docx",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0049",
+      "old": "12b",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 1,
+        "kind": "embedded",
+        "object": 1,
+        "ole_part": "word/embeddings/oleObject1.bin",
+        "para": 4,
+        "role": "caption",
+        "text_id": "1268"
+      }
+    },
+    {
+      "context": "12c, 12%",
+      "end": 3,
+      "file": "si.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0050",
+      "old": "12c",
+      "start": 0,
+      "where": {
+        "cdx_sha256": "09d24dfc0a7ebfd89ea6b666fd71b21c610faad903781ffccfd34df19a91bd71",
+        "host_part": "word/document.xml",
+        "inline_ordinal": 1,
+        "kind": "embedded",
+        "object": 1,
+        "ole_part": "word/embeddings/oleObject1.bin",
+        "para": 4,
+        "role": "caption",
+        "text_id": "1329"
+      }
+    },
+    {
+      "context": "Scheme S1. Bromides 7a–c and biaryls 12a–c.",
+      "end": 24,
+      "file": "si.docx",
+      "members_new": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "members_old": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "new": "12a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0176",
+      "old": "7a–c",
+      "start": 20,
+      "where": {
+        "kind": "docx",
+        "para": 5,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Scheme S1. Bromides 7a–c and biaryls 12a–c.",
+      "end": 42,
+      "file": "si.docx",
+      "members_new": [
+        "7a",
+        "7b",
+        "7c"
+      ],
+      "members_old": [
+        "12a",
+        "12b",
+        "12c"
+      ],
+      "new": "7a–c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a–c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0177",
+      "old": "12a–c",
+      "start": 37,
+      "where": {
+        "kind": "docx",
+        "para": 5,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9",
+      "end": 21,
+      "file": "si.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0182",
+      "old": "12a",
+      "start": 18,
+      "where": {
+        "kind": "docx",
+        "para": 8,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "4-Methylbiphenyl (12a). Prepared from 7a (171 mg, 1.0 mmol) by General Procedure A. Colorless oil (153 mg, 91%). 1H NMR (400 MHz, CDCl3) δ 7.58 (d, 2H), 7.49 (d, 2H), 7.25 (d, 2H), 2.39 (s, 3H). Data match the literature.9",
+      "end": 40,
+      "file": "si.docx",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0183",
+      "old": "7a",
+      "start": 38,
+      "where": {
+        "kind": "docx",
+        "para": 8,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "4-Fluorobiphenyl (12b). Prepared from 7b (175 mg, 1.0 mmol) by General Procedure A. White solid (134 mg, 78%). 19F NMR (376 MHz, CDCl3) δ −116.2.",
+      "end": 21,
+      "file": "si.docx",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0186",
+      "old": "12b",
+      "start": 18,
+      "where": {
+        "kind": "docx",
+        "para": 9,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "4-Fluorobiphenyl (12b). Prepared from 7b (175 mg, 1.0 mmol) by General Procedure A. White solid (134 mg, 78%). 19F NMR (376 MHz, CDCl3) δ −116.2.",
+      "end": 40,
+      "file": "si.docx",
+      "members_new": [
+        "12b"
+      ],
+      "members_old": [
+        "7b"
+      ],
+      "new": "12b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0187",
+      "old": "7b",
+      "start": 38,
+      "where": {
+        "kind": "docx",
+        "para": 9,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC.",
+      "end": 20,
+      "file": "si.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0189",
+      "old": "12c",
+      "start": 17,
+      "where": {
+        "kind": "docx",
+        "para": 10,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "4-Cyanobiphenyl (12c). Prepared from 7c (182 mg, 1.0 mmol) by General Procedure A, heated for 24 h. Yield 12% by 1H NMR; 11 mg was isolated by preparative TLC.",
+      "end": 39,
+      "file": "si.docx",
+      "members_new": [
+        "12c"
+      ],
+      "members_old": [
+        "7c"
+      ],
+      "new": "12c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0190",
+      "old": "7c",
+      "start": 37,
+      "where": {
+        "kind": "docx",
+        "para": 10,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "12a",
+      "end": 3,
+      "file": "si.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0211",
+      "old": "12a",
+      "start": 0,
+      "where": {
+        "col": 1,
+        "kind": "docx",
+        "para": 26,
+        "part": "word/document.xml",
+        "row": 3,
+        "story": "table",
+        "table": 1
+      }
+    },
+    {
+      "context": "7a",
+      "end": 2,
+      "file": "si.docx",
+      "members_new": [
+        "12a"
+      ],
+      "members_old": [
+        "7a"
+      ],
+      "new": "12a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0212",
+      "old": "7a",
+      "start": 0,
+      "where": {
+        "col": 2,
+        "kind": "docx",
+        "para": 27,
+        "part": "word/document.xml",
+        "row": 3,
+        "story": "table",
+        "table": 1
+      }
+    },
+    {
+      "context": "12b",
+      "end": 3,
+      "file": "si.docx",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0213",
+      "old": "12b",
+      "start": 0,
+      "where": {
+        "col": 1,
+        "kind": "docx",
+        "para": 30,
+        "part": "word/document.xml",
+        "row": 4,
+        "story": "table",
+        "table": 1
+      }
+    },
+    {
+      "context": "7b",
+      "end": 2,
+      "file": "si.docx",
+      "members_new": [
+        "12b"
+      ],
+      "members_old": [
+        "7b"
+      ],
+      "new": "12b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0214",
+      "old": "7b",
+      "start": 0,
+      "where": {
+        "col": 2,
+        "kind": "docx",
+        "para": 31,
+        "part": "word/document.xml",
+        "row": 4,
+        "story": "table",
+        "table": 1
+      }
+    },
+    {
+      "context": "12c",
+      "end": 3,
+      "file": "si.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0215",
+      "old": "12c",
+      "start": 0,
+      "where": {
+        "col": 1,
+        "kind": "docx",
+        "para": 34,
+        "part": "word/document.xml",
+        "row": 5,
+        "story": "table",
+        "table": 1
+      }
+    },
+    {
+      "context": "7c",
+      "end": 2,
+      "file": "si.docx",
+      "members_new": [
+        "12c"
+      ],
+      "members_old": [
+        "7c"
+      ],
+      "new": "12c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "12c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0216",
+      "old": "7c",
+      "start": 0,
+      "where": {
+        "col": 2,
+        "kind": "docx",
+        "para": 35,
+        "part": "word/document.xml",
+        "row": 5,
+        "story": "table",
+        "table": 1
+      }
+    },
+    {
+      "context": "Figure S2. 1H NMR spectrum of 12a.",
+      "end": 33,
+      "file": "si.docx",
+      "members_new": [
+        "7a"
+      ],
+      "members_old": [
+        "12a"
+      ],
+      "new": "7a",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7a"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0221",
+      "old": "12a",
+      "start": 30,
+      "where": {
+        "kind": "docx",
+        "para": 40,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Figure S3. 19F NMR spectrum of 12b.",
+      "end": 34,
+      "file": "si.docx",
+      "members_new": [
+        "7b"
+      ],
+      "members_old": [
+        "12b"
+      ],
+      "new": "7b",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7b"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0223",
+      "old": "12b",
+      "start": 31,
+      "where": {
+        "kind": "docx",
+        "para": 41,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    },
+    {
+      "context": "Figure S4. 1H NMR spectrum of 12c.",
+      "end": 33,
+      "file": "si.docx",
+      "members_new": [
+        "7c"
+      ],
+      "members_old": [
+        "12c"
+      ],
+      "new": "7c",
+      "new_parts": [
+        {
+          "label": true,
+          "text": "7c"
+        }
+      ],
+      "note": "",
+      "occurrence": "o0225",
+      "old": "12c",
+      "start": 30,
+      "where": {
+        "kind": "docx",
+        "para": 42,
+        "part": "word/document.xml",
+        "story": "body"
+      }
+    }
+  ],
+  "inputs": {
+    "decisions_sha256": "1320636be1faaf4e1d828d14e493f21ef9cfe2c5ddd418d554e9914df70f9d23",
+    "manifest_sha256": "ad96b06da05eda1e0a99eb5dd729c48b7b6f2997c69952bb8f3b106bada5a261",
+    "mapping_sha256": "10d9fe89aac3cd099c3be1729e06ca7d32c691489efb229ee6858724216b339e",
+    "occurrences_sha256": "5132f19556e2d607957dc99906381f2dde331af25b48f270920decfa85a9dc8b"
+  },
+  "kept": 164,
+  "manual": [],
+  "per_label": [
+    {
+      "edits": {},
+      "id": "K001",
+      "new": "1",
+      "old": "1"
+    },
+    {
+      "edits": {},
+      "id": "K002",
+      "new": "2",
+      "old": "2"
+    },
+    {
+      "edits": {},
+      "id": "K003",
+      "new": "3",
+      "old": "3"
+    },
+    {
+      "edits": {},
+      "id": "K004",
+      "new": "4",
+      "old": "4"
+    },
+    {
+      "edits": {},
+      "id": "K005",
+      "new": "5",
+      "old": "5"
+    },
+    {
+      "edits": {},
+      "id": "K006",
+      "new": "6",
+      "old": "6"
+    },
+    {
+      "edits": {
+        "manuscript.docx": 9,
+        "scheme2.cdxml": 1,
+        "si.docx": 4
+      },
+      "id": "K007",
+      "new": "12a",
+      "old": "7a"
+    },
+    {
+      "edits": {
+        "manuscript.docx": 8,
+        "scheme2.cdxml": 1,
+        "si.docx": 4
+      },
+      "id": "K008",
+      "new": "12b",
+      "old": "7b"
+    },
+    {
+      "edits": {
+        "manuscript.docx": 8,
+        "scheme2.cdxml": 1,
+        "si.docx": 4
+      },
+      "id": "K009",
+      "new": "12c",
+      "old": "7c"
+    },
+    {
+      "edits": {},
+      "id": "K010",
+      "new": "8",
+      "old": "8"
+    },
+    {
+      "edits": {},
+      "id": "K011",
+      "new": "9",
+      "old": "9"
+    },
+    {
+      "edits": {},
+      "id": "K012",
+      "new": "10",
+      "old": "10"
+    },
+    {
+      "edits": {},
+      "id": "K013",
+      "new": "11",
+      "old": "11"
+    },
+    {
+      "edits": {
+        "manuscript.docx": 8,
+        "scheme2.cdxml": 1,
+        "si.docx": 5
+      },
+      "id": "K014",
+      "new": "7a",
+      "old": "12a"
+    },
+    {
+      "edits": {
+        "manuscript.docx": 7,
+        "scheme2.cdxml": 1,
+        "si.docx": 5
+      },
+      "id": "K015",
+      "new": "7b",
+      "old": "12b"
+    },
+    {
+      "edits": {
+        "manuscript.docx": 8,
+        "scheme2.cdxml": 1,
+        "si.docx": 5
+      },
+      "id": "K016",
+      "new": "7c",
+      "old": "12c"
+    }
+  ],
+  "plan_sha256": "21fa527dfa5619f3b7881febdb5c2f5a1a7ccc6a5ee1d6b38ba77f587da6cc6d",
+  "schema": 1,
+  "sources": [
+    {
+      "file": "figure1.cdxml",
+      "sha256": "ae3043c6fa1a613e81f4dbb084376057b6d2ddbfe2202f27f3e5f57d0512f515"
+    },
+    {
+      "file": "manuscript.docx",
+      "sha256": "6b58511162376f60e9a62e74a9ea659d9f4e8b9f8f5853b1fe73005f9b9e8eee"
+    },
+    {
+      "file": "scheme1.cdxml",
+      "sha256": "0b85b569fb11a19472e287a3e3eb29278895e90689620673690d899da6dacbcc"
+    },
+    {
+      "file": "scheme2.cdxml",
+      "sha256": "d48df77c697ef48f42883b962c036b08245d106f4521727c9ada3ed64335b9e6"
+    },
+    {
+      "file": "scheme3.cdxml",
+      "sha256": "1a4f02f38b02f43352282b909ade82c72a38e0dd5ac45eca375b51ed2295286b"
+    },
+    {
+      "file": "si.docx",
+      "sha256": "edf20b8036205184e7fabc29a46617293122453313f2e26191d828fd99800536"
+    }
+  ],
+  "unresolved": []
+}

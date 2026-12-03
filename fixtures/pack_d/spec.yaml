@@ -1,0 +1,234 @@
+# Pack D, a holdout miniature paper. Specification and answer key in one file.
+# Written by a holdout author who saw only Pack A's specification. The builder renders it; it does not edit it.
+#
+# Inline tags. Every tag renders as its TEXT with the stated formatting, and is one answer-key entry.
+#   {c:TEXT}            compound reference, bold. TEXT is the label.
+#   {c:TEXT=A,B,C}      compound range or list written as one token, bold. A,B,C are its members.
+#   {cp:TEXT}           compound reference the author forgot to make bold. Plain.
+#   {p:TEXT}            protected lookalike. Plain. Must never be edited.
+#   {pb:TEXT}           protected lookalike in bold.
+#   {ps:TEXT}           protected lookalike in superscript (a citation).
+#   {fn:N}              a real Word footnote reference; its text is under "footnotes". Not an answer-key entry.
+# Text outside tags is plain. Completeness rule, enforced by the builder: after tags are removed,
+# no whole token matching a label in use (1-11 with an optional a-c suffix) may remain untagged.
+# A whole token has no letter or digit on either side. "2H", "K2CO3" and "S1" are not whole tokens.
+#
+# Two uses of the existing tags that Pack A did not need:
+#   {c:TEXT=A,B,C} is also used where the author names a whole lettered family by its bare number
+#   ("azides 1"); the members are the family's compounds.
+#   {ps:TEXT} is also used for the superscript footnote letters of tables.
+
+pack: D
+title: "Copper-Catalyzed Azide–Alkyne Cycloaddition in Water at Low Catalyst Loading"
+
+compounds:
+  - {id: C01a, label: "1a",  smiles: "[N-]=[N+]=NCc1ccccc1",                      name: "(azidomethyl)benzene"}
+  - {id: C01b, label: "1b",  smiles: "Cc1ccc(CN=[N+]=[N-])cc1",                   name: "1-(azidomethyl)-4-methylbenzene"}
+  - {id: C01c, label: "1c",  smiles: "COc1ccc(CN=[N+]=[N-])cc1",                  name: "1-(azidomethyl)-4-methoxybenzene"}
+  - {id: C02,  label: "2",   smiles: "C#Cc1ccccc1",                               name: "ethynylbenzene"}
+  - {id: C03a, label: "3a",  smiles: "C(c1ccccc1)n1cc(nn1)-c1ccccc1",             name: "1-benzyl-4-phenyl-1H-1,2,3-triazole"}
+  - {id: C03b, label: "3b",  smiles: "Cc1ccc(Cn2cc(nn2)-c2ccccc2)cc1",            name: "1-(4-methylbenzyl)-4-phenyl-1H-1,2,3-triazole"}
+  - {id: C03c, label: "3c",  smiles: "COc1ccc(Cn2cc(nn2)-c2ccccc2)cc1",           name: "1-(4-methoxybenzyl)-4-phenyl-1H-1,2,3-triazole"}
+  - {id: C04,  label: "4",   smiles: "C(c1ccccc1)n1nncc1-c1ccccc1",               name: "1-benzyl-5-phenyl-1H-1,2,3-triazole"}
+  - {id: C05a, label: "5a",  smiles: "CCCCC#C",                                   name: "hex-1-yne"}
+  - {id: C05b, label: "5b",  smiles: "OCC#C",                                     name: "prop-2-yn-1-ol"}
+  - {id: C05c, label: "5c",  smiles: "CCOC(=O)C#C",                               name: "ethyl prop-2-ynoate"}
+  - {id: C06a, label: "6a",  smiles: "CCCCc1cn(Cc2ccccc2)nn1",                    name: "1-benzyl-4-butyl-1H-1,2,3-triazole"}
+  - {id: C06b, label: "6b",  smiles: "OCc1cn(Cc2ccccc2)nn1",                      name: "(1-benzyl-1H-1,2,3-triazol-4-yl)methanol"}
+  - {id: C06c, label: "6c",  smiles: "CCOC(=O)c1cn(Cc2ccccc2)nn1",                name: "ethyl 1-benzyl-1H-1,2,3-triazole-4-carboxylate"}
+  - {id: C07,  label: "7",   smiles: "[2H]C#Cc1ccccc1",                           name: "(ethynyl-d)benzene", checks: [isotope]}
+  - {id: C08,  label: "8",   smiles: "[2H]c1c(nnn1Cc1ccccc1)-c1ccccc1",           name: "1-benzyl-4-phenyl-1H-1,2,3-triazole-5-d", checks: [isotope]}
+  - {id: C09,  label: "9",   smiles: "C[n+]1nn(Cc2ccccc2)cc1-c1ccccc1.[I-]",      name: "1-benzyl-3-methyl-4-phenyl-1H-1,2,3-triazol-3-ium iodide", checks: [charge]}
+  - {id: C10,  label: "10",  smiles: "C[C@H](N=[N+]=[N-])c1ccccc1",               name: "(S)-(1-azidoethyl)benzene", checks: [stereo]}
+  - {id: C11,  label: "11",  smiles: "C[C@H](n1cc(nn1)-c1ccccc1)c1ccccc1",        name: "(S)-4-phenyl-1-(1-phenylethyl)-1H-1,2,3-triazole", checks: [stereo]}
+
+# Drawings. Each structure has one caption directly beneath it. Captions use the inline tags.
+# "text" entries are free captions (conditions over an arrow). Layout is the builder's choice.
+drawings:
+  scheme1:
+    file: scheme1.cdxml
+    arrow_after: [C01a, C02]
+    structures:
+      - {compound: C01a, caption: "{c:1a}"}
+      - {compound: C02,  caption: "{c:2} ({p:1.05 equiv})"}
+      - {compound: C03a, caption: "{c:3a}, 96%"}
+      - {compound: C04,  caption: "{c:4}, not detected"}
+    text:
+      - "CuSO4 ({p:1 mol %}), phen ({p:1 mol %})"
+      - "Na ascorbate ({p:5 mol %}), H2O, rt, {p:3 h}"
+  scheme2:
+    file: scheme2.cdxml
+    arrow_after: [C01b, C01c]
+    structures:
+      - {compound: C01b, caption: "{c:1b}"}
+      - {compound: C01c, caption: "{c:1c}"}
+      - {compound: C03b, caption: "{c:3b}, 95%"}
+      - {compound: C03c, caption: "{c:3c}, 97%"}
+    text:
+      - "{c:2} ({p:1.05 equiv})"
+      - "conditions of {p:Scheme 1}, {p:3 h}"
+  scheme3:
+    file: scheme3.cdxml
+    arrow_after: [C01a, C05a, C05b, C05c]
+    structures:
+      - {compound: C01a, caption: "{c:1a}"}
+      - {compound: C05a, caption: "{c:5a}"}
+      - {compound: C05b, caption: "{c:5b}"}
+      - {compound: C05c, caption: "{c:5c}"}
+      - {compound: C06a, caption: "{c:6a}, 85% ({p:6 h})"}
+      - {compound: C06b, caption: "{c:6b}, 93% ({p:3 h})"}
+      - {compound: C06c, caption: "{c:6c}, 90% ({p:2 h})"}
+    text:
+      - "General Procedure B"
+      - "H2O, rt, {p:2-6 h}"
+  figure1:
+    file: figure1.cdxml
+    structures:
+      - {compound: C07, caption: "{c:7}, 98% D"}
+      - {compound: C08, caption: "{c:8}, 97% D"}
+      - {compound: C09, caption: "{c:9}, 89%"}
+      - {compound: C10, caption: "(S)-{c:10}, 98% ee"}
+      - {compound: C11, caption: "(S)-{c:11}, 91%"}
+
+# Embedded copies. "made_by: applications" means Word and ChemDraw themselves produce the object,
+# the way an author does by copying a drawing in ChemDraw and pasting it into Word.
+# "made_by: toolkit" means cdxml_toolkit's embedder writes the object into the package.
+embedded:
+  M-E1: {document: manuscript, drawing: scheme1, made_by: toolkit}
+  M-E2: {document: manuscript, drawing: scheme2, made_by: applications}
+  M-E3: {document: manuscript, drawing: figure1, made_by: applications}
+  S-E1: {document: si,         drawing: scheme3, made_by: toolkit}
+  S-E2: {document: si,         drawing: figure1, made_by: applications}
+
+documents:
+  manuscript:
+    file: manuscript.docx
+    header: "Miniature paper D"
+    footer: "Page {PAGE}"          # {PAGE} is a Word page-number field, not a tag
+    body:
+      - {style: Title, text: "Copper-Catalyzed Azide–Alkyne Cycloaddition in Water at Low Catalyst Loading"}
+      - {style: Heading 1, text: "Abstract"}
+      - {text: "A catalyst generated from {p:CuSO4·5H2O} ({p:1 mol %}), {p:1,10-phenanthroline} and sodium ascorbate promotes the cycloaddition of benzyl azides {c:1a–c=1a,1b,1c} with phenylacetylene ({c:2}) in water at room temperature. The {p:1,4-disubstituted} {p:1,2,3-triazoles} {c:3a–c=3a,3b,3c} precipitate from the reaction mixture and are isolated by filtration in 95–97% yield. Alkynes {c:5a–c=5a,5b,5c} give triazoles {c:6a–c=6a,6b,6c}, and the {p:1,5-regioisomer} {c:4} is not detected (<{p:1%})."}
+      - {style: Heading 1, text: "Introduction"}
+      - {text: "The copper-catalyzed azide–alkyne cycloaddition (CuAAC) is the best-known click reaction.{ps:1,2} The thermal Huisgen cycloaddition{ps:3} requires heating and gives mixtures of {p:1,4-} and {p:1,5-disubstituted} triazoles, whereas the copper-catalyzed reaction gives the {p:1,4-isomer} only.{ps:4–6} Most procedures use {p:5–10 mol %} of copper, often with a tris(triazolyl)amine ligand such as TBTA,{ps:7} and an organic cosolvent."}
+      - {text: "We found that inexpensive {p:1,10-phenanthroline} (phen) allows the loading to be lowered to {p:1 mol %} in water alone. As shown in {p:Scheme 1}, benzyl azide ({c:1a}) and alkyne {c:2} give triazole {c:3a}; regioisomer {c:4}, which is formed in the uncatalyzed reaction and is otherwise made by ruthenium catalysis,{ps:11} is not observed. The reaction extends to substituted azides {c:1b,c=1b,1c}, to alkynes {c:5=5a,5b,5c} and to the labeled and chiral substrates {c:7} and (S)-{c:10}."}
+      - {embed: M-E1}
+      - {style: Caption, text: "{pb:Scheme 1}. Model reaction of azide {c:1a} with alkyne {c:2}."}
+      - {style: Heading 1, text: "Results and Discussion"}
+      - {text: "Optimization. We began with the reaction of {c:1a} ({p:1.0 mmol}) and {c:2} ({p:1.05 equiv}) ({p:Table 1}). Heating {c:1a} and {c:2} in water at 100 °C for 24 h without copper gave a {p:1.7}:{p:1} mixture of {c:3a} and {c:4} in 38% combined yield ({p:entry 1}). With {p:5 mol %} of {p:CuSO4·5H2O} and sodium ascorbate in t-BuOH/H2O ({p:1}:{p:1}),{ps:1} only {c:3a} was formed (84% after {p:12 h}, {p:entry 2}; {c:3a}:{c:4} > 99:{p:1} by {p:1H NMR}). In water alone the yield fell to 71% ({p:entry 3}), but adding phen ({p:5 mol %}) shortened the reaction time from {p:12 h} to {p:2 h} and raised the yield to 97% ({p:entry 4}). The loading could then be lowered to {p:1 mol %} with little change ({p:entry 5}, 96% after {p:3 h}). At {p:0.1 mol %} the reaction stopped at 62% ({p:entry 6}). CuI was less effective ({p:entry 7}), and almost no {cp:3a} formed without ascorbate ({p:entry 8})."}
+      - {style: Caption, text: "{pb:Table 1}. Optimization of the reaction of {c:1a} with {c:2}.{ps:a}"}
+      - table:
+          - ["entry", "Cu source (mol %)", "ligand", "solvent", "time (h)", "yield of {c:3a} (%)", "{c:3a}:{c:4}{ps:c}"]
+          - ["{p:1}{ps:b}", "none", "none", "H2O", "24", "38{ps:d}", "{p:1.7}:{p:1}"]
+          - ["{p:2}", "{p:CuSO4·5H2O} ({p:5})", "none", "t-BuOH/H2O ({p:1}:{p:1})", "{p:12}", "84", ">99:{p:1}"]
+          - ["{p:3}", "{p:CuSO4·5H2O} ({p:5})", "none", "H2O", "{p:12}", "71", ">99:{p:1}"]
+          - ["{p:4}", "{p:CuSO4·5H2O} ({p:5})", "phen", "H2O", "{p:2}", "97", ">99:{p:1}"]
+          - ["{p:5}", "{p:CuSO4·5H2O} ({p:1})", "phen", "H2O", "{p:3}", "96", ">99:{p:1}"]
+          - ["{p:6}", "{p:CuSO4·5H2O} ({p:0.1})", "phen", "H2O", "{p:12}", "62", ">99:{p:1}"]
+          - ["{p:7}", "CuI ({p:1})", "phen", "H2O", "{p:3}", "80", ">99:{p:1}"]
+          - ["{p:8}{ps:e}", "{p:CuSO4·5H2O} ({p:1})", "phen", "H2O", "{p:12}", "<{p:5}", "nd"]
+      - {text: "{ps:a}Conditions: {c:1a} ({p:1.0 mmol}), {c:2} ({p:1.05 mmol}), sodium ascorbate ({p:5 equiv} relative to Cu), solvent ({p:2 mL}), rt; isolated yields. {ps:b}At 100 °C. {ps:c}By {p:1H NMR} analysis of the crude product. {ps:d}Combined yield of {c:3a} and {c:4}. {ps:e}No sodium ascorbate; nd, not determined."}
+      - {text: "Azide scope. Under the conditions of {p:Table 1}, {p:entry 5}, the substituted azides {c:1b} and {c:1c} reacted cleanly with {c:2} ({p:Scheme 2}). The para-methyl azide {c:1b} gave {c:3b} in 95% yield, and the para-methoxy azide {c:1c} gave {c:3c} in 97% yield.{fn:1} In every case the product crystallized from the reaction mixture within {p:1–2 h}. On a {p:10 mmol} scale,{fn:2} {c:3a} was obtained in 94% yield ({p:2.21 g}) after {p:4 h}, and the isolated solid contained less than {p:5 ppm} of copper."}
+      - {embed: M-E2}
+      - {style: Caption, text: "{pb:Scheme 2}. Azide scope: triazoles {c:3b,c=3b,3c} from azides {c:1b} and {c:1c} and alkyne {c:2}."}
+      - {text: "Alkyne scope. Aliphatic and functionalized alkynes {c:5a–c=5a,5b,5c} also reacted with {c:1a} ({p:Table 2}; structures in {p:Scheme S1}). {p:1-Hexyne} ({c:5a}) was slower than {c:2} and needed {p:6 h} to give {c:6a} in 85% yield ({p:entry 2}), whereas propargyl alcohol ({c:5b}) and ethyl propiolate ({c:5c}) gave {c:6b} and {c:6c} in 93% and 90% yield ({p:entries 3 and 4}). Because {c:6a} did not precipitate, it was extracted and purified by chromatography. No {p:1,5-isomer} was detected for {c:6a-c=6a,6b,6c}."}
+      - {style: Caption, text: "{pb:Table 2}. Reactions of azide {c:1a} with alkynes {c:2}, {c:5a–c=5a,5b,5c} and {c:7}, and of azide (S)-{c:10}.{ps:a}"}
+      - table:
+          - ["entry", "azide", "alkyne", "time (h)", "product", "yield (%)"]
+          - ["{p:1}", "{c:1a}", "{c:2}", "{p:3}", "{c:3a}", "96"]
+          - ["{p:2}", "{c:1a}", "{c:5a}", "{p:6}", "{c:6a}", "85{ps:b}"]
+          - ["{p:3}", "{c:1a}", "{c:5b}", "{p:3}", "{c:6b}", "93"]
+          - ["{p:4}", "{c:1a}", "{c:5c}", "{p:2}", "{c:6c}", "90"]
+          - ["{p:5}", "{c:1a}", "{c:7}", "{p:3}", "{c:8}", "95{ps:c}"]
+          - ["{p:6}", "(S)-{c:10}", "{c:2}", "{p:8}", "(S)-{c:11}", "91{ps:d}"]
+      - {text: "{ps:a}General Procedure B on a {p:1.0 mmol} scale; isolated yields. {ps:b}After chromatography. {ps:c}In D2O; 97% D. {ps:d}98% ee by HPLC."}
+      - {text: "Labeling and derivatization. To follow the acetylenic hydrogen, deuterated alkyne {c:7} (98% D) was treated with {c:1a} under the standard conditions ({p:Figure 1a}). In H2O, triazole {c:8} contained only {p:9%} D at {p:C-5}; in D2O it contained 97% D ({p:Table 2}, {p:entry 5}, and {p:Table S2}). The {p:C5}–H singlet of {c:3a} at δ {p:7.66 ppm} is absent from the {p:1H NMR} spectrum of {c:8}. These results agree with protonation of a copper triazolide by the solvent in the last step.{ps:8,9}"}
+      - {text: "Methylation of {c:3a} with MeI ({p:3 equiv}) in MeCN at 80 °C gave triazolium iodide {c:9} in 89% yield ({p:Figure 1b}), a precursor of mesoionic carbene ligands.{ps:10} The secondary azide (S)-{c:10} (98% ee), prepared from {p:(R)-1-phenylethanol}, reacted more slowly ({p:8 h}) and gave (S)-{c:11} in 91% yield with unchanged ee."}
+      - {embed: M-E3}
+      - {style: Caption, text: "{pb:Figure 1}. (a) Deuterium labeling with alkyne {c:7}. (b) Triazolium salt {c:9} and chiral substrates (S)-{c:10} and (S)-{c:11}."}
+      - {style: Heading 1, text: "Conclusion"}
+      - {text: "In summary, {p:1 mol %} of copper and {p:1 mol %} of phen convert azides {c:1=1a,1b,1c} and terminal alkynes into {p:1,4-disubstituted} triazoles {c:3=3a,3b,3c} and {c:6=6a,6b,6c} in water in {p:1} step, in most cases without chromatography. Compounds {c:3a–3c=3a,3b,3c} and {c:6b} are known;{ps:1,2} {c:6a,c=6a,6c}, {c:8}, {c:9} and {c:11} were fully characterized (Supporting Information)."}
+      - {style: Heading 1, text: "References"}
+      - {text: "{p:(1)} Rostovtsev, V. V.; Green, L. G.; Fokin, V. V.; Sharpless, K. B. Angew. Chem., Int. Ed. 2002, 41, 2596."}
+      - {text: "{p:(2)} Tornøe, C. W.; Christensen, C.; Meldal, M. J. Org. Chem. 2002, 67, 3057."}
+      - {text: "{p:(3)} Huisgen, R. Angew. Chem., Int. Ed. Engl. 1963, {p:2}, 565."}
+      - {text: "{p:(4)} Kolb, H. C.; Finn, M. G.; Sharpless, K. B. Angew. Chem., Int. Ed. 2001, 40, 2004."}
+      - {text: "{p:(5)} Meldal, M.; Tornøe, C. W. Chem. Rev. 2008, 108, 2952."}
+      - {text: "{p:(6)} Hein, J. E.; Fokin, V. V. Chem. Soc. Rev. 2010, 39, 1302."}
+      - {text: "{p:(7)} Chan, T. R.; Hilgraf, R.; Sharpless, K. B.; Fokin, V. V. Org. Lett. 2004, {p:6}, 2853."}
+      - {text: "{p:(8)} Himo, F.; Lovell, T.; Hilgraf, R.; Rostovtsev, V. V.; Noodleman, L.; Sharpless, K. B.; Fokin, V. V. J. Am. Chem. Soc. 2005, 127, 210."}
+      - {text: "{p:(9)} Worrell, B. T.; Malik, J. A.; Fokin, V. V. Science 2013, 340, 457."}
+      - {text: "{p:(10)} Mathew, P.; Neels, A.; Albrecht, M. J. Am. Chem. Soc. 2008, 130, 13534."}
+      - {text: "{p:(11)} Zhang, L.; Chen, X.; Xue, P.; Sun, H. H. Y.; Williams, I. D.; Sharpless, K. B.; Fokin, V. V.; Jia, G. J. Am. Chem. Soc. 2005, 127, 15998."}
+    footnotes:
+      "1": "Isolated yields after filtration and washing with water. The {c:3a}/{c:4} ratio and the purity of {c:3b} and {c:3c} were checked by {p:1H NMR}; the detection limit for the {p:1,5-isomer} is about {p:1%}."
+      "2": "Caution: organic azides of low molecular weight can decompose violently. Azides {c:1a-c=1a,1b,1c} were not distilled and were handled behind a blast shield on scales above {p:5 mmol}; see the Supporting Information."
+
+  si:
+    file: si.docx
+    header: "Miniature paper D · Supporting Information"
+    footer: "S{PAGE}"
+    body:
+      - {style: Title, text: "Supporting Information"}
+      - {text: "Copper-Catalyzed Azide–Alkyne Cycloaddition in Water at Low Catalyst Loading"}
+      - {style: Heading 1, text: "General Information"}
+      - {text: "Reagents were purchased and used as received; alkynes {c:2} and {c:5a–c=5a,5b,5c} were filtered through basic alumina before use. {p:1H NMR} (400 MHz) and {p:13C NMR} (101 MHz) spectra were recorded in CDCl3 unless noted and referenced to the solvent (δ {p:7.26 ppm} and {p:77.16 ppm}). Coupling constants (J) are given in Hz. IR spectra were recorded neat ({p:cm−1}). HRMS data were obtained by ESI-TOF. Melting points are uncorrected. TLC was performed on {p:0.25 mm} silica plates, and flash chromatography used silica gel (40–63 μm). Enantiomeric excess was determined by HPLC on a Chiralcel OD-H column (hexane/i-PrOH 95:{p:5}, {p:1.0 mL/min}, 254 nm)."}
+      - {text: "Caution! Organic azides are potentially explosive. All azides in this work have (C + O)/N ≥ {p:2.3}; none was heated above 40 °C in neat form or prepared on more than a {p:10 mmol} scale."}
+      - {style: Heading 1, text: "Synthesis of Azides {c:1a-c=1a,1b,1c} and {c:10}"}
+      - {text: "General Procedure A.{ps:1} The benzyl halide ({p:5.0 mmol}) was added to a solution of NaN3 (488 mg, {p:7.5 mmol}, {p:1.5 equiv}) in DMSO ({p:10 mL}), and the mixture was stirred at rt for {p:12 h}. Water (30 mL) was added slowly (exotherm), and the mixture was extracted with Et2O ({p:3 × 15 mL}). The combined extracts were washed with water ({p:2 × 10 mL}) and brine ({p:10 mL}), dried over MgSO4 and concentrated at 25 °C (bath) to give the azide, which was used without purification."}
+      - {text: "{pb:(Azidomethyl)benzene} ({c:1a}). From benzyl bromide ({p:0.59 mL}, {p:5.0 mmol}) by General Procedure A. Colorless oil (632 mg, 95%). {p:1H NMR} (400 MHz, CDCl3) δ {p:7.42–7.30} (m, 5H), {p:4.35} (s, 2H). {p:13C NMR} (101 MHz, CDCl3) δ {p:135.4}, {p:128.9}, {p:128.3}, {p:128.2}, {p:54.8}. IR 2095 {p:cm−1} (N3). Data agree with the literature.{ps:1}"}
+      - {text: "{pb:1-(Azidomethyl)-4-methylbenzene} ({c:1b}). From {p:4-methylbenzyl bromide} (925 mg, {p:5.0 mmol}) by General Procedure A. Colorless oil (684 mg, 93%). {p:1H NMR} (400 MHz, CDCl3) δ {p:7.22} (d, J = {p:8.1 Hz}, 2H), {p:7.19} (d, J = {p:8.1 Hz}, 2H), {p:4.30} (s, 2H), {p:2.37} (s, 3H)."}
+      - {text: "{pb:1-(Azidomethyl)-4-methoxybenzene} ({cp:1c}). From {p:4-methoxybenzyl chloride} ({p:0.68 mL}, {p:5.0 mmol}) by General Procedure A; reaction time 24 h. Pale yellow oil (743 mg, 91%). {p:1H NMR} (400 MHz, CDCl3) δ {p:7.25} (d, J = {p:8.6 Hz}, 2H), {p:6.92} (d, J = {p:8.6 Hz}, 2H), {p:4.27} (s, 2H), {p:3.82} (s, 3H)."}
+      - {text: "{pb:(S)-(1-Azidoethyl)benzene} [(S)-{c:10}].{ps:3} DBU ({p:1,8-diazabicyclo[5.4.0]undec-7-ene}, {p:0.90 mL}, {p:6.0 mmol}) was added dropwise to {p:(R)-1-phenylethanol} ({p:0.60 mL}, {p:5.0 mmol}, 99% ee) and diphenylphosphoryl azide ({p:1.30 mL}, {p:6.0 mmol}) in toluene ({p:10 mL}) at 0 °C. After 18 h at rt the mixture was washed with water ({p:2 × 10 mL}) and {p:1 M} HCl ({p:10 mL}), dried over MgSO4 and concentrated. Chromatography (hexanes) gave (S)-{c:10} as a colorless oil (574 mg, 78%; 98% ee). [α]D {p:−41.2} (c {p:1.0}, CHCl3). {p:1H NMR} (400 MHz, CDCl3) δ {p:7.42–7.28} (m, 5H), {p:4.62} (q, J = {p:6.8 Hz}, 1H), {p:1.53} (d, J = {p:6.8 Hz}, 3H). Racemic (±)-{c:10} was made in the same way from the racemic alcohol."}
+      - {style: Heading 1, text: "Synthesis of Triazoles {c:3a–c=3a,3b,3c} and {c:6a–c=6a,6b,6c}"}
+      - {text: "General Procedure B. A {p:10 mL} vial was charged with the azide ({p:1.0 mmol}), the alkyne ({p:1.05 mmol}) and water ({p:1.5 mL}). A freshly prepared solution ({p:0.5 mL}) of {p:CuSO4·5H2O} ({p:2.5 mg}, {p:0.010 mmol}, {p:1 mol %}), {p:1,10-phenanthroline} ({p:1.8 mg}, {p:0.010 mmol}) and sodium ascorbate ({p:9.9 mg}, {p:0.050 mmol}, {p:5 mol %}) in water was added, and the suspension was stirred vigorously at rt (22–25 °C) for {p:3 h} unless noted. The solid was collected, washed with water ({p:2 × 5 mL}) and cold hexanes ({p:5 mL}), and dried under vacuum."}
+      - {embed: S-E1}
+      - {style: Caption, text: "{pb:Scheme S1}. Alkynes {c:5a–c=5a,5b,5c} and triazoles {c:6a–c=6a,6b,6c} ({p:Table 2} of the manuscript)."}
+      - {style: Caption, text: "{pb:Table S1}. Summary of isolated triazoles."}
+      - table:
+          - ["product", "azide", "alkyne", "time (h)", "mass (mg)", "yield (%)", "mp (°C)"]
+          - ["{c:3a}", "{c:1a}", "{c:2}", "{p:3}", "226", "96", "128–130"]
+          - ["{c:3b}", "{c:1b}", "{c:2}", "{p:3}", "237", "95", "104–106"]
+          - ["{c:3c}", "{c:1c}", "{c:2}", "{p:3}", "257", "97", "140–142"]
+          - ["{c:6a}", "{c:1a}", "{c:5a}", "{p:6}", "183", "85", "60–62"]
+          - ["{c:6b}", "{c:1a}", "{c:5b}", "{p:3}", "176", "93", "76–78"]
+          - ["{c:6c}", "{c:1a}", "{c:5c}", "{p:2}", "208", "90", "82–84"]
+          - ["{cp:8}", "{c:1a}", "{c:7}", "{p:3}", "224", "95", "128–130"]
+          - ["(S)-{c:11}", "(S)-{c:10}", "{c:2}", "{p:8}", "227", "91", "118–120"]
+      - {text: "{pb:1-Benzyl-4-phenyl-1H-1,2,3-triazole} ({c:3a}). From {c:1a} (133 mg, {p:1.0 mmol}) and {c:2} (115 μL, {p:1.05 mmol}) by General Procedure B. White solid (226 mg, 96%); mp 128–130 °C. {p:1H NMR} (400 MHz, CDCl3) δ {p:7.80} (d, J = {p:7.2 Hz}, 2H), {p:7.66} (s, 1H), {p:7.42–7.36} (m, 5H), {p:7.33–7.29} (m, 3H), {p:5.57} (s, 2H). {p:13C NMR} (101 MHz, CDCl3) δ {p:148.2}, {p:134.7}, {p:130.5}, {p:129.1}, {p:128.8}, {p:128.7}, {p:128.1}, {p:128.0}, {p:125.7}, {p:119.5}, {p:54.2}. HRMS (ESI) m/z calcd for C15H14N3 [M + H]+ 236.1182, found 236.1185. On a {p:10 mmol} scale ({p:1.33 g} of {c:1a}, 20 mL of water, {p:4 h}): {p:2.21 g}, 94%. Spectra match those reported.{ps:2}"}
+      - {text: "{pb:1-(4-Methylbenzyl)-4-phenyl-1H-1,2,3-triazole} ({c:3b}). From {c:1b} (147 mg, {p:1.0 mmol}) and {c:2} by General Procedure B. White solid (237 mg, 95%); mp 104–106 °C. {p:1H NMR} (400 MHz, CDCl3) δ {p:7.79} (d, J = {p:7.3 Hz}, 2H), {p:7.63} (s, 1H), {p:7.39} (t, J = {p:7.5 Hz}, 2H), {p:7.30} (t, J = {p:7.4 Hz}, 1H), {p:7.22–7.17} (m, 4H), {p:5.52} (s, 2H), {p:2.36} (s, 3H). {p:13C NMR} (101 MHz, CDCl3) δ {p:148.1}, {p:138.8}, {p:131.6}, {p:130.6}, {p:129.8}, {p:128.8}, {p:128.1}, {p:125.7}, {p:119.4}, {p:54.0}, {p:21.2}. HRMS (ESI) m/z calcd for C16H16N3 [M + H]+ 250.1339, found 250.1336."}
+      - {text: "{pb:1-(4-Methoxybenzyl)-4-phenyl-1H-1,2,3-triazole} ({c:3c}). From {c:1c} (163 mg, {p:1.0 mmol}) and {c:2} by General Procedure B. White solid (257 mg, 97%); mp 140–142 °C. {p:1H NMR} (400 MHz, CDCl3) δ {p:7.78} (d, J = {p:7.2 Hz}, 2H), {p:7.61} (s, 1H), {p:7.39} (t, J = {p:7.5 Hz}, 2H), {p:7.31–7.25} (m, 3H), {p:6.91} (d, J = {p:8.7 Hz}, 2H), {p:5.50} (s, 2H), {p:3.81} (s, 3H). {p:13C NMR} (101 MHz, CDCl3) δ {p:160.0}, {p:148.1}, {p:130.6}, {p:129.7}, {p:128.8}, {p:128.1}, {p:126.6}, {p:125.7}, {p:119.2}, {p:114.5}, {p:55.4}, {p:53.8}. HRMS (ESI) m/z calcd for C16H16N3O [M + H]+ 266.1288, found 266.1291."}
+      - {text: "{pb:1-Benzyl-5-phenyl-1H-1,2,3-triazole} ({c:4}). Azide {c:1a} (266 mg, {p:2.0 mmol}) and {c:2} ({p:0.23 mL}, {p:2.1 mmol}) were heated in water ({p:4 mL}) at 100 °C for 24 h ({p:Table 1}, {p:entry 1}). Extraction with EtOAc ({p:3 × 10 mL}) and chromatography (hexanes/EtOAc {p:4}:{p:1} to {p:2}:{p:1}) gave {c:3a} (113 mg, 24%) followed by the more polar isomer {cp:4} (66 mg, 14%) as a pale yellow oil. Rf 0.22 (hexanes/EtOAc {p:2}:{p:1}; {c:3a}: Rf 0.45). {p:1H NMR} (400 MHz, CDCl3) δ {p:7.74} (s, 1H), {p:7.45–7.38} (m, 3H), {p:7.30–7.23} (m, 5H), {p:7.10–7.05} (m, 2H), {p:5.55} (s, 2H). {p:13C NMR} (101 MHz, CDCl3) δ {p:138.2}, {p:135.6}, {p:133.3}, {p:129.5}, {p:128.9}, {p:128.8}, {p:128.2}, {p:127.2}, {p:126.9}, {p:51.8}. HRMS (ESI) m/z calcd for C15H14N3 [M + H]+ 236.1182, found 236.1180."}
+      - {text: "{pb:1-Benzyl-4-butyl-1H-1,2,3-triazole} ({c:6a}). From {c:1a} (133 mg, {p:1.0 mmol}) and {p:1-hexyne} ({c:5a}, 121 μL, {p:1.05 mmol}) by General Procedure B; {p:6 h}. The product did not precipitate; the mixture was extracted with EtOAc ({p:3 × 5 mL}) and the residue was chromatographed (hexanes/EtOAc {p:2}:{p:1}). White solid (183 mg, 85%); mp 60–62 °C. {p:1H NMR} (400 MHz, CDCl3) δ {p:7.40–7.32} (m, 3H), {p:7.27–7.23} (m, 2H), {p:7.18} (s, 1H), {p:5.49} (s, 2H), {p:2.69} (t, J = {p:7.7 Hz}, 2H), {p:1.67–1.58} (m, 2H), {p:1.40–1.31} (m, 2H), {p:0.91} (t, J = {p:7.4 Hz}, 3H). {p:13C NMR} (101 MHz, CDCl3) δ {p:149.0}, {p:135.1}, {p:129.1}, {p:128.7}, {p:128.0}, {p:120.6}, {p:54.0}, {p:31.6}, {p:25.5}, {p:22.4}, {p:13.9}. HRMS (ESI) m/z calcd for C13H18N3 [M + H]+ 216.1495, found 216.1498."}
+      - {text: "{pb:(1-Benzyl-1H-1,2,3-triazol-4-yl)methanol} ({c:6b}). From {c:1a} (133 mg, {p:1.0 mmol}) and propargyl alcohol ({c:5b}, 61 μL, {p:1.05 mmol}) by General Procedure B. White solid (176 mg, 93%); mp 76–78 °C. {p:1H NMR} (400 MHz, CDCl3) δ {p:7.45} (s, 1H), {p:7.40–7.34} (m, 3H), {p:7.29–7.25} (m, 2H), {p:5.51} (s, 2H), {p:4.75} (s, 2H), {p:2.60} (br s, 1H). {p:13C NMR} (101 MHz, CDCl3) δ {p:148.2}, {p:134.6}, {p:129.2}, {p:128.9}, {p:128.2}, {p:121.7}, {p:56.5}, {p:54.3}. HRMS (ESI) m/z calcd for C10H12N3O [M + H]+ 190.0975, found 190.0973."}
+      - {text: "{pb:Ethyl 1-benzyl-1H-1,2,3-triazole-4-carboxylate} ({c:6c}). From {c:1a} (133 mg, {p:1.0 mmol}) and ethyl propiolate ({c:5c}, 106 μL, {p:1.05 mmol}) by General Procedure B; {p:2 h}. White solid (208 mg, 90%); mp 82–84 °C. {p:1H NMR} (400 MHz, CDCl3) δ {p:7.96} (s, 1H), {p:7.42–7.36} (m, 3H), {p:7.31–7.27} (m, 2H), {p:5.57} (s, 2H), {p:4.39} (q, J = {p:7.1 Hz}, 2H), {p:1.38} (t, J = {p:7.1 Hz}, 3H). {p:13C NMR} (101 MHz, CDCl3) δ {p:160.8}, {p:140.7}, {p:133.8}, {p:129.4}, {p:129.2}, {p:128.4}, {p:127.4}, {p:61.4}, {p:54.5}, {p:14.4}. HRMS (ESI) m/z calcd for C12H14N3O2 [M + H]+ 232.1081, found 232.1079."}
+      - {style: Heading 1, text: "Deuterium Labeling: Compounds {cp:7} and {cp:8}"}
+      - {text: "{pb:(Ethynyl-d)benzene} ({c:7}). n-BuLi ({p:2.5 M} in hexanes, {p:4.4 mL}, {p:11 mmol}) was added to {c:2} ({p:1.10 mL}, {p:10.0 mmol}) in THF (20 mL) at −78 °C. After 30 min, D2O ({p:2.0 mL}) was added and the mixture was warmed to rt, dried over MgSO4 and distilled to give {c:7} as a colorless liquid (877 mg, 85%; 98% D by integration of the residual signal at δ {p:3.07})."}
+      - {text: "{pb:1-Benzyl-4-phenyl-1H-1,2,3-triazole-5-d} ({c:8}). From {c:1a} (133 mg, {p:1.0 mmol}) and {c:7} (108 mg, {p:1.05 mmol}) by General Procedure B in D2O ({p:2.0 mL}). White solid (224 mg, 95%); 97% D. The {p:1H NMR} spectrum is identical to that of {c:3a} except for the residual signal at δ {p:7.66} ({p:0.03 H}). {p:13C NMR}: the {p:C-5} signal of {c:3a} at δ {p:119.5} is replaced by a {p:1}:{p:1}:{p:1} triplet at δ {p:119.2} (J = 29 Hz). HRMS (ESI) m/z calcd for C15H13DN3 [M + H]+ 237.1245, found 237.1243. The same experiment in H2O gave {c:8} with {p:9%} D ({p:Table S2})."}
+      - {style: Caption, text: "{pb:Table S2}. Deuterium content of {c:8} obtained from {c:1a} and {c:7}."}
+      - table:
+          - ["entry", "solvent", "alkyne (% D)", "D at {p:C-5} of {c:8} (%)"]
+          - ["{p:1}", "H2O", "{c:7} (98)", "{p:9}"]
+          - ["{p:2}", "D2O", "{c:7} (98)", "97"]
+          - ["{p:3}", "H2O/D2O ({p:1}:{p:1})", "{c:7} (98)", "41"]
+          - ["{p:4}", "D2O", "{c:2} (0)", "96"]
+      - {style: Heading 1, text: "Derivatization"}
+      - {text: "{pb:1-Benzyl-3-methyl-4-phenyl-1H-1,2,3-triazol-3-ium iodide} ({c:9}). Triazole {c:3a} (235 mg, {p:1.0 mmol}) and MeI ({p:0.19 mL}, {p:3.0 mmol}) were heated in MeCN ({p:3 mL}) in a sealed tube at 80 °C for 16 h. Et2O ({p:10 mL}) was added to the cooled solution, and the precipitate was collected and washed with Et2O ({p:2 × 5 mL}). Pale yellow solid (336 mg, 89%); mp 152–154 °C. {p:1H NMR} (400 MHz, DMSO-d6) δ {p:9.31} (s, 1H), {p:7.75–7.62} (m, 5H), {p:7.56–7.42} (m, 5H), {p:5.94} (s, 2H), {p:4.29} (s, 3H). {p:13C NMR} (101 MHz, DMSO-d6) δ {p:142.9}, {p:133.0}, {p:131.5}, {p:129.5}, {p:129.3}, {p:129.2}, {p:129.0}, {p:128.8}, {p:122.5}, {p:56.5}, {p:38.6}. HRMS (ESI) m/z calcd for C16H16N3 [M − I]+ 250.1339, found 250.1342."}
+      - {text: "{pb:(S)-4-Phenyl-1-(1-phenylethyl)-1H-1,2,3-triazole} [(S)-{c:11}]. From (S)-{c:10} (147 mg, {p:1.0 mmol}) and {c:2} by General Procedure B; {p:8 h}. White solid (227 mg, 91%); mp 118–120 °C; 98% ee. [α]D {p:−76.5} (c {p:1.0}, CHCl3). {p:1H NMR} (400 MHz, CDCl3) δ {p:7.80} (d, J = {p:7.4 Hz}, 2H), {p:7.63} (s, 1H), {p:7.42–7.28} (m, 8H), {p:5.87} (q, J = {p:7.1 Hz}, 1H), {p:2.02} (d, J = {p:7.1 Hz}, 3H). {p:13C NMR} (101 MHz, CDCl3) δ {p:147.9}, {p:140.0}, {p:130.8}, {p:129.2}, {p:128.9}, {p:128.7}, {p:128.2}, {p:126.6}, {p:125.8}, {p:118.5}, {p:60.4}, {p:21.4}. HRMS (ESI) m/z calcd for C16H16N3 [M + H]+ 250.1339, found 250.1337. HPLC: tR {p:12.4 min} (minor) and {p:14.9 min} (major). A racemic standard, rac-{c:11}, was prepared in the same way from (±)-{c:10}."}
+      - {embed: S-E2}
+      - {style: Caption, text: "{pb:Figure S1}. Labeled compounds, triazolium salt and chiral substrates {c:7–11=7,8,9,10,11}."}
+      - {style: Heading 1, text: "NMR Spectra and HPLC Traces"}
+      - {style: Caption, text: "{pb:Figure S2}. {p:1H NMR} spectrum of {c:3a} (CDCl3)."}
+      - {style: Caption, text: "{pb:Figure S3}. {p:13C NMR} spectrum of {c:3a} (CDCl3)."}
+      - {style: Caption, text: "{pb:Figure S4}. {p:1H NMR} spectrum of {c:3b}."}
+      - {style: Caption, text: "{pb:Figure S5}. {p:1H NMR} spectrum of {c:3c}."}
+      - {style: Caption, text: "{pb:Figure S6}. {p:13C NMR} spectrum of {c:3c}."}
+      - {style: Caption, text: "{pb:Figure S7}. {p:1H NMR} spectrum of {cp:4}."}
+      - {style: Caption, text: "{pb:Figure S8}. {p:1H NMR} spectra of {c:6a}, {c:6b} and {c:6c}."}
+      - {style: Caption, text: "{pb:Figure S9}. Overlay of the {p:1H NMR} spectra of {c:3a} and {c:8} (δ {p:8.0–7.2 ppm})."}
+      - {style: Caption, text: "{pb:Figure S10}. {p:1H NMR} spectrum of {c:9} (DMSO-d6)."}
+      - {style: Caption, text: "{pb:Figure S11}. HPLC traces of rac-{c:11} and (S)-{c:11}."}
+      - {style: Heading 1, text: "References"}
+      - {text: "{p:(1)} Alvarez, S. G.; Alvarez, M. T. Synthesis 1997, 413."}
+      - {text: "{p:(2)} Rostovtsev, V. V.; Green, L. G.; Fokin, V. V.; Sharpless, K. B. Angew. Chem., Int. Ed. 2002, 41, 2596."}
+      - {text: "{p:(3)} Thompson, A. S.; Humphrey, G. R.; DeMarco, A. M.; Mathre, D. J.; Grabowski, E. J. J. J. Org. Chem. 1993, 58, 5886."}

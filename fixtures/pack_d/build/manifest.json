@@ -1,0 +1,259 @@
+{
+  "pack": "D",
+  "spec_sha256": "8fd4c2a1979be547678beccb27b67a72e524088f2c07063181fa55697d89d777",
+  "versions": {
+    "ChemDraw": "ChemDraw 23.1.1.3",
+    "Word": {
+      "version": "16.0",
+      "build": "16.0.20625"
+    }
+  },
+  "sha256": {
+    "answer_key.json": "dc4b4a9794232474a702a46f8b6651509857c4036c5f9d180282b7a79bdab21e",
+    "figure1.cdxml": "77560a5adc4596544e9c63dd308a9305d4e7c32ff42063e33140c83681e16eae",
+    "manuscript.docx": "5743ce3680ba7a9c9daf406c0c3358811716cefbf3d2c43f3ef40f692dc4c5ad",
+    "proof/figure1.png": "bc4f3214cb71fd5729f50124459fa3bf27cfa2a45ea2cc92b5ef37dae9fb4846",
+    "proof/manuscript.pdf": "984f8e2b8bb895007cd5161ad44daa3dbd1959921cd00f0364eff2574478c05d",
+    "proof/scheme1.png": "f9df14a88374c1c70c1959cf0823dbbee1bf8cf72137a2297f9ca2b06ff5ca89",
+    "proof/scheme2.png": "a465f3c01e9200ce5da92078830d9b195a1faf7367a4f0d6d48baea6fcfb92ba",
+    "proof/scheme3.png": "033bbf38251fc578b5292216170b5afa294a00f37321e5ce673f3edd20dc8616",
+    "proof/si.pdf": "2e6222e3b0f72443497cb1c859c324a08f913b90e815ab2357554368de920fb7",
+    "scheme1.cdxml": "c7f17628d343ec6d3b7b99622508a87ac96a025ff4e056fe49f56100e35fda93",
+    "scheme2.cdxml": "21bc9d7a0cb9603341c0883c32fe28c84b55e9472a56fda0a474a49c292ee434",
+    "scheme3.cdxml": "91fffaa6a4c9e7e687e17f5105f10ee2152e7d01e06b6cbcb1ac47552d830ebf",
+    "si.docx": "b70a7fcbddfd841e68d5530f0ba605e53d1f2c0a2ca030ae06604d9c3bbfcb40"
+  },
+  "embedded": [
+    {
+      "id": "M-E1",
+      "ordinal": 1,
+      "prog_id": "ChemDraw_x64.Document.6.0",
+      "inline_type": 1,
+      "width_pt": 497.25,
+      "height_pt": 178.5,
+      "made_by": "toolkit",
+      "method": "cdxml_toolkit template embedder",
+      "attempts": [],
+      "document": "manuscript.docx",
+      "drawing": "scheme1.cdxml",
+      "toolkit_object_id": "chemdraw-60f2b09bc9761f16bf819b95200f138cace607aafdfa9669da3439cb330abe42",
+      "relationship_id": "rId9",
+      "embedding_part": "word/embeddings/oleObject1.bin",
+      "embedding_bytes": 10752,
+      "embedding_sha256": "7c761f5eef3f2a161594a34a852011b78f824f25485a1e5a09614dfddb499f92",
+      "cdx_bytes": 7567,
+      "preview_part": "word/media/image1.emf",
+      "preview_content_type": "image/x-emf",
+      "preview_bytes": 54248,
+      "preview_sha256": "39977399fa25f81a628aa84e04fdc892bb46875dfb66d47529a4d2e36144fde8",
+      "readback": {
+        "components": [
+          "C#Cc1ccccc1",
+          "[N-]=[N+]=NCc1ccccc1",
+          "c1ccc(Cn2cc(-c3ccccc3)nn2)cc1",
+          "c1ccc(Cn2nncc2-c2ccccc2)cc1"
+        ],
+        "captions": 6
+      },
+      "checks_passed": [
+        "Word reopened with OpenAndRepair=False",
+        "inline ChemDraw OLE in Word",
+        "correct body position and creation method",
+        "linked image preview",
+        "toolkit-extracted CDX matches canonical isomeric SMILES and captions"
+      ]
+    },
+    {
+      "id": "M-E2",
+      "ordinal": 2,
+      "prog_id": "ChemDraw_x64.Document.6.0",
+      "inline_type": 1,
+      "width_pt": 496.5,
+      "height_pt": 182.25,
+      "made_by": "applications",
+      "method": "Word InlineShapes.AddOLEObject from native CDX",
+      "attempts": [
+        {
+          "method": "clipboard OLE",
+          "reason": "Cannot losslessly snapshot clipboard format(s) [49252, 49328, 49638]"
+        }
+      ],
+      "document": "manuscript.docx",
+      "drawing": "scheme2.cdxml",
+      "toolkit_object_id": "chemdraw-79f60709d0ba0ee30d9c5bce62b3db456b6db1ef250ee9db472a05be8ef0eba3",
+      "relationship_id": "rId11",
+      "embedding_part": "word/embeddings/oleObject2.bin",
+      "embedding_bytes": 70656,
+      "embedding_sha256": "6ae6ddd42d2d3146c02ff9437ade30be662723fa4f097b233a617cd463019c62",
+      "cdx_bytes": 8557,
+      "preview_part": "word/media/image2.emf",
+      "preview_content_type": "image/x-emf",
+      "preview_bytes": 58356,
+      "preview_sha256": "678840a30370bd23bf20fc4601daa1c16e40c89e9891f82120369bfb886ff2d9",
+      "readback": {
+        "components": [
+          "COc1ccc(CN=[N+]=[N-])cc1",
+          "COc1ccc(Cn2cc(-c3ccccc3)nn2)cc1",
+          "Cc1ccc(CN=[N+]=[N-])cc1",
+          "Cc1ccc(Cn2cc(-c3ccccc3)nn2)cc1"
+        ],
+        "captions": 6
+      },
+      "checks_passed": [
+        "Word reopened with OpenAndRepair=False",
+        "inline ChemDraw OLE in Word",
+        "correct body position and creation method",
+        "linked image preview",
+        "toolkit-extracted CDX matches canonical isomeric SMILES and captions"
+      ]
+    },
+    {
+      "id": "M-E3",
+      "ordinal": 3,
+      "prog_id": "ChemDraw_x64.Document.6.0",
+      "inline_type": 1,
+      "width_pt": 444.0,
+      "height_pt": 172.5,
+      "made_by": "applications",
+      "method": "Word InlineShapes.AddOLEObject from native CDX",
+      "attempts": [
+        {
+          "method": "clipboard OLE",
+          "reason": "Cannot losslessly snapshot clipboard format(s) [49252, 49328, 49638]"
+        }
+      ],
+      "document": "manuscript.docx",
+      "drawing": "figure1.cdxml",
+      "toolkit_object_id": "chemdraw-ea2d765f4c325df60fe4ed88d786f2d59bcf8f72942ec0e6851d5e318f9ad7c5",
+      "relationship_id": "rId13",
+      "embedding_part": "word/embeddings/oleObject3.bin",
+      "embedding_bytes": 85504,
+      "embedding_sha256": "e99867549a301eb50ab9352e52425c057bff262bed3f9774acb6323896a19ec8",
+      "cdx_bytes": 9743,
+      "preview_part": "word/media/image3.emf",
+      "preview_content_type": "image/x-emf",
+      "preview_bytes": 71248,
+      "preview_sha256": "d4a0072c8f8dc0d38e6fb920d4e6fcdd0ffbfdf91980ac8a6a9f94604f75d3c8",
+      "readback": {
+        "components": [
+          "C[C@@H](c1ccccc1)n1cc(-c2ccccc2)nn1",
+          "C[C@H](N=[N+]=[N-])c1ccccc1",
+          "C[n+]1nn(Cc2ccccc2)cc1-c1ccccc1",
+          "[2H]C#Cc1ccccc1",
+          "[2H]c1c(-c2ccccc2)nnn1Cc1ccccc1",
+          "[I-]"
+        ],
+        "captions": 5
+      },
+      "checks_passed": [
+        "Word reopened with OpenAndRepair=False",
+        "inline ChemDraw OLE in Word",
+        "correct body position and creation method",
+        "linked image preview",
+        "toolkit-extracted CDX matches canonical isomeric SMILES and captions"
+      ]
+    },
+    {
+      "id": "S-E1",
+      "ordinal": 1,
+      "prog_id": "ChemDraw_x64.Document.6.0",
+      "inline_type": 1,
+      "width_pt": 496.5,
+      "height_pt": 252.75,
+      "made_by": "toolkit",
+      "method": "cdxml_toolkit template embedder",
+      "attempts": [],
+      "document": "si.docx",
+      "drawing": "scheme3.cdxml",
+      "toolkit_object_id": "chemdraw-1dad87e9877563d92f64a7dd22584979d91e3cdcb07a1ee81754ff410c0763c2",
+      "relationship_id": "rId9",
+      "embedding_part": "word/embeddings/oleObject1.bin",
+      "embedding_bytes": 13312,
+      "embedding_sha256": "0ea863429c3fa67e3a11a05f4fa2c02c05ce3fff03fe846b85aa9b3043914008",
+      "cdx_bytes": 9923,
+      "preview_part": "word/media/image1.emf",
+      "preview_content_type": "image/x-emf",
+      "preview_bytes": 64664,
+      "preview_sha256": "4f3a77603bb62028dbcf1e8b19028762dad088560017d6ee1cfcb165c4457ce1",
+      "readback": {
+        "components": [
+          "C#CC(=O)OCC",
+          "C#CCCCC",
+          "C#CCO",
+          "CCCCc1cn(Cc2ccccc2)nn1",
+          "CCOC(=O)c1cn(Cc2ccccc2)nn1",
+          "OCc1cn(Cc2ccccc2)nn1",
+          "[N-]=[N+]=NCc1ccccc1"
+        ],
+        "captions": 9
+      },
+      "checks_passed": [
+        "Word reopened with OpenAndRepair=False",
+        "inline ChemDraw OLE in Word",
+        "correct body position and creation method",
+        "linked image preview",
+        "toolkit-extracted CDX matches canonical isomeric SMILES and captions"
+      ]
+    },
+    {
+      "id": "S-E2",
+      "ordinal": 2,
+      "prog_id": "ChemDraw_x64.Document.6.0",
+      "inline_type": 1,
+      "width_pt": 444.0,
+      "height_pt": 172.5,
+      "made_by": "applications",
+      "method": "Word InlineShapes.AddOLEObject from native CDX",
+      "attempts": [
+        {
+          "method": "clipboard OLE",
+          "reason": "Cannot losslessly snapshot clipboard format(s) [49252, 49328, 49638]"
+        }
+      ],
+      "document": "si.docx",
+      "drawing": "figure1.cdxml",
+      "toolkit_object_id": "chemdraw-c3866c2f6167206fc1ea78a118d145c0777737ae8db50be6b23db5f13f2b4a19",
+      "relationship_id": "rId11",
+      "embedding_part": "word/embeddings/oleObject2.bin",
+      "embedding_bytes": 85504,
+      "embedding_sha256": "7bafabbdccc3e8b9042ea4b233334daad5be3ec08f615644ca09d4fc8ce8b076",
+      "cdx_bytes": 9743,
+      "preview_part": "word/media/image2.emf",
+      "preview_content_type": "image/x-emf",
+      "preview_bytes": 71240,
+      "preview_sha256": "55c4466a120f7e1ff685fbbc4945ace961726f8f5821b7a132db5d1cca09f993",
+      "readback": {
+        "components": [
+          "C[C@@H](c1ccccc1)n1cc(-c2ccccc2)nn1",
+          "C[C@H](N=[N+]=[N-])c1ccccc1",
+          "C[n+]1nn(Cc2ccccc2)cc1-c1ccccc1",
+          "[2H]C#Cc1ccccc1",
+          "[2H]c1c(-c2ccccc2)nnn1Cc1ccccc1",
+          "[I-]"
+        ],
+        "captions": 5
+      },
+      "checks_passed": [
+        "Word reopened with OpenAndRepair=False",
+        "inline ChemDraw OLE in Word",
+        "correct body position and creation method",
+        "linked image preview",
+        "toolkit-extracted CDX matches canonical isomeric SMILES and captions"
+      ]
+    }
+  ],
+  "processes": {
+    "before": {
+      "Word": [],
+      "ChemDraw": [
+        30172
+      ]
+    },
+    "after": {
+      "Word": [],
+      "ChemDraw": [
+        30172
+      ]
+    }
+  }
+}

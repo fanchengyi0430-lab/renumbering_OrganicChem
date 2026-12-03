@@ -1,0 +1,121 @@
+{
+  "accepted_layout": [],
+  "at": "2026-12-03T17:11:02.041792+00:00",
+  "checks": {
+    "V1": {
+      "details": [],
+      "name": "sources",
+      "status": "passed"
+    },
+    "V10": {
+      "details": [],
+      "name": "layout",
+      "status": "passed"
+    },
+    "V11": {
+      "details": [],
+      "name": "leftovers",
+      "status": "passed"
+    },
+    "V2": {
+      "details": [],
+      "name": "set",
+      "status": "passed"
+    },
+    "V3": {
+      "details": [],
+      "name": "text",
+      "status": "passed"
+    },
+    "V4": {
+      "details": [],
+      "name": "format",
+      "status": "passed"
+    },
+    "V5": {
+      "details": [],
+      "name": "fields and changes",
+      "status": "passed"
+    },
+    "V6": {
+      "details": [],
+      "name": "objects",
+      "status": "passed"
+    },
+    "V7": {
+      "details": [],
+      "name": "drawings",
+      "status": "passed"
+    },
+    "V8": {
+      "details": [],
+      "name": "pictures",
+      "status": "passed"
+    },
+    "V9": {
+      "details": [],
+      "name": "opens",
+      "status": "passed"
+    }
+  },
+  "manual": [],
+  "plan_sha256": "21fa527dfa5619f3b7881febdb5c2f5a1a7ccc6a5ee1d6b38ba77f587da6cc6d",
+  "proofs": {
+    "manuscript.docx": {
+      "dialogs": [],
+      "file": "C:\\renumbering\\records\\scratch\\m4_native\\renumbered-21fa527d\\manuscript.docx",
+      "inline_ole_objects": 3,
+      "leftover_chemdraw": [],
+      "objects": {
+        "2": {
+          "captions": [
+            "12a",
+            "12b",
+            "12c",
+            "2",
+            "7a, 91%",
+            "7b, 78%",
+            "7c, 12%",
+            "conditions of Scheme 1, 12 h"
+          ]
+        }
+      },
+      "opened": true,
+      "paragraphs": 75,
+      "pdf": "C:\\renumbering\\records\\scratch\\m4_native\\renumbered-21fa527d\\proof\\manuscript.pdf",
+      "word": {
+        "build": "16.0.20625",
+        "version": "16.0"
+      }
+    },
+    "si.docx": {
+      "dialogs": [],
+      "file": "C:\\renumbering\\records\\scratch\\m4_native\\renumbered-21fa527d\\si.docx",
+      "inline_ole_objects": 2,
+      "leftover_chemdraw": [],
+      "objects": {
+        "1": {
+          "captions": [
+            "12a",
+            "12b",
+            "12c",
+            "2",
+            "7a, 91%",
+            "7b, 78%",
+            "7c, 12%",
+            "conditions of Scheme 1, 12 h"
+          ]
+        }
+      },
+      "opened": true,
+      "paragraphs": 49,
+      "pdf": "C:\\renumbering\\records\\scratch\\m4_native\\renumbered-21fa527d\\proof\\si.pdf",
+      "word": {
+        "build": "16.0.20625",
+        "version": "16.0"
+      }
+    }
+  },
+  "schema": 1,
+  "status": "complete"
+}

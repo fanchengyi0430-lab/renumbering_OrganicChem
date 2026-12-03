@@ -1,0 +1,132 @@
+Uncertain references (32).
+
+o0060  manuscript.docx, paragraph 5  [exclude]
+  …the best-known click reaction.1,2 The thermal Huisgen cycloaddition3 requires heating and gives mixtures of 1,«4»- and 1,5-disubstituted triazoles, whereas the copper-catalyzed reaction gives the 1,4-isomer only.4–6 Most pr…
+  rule U2: Known label without distinguishing bold formatting.
+
+o0072  manuscript.docx, paragraph 6  [edit]
+  … reaction extends to substituted azides 1b,c, to alkynes 5 and to the labeled and chiral substrates 7 and (S)-«10».
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0089  manuscript.docx, paragraph 10  [edit]
+  …ter 3 h). At 0.1 mol % the reaction stopped at 62% (entry 6). CuI was less effective (entry 7), and almost no «3a» formed without ascorbate (entry 8).
+  rule U2: Known label without distinguishing bold formatting.
+
+o0142  manuscript.docx, paragraph 80  [edit]
+  Table 2. Reactions of azide 1a with alkynes 2, 5a–c and 7, and of azide (S)-«10».a
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0161  manuscript.docx, table 2, row 7, column 2  [edit]
+  (S)-«10»
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0164  manuscript.docx, table 2, row 7, column 5  [edit]
+  (S)-«11»
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0179  manuscript.docx, paragraph 125  [edit]
+  …zolium iodide 9 in 89% yield (Figure 1b), a precursor of mesoionic carbene ligands.10 The secondary azide (S)-«10» (98% ee), prepared from (R)-1-phenylethanol, reacted more slowly (8 h) and gave (S)-11 in 91% yield with unch…
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0181  manuscript.docx, paragraph 125  [edit]
+  …he secondary azide (S)-10 (98% ee), prepared from (R)-1-phenylethanol, reacted more slowly (8 h) and gave (S)-«11» in 91% yield with unchanged ee.
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0185  manuscript.docx, paragraph 127  [edit]
+  Figure 1. (a) Deuterium labeling with alkyne 7. (b) Triazolium salt 9 and chiral substrates (S)-«10» and (S)-11.
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0186  manuscript.docx, paragraph 127  [edit]
+  Figure 1. (a) Deuterium labeling with alkyne 7. (b) Triazolium salt 9 and chiral substrates (S)-10 and (S)-«11».
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0214  si.docx, paragraph 6  [edit]
+  Synthesis of Azides «1a-c» and 10
+  rule U2: Known label without distinguishing bold formatting.
+  stands for: 1a, 1b, 1c
+
+o0215  si.docx, paragraph 6  [edit]
+  Synthesis of Azides 1a-c and «10»
+  rule U2: Known label without distinguishing bold formatting.
+
+o0227  si.docx, paragraph 10  [edit]
+  1-(Azidomethyl)-4-methoxybenzene («1c»). From 4-methoxybenzyl chloride (0.68 mL, 5.0 mmol) by General Procedure A; reaction time 24 h. Pale yellow o…
+  rule U2: Known label without distinguishing bold formatting. It is parenthesized after 'methoxybenzene'.
+
+o0230  si.docx, paragraph 11  [edit]
+  (S)-(1-Azidoethyl)benzene [(S)-«10»].3 DBU (1,8-diazabicyclo[5.4.0]undec-7-ene, 0.90 mL, 6.0 mmol) was added dropwise to (R)-1-phenylethanol (0.6…
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0237  si.docx, paragraph 11  [edit]
+  …h water (2 × 10 mL) and 1 M HCl (10 mL), dried over MgSO4 and concentrated. Chromatography (hexanes) gave (S)-«10» as a colorless oil (574 mg, 78%; 98% ee). [α]D −41.2 (c 1.0, CHCl3). 1H NMR (400 MHz, CDCl3) δ 7.42–7.28 (m, …
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0238  si.docx, paragraph 11  [edit]
+  … 1H NMR (400 MHz, CDCl3) δ 7.42–7.28 (m, 5H), 4.62 (q, J = 6.8 Hz, 1H), 1.53 (d, J = 6.8 Hz, 3H). Racemic (±)-«10» was made in the same way from the racemic alcohol.
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0239  si.docx, paragraph 12  [edit]
+  Synthesis of Triazoles «3a–c» and 6a–c
+  rule U2: Known label without distinguishing bold formatting.
+  stands for: 3a, 3b, 3c
+
+o0240  si.docx, paragraph 12  [edit]
+  Synthesis of Triazoles 3a–c and «6a–c»
+  rule U2: Known label without distinguishing bold formatting.
+  stands for: 6a, 6b, 6c
+
+o0268  si.docx, table 1, row 8, column 1  [edit]
+  «8»
+  rule U2: Known label without distinguishing bold formatting.
+
+o0271  si.docx, table 1, row 9, column 1  [edit]
+  (S)-«11»
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0272  si.docx, table 1, row 9, column 2  [edit]
+  (S)-«10»
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0318  si.docx, paragraph 83  [edit]
+  … 10 mL) and chromatography (hexanes/EtOAc 4:1 to 2:1) gave 3a (113 mg, 24%) followed by the more polar isomer «4» (66 mg, 14%) as a pale yellow oil. Rf 0.22 (hexanes/EtOAc 2:1; 3a: Rf 0.45). 1H NMR (400 MHz, CDCl3) δ 7.74 (…
+  rule U2: Known label without distinguishing bold formatting.
+
+o0347  si.docx, paragraph 87  [edit]
+  Deuterium Labeling: Compounds «7» and 8
+  rule U2: Known label without distinguishing bold formatting. It follows 'Compounds'.
+
+o0348  si.docx, paragraph 87  [edit]
+  Deuterium Labeling: Compounds 7 and «8»
+  rule U2: Known label without distinguishing bold formatting.
+
+o0358  si.docx, paragraph 89  [exclude]
+  1-Benzyl-4-phenyl-1H-1,2,3-triazole-«5-d» (8). From 1a (133 mg, 1.0 mmol) and 7 (108 mg, 1.05 mmol) by General Procedure B in D2O (2.0 mL). White solid…
+  rule U3: The unparsed_range cannot be expanded unambiguously.  flags: prefixed, unparsed_range
+
+o0395  si.docx, paragraph 113  [edit]
+  (S)-4-Phenyl-1-(1-phenylethyl)-1H-1,2,3-triazole [(S)-«11»]. From (S)-10 (147 mg, 1.0 mmol) and 2 by General Procedure B; 8 h. White solid (227 mg, 91%); mp 118–120 °C;…
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0396  si.docx, paragraph 113  [edit]
+  (S)-4-Phenyl-1-(1-phenylethyl)-1H-1,2,3-triazole [(S)-11]. From (S)-«10» (147 mg, 1.0 mmol) and 2 by General Procedure B; 8 h. White solid (227 mg, 91%); mp 118–120 °C; 98% ee. [α]D …
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0399  si.docx, paragraph 113  [edit]
+  …N3 [M + H]+ 250.1339, found 250.1337. HPLC: tR 12.4 min (minor) and 14.9 min (major). A racemic standard, rac-«11», was prepared in the same way from (±)-10.
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0400  si.docx, paragraph 113  [edit]
+  …: tR 12.4 min (minor) and 14.9 min (major). A racemic standard, rac-11, was prepared in the same way from (±)-«10».
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0414  si.docx, paragraph 122  [edit]
+  Figure S7. 1H NMR spectrum of «4».
+  rule U2: Known label without distinguishing bold formatting.
+
+o0425  si.docx, paragraph 126  [edit]
+  Figure S11. HPLC traces of rac-«11» and (S)-11.
+  rule U3: The text is marked prefixed.  flags: prefixed
+
+o0426  si.docx, paragraph 126  [edit]
+  Figure S11. HPLC traces of rac-11 and (S)-«11».
+  rule U3: The text is marked prefixed.  flags: prefixed

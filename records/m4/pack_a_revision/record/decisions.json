@@ -1,0 +1,18 @@
+{
+  "items": {},
+  "occurrences": {
+    "o0128": {
+      "at": "2026-12-03T17:08:54.461898+00:00",
+      "by": "author",
+      "decision": "edit",
+      "reason": "fixture statement: both plain 9s refer to compound 9"
+    },
+    "o0202": {
+      "at": "2026-12-03T17:08:54.461898+00:00",
+      "by": "author",
+      "decision": "edit",
+      "reason": "fixture statement: both plain 9s refer to compound 9"
+    }
+  },
+  "schema": 1
+}

@@ -1,0 +1,39 @@
+{
+  "approved_by": "Chengyi Fan",
+  "at": "2026-12-03T05:05:00.082349+00:00",
+  "inputs": {
+    "decisions_sha256": "a19dabc99d37cfa0c6b5d1c7586b2ca6ba00e1a551e7b7c2160e3e3a935d4cbc",
+    "manifest_sha256": "6e5728573ded16e7f110978e6379c9682e9f67081b83d01601f805dd7e88088f",
+    "mapping_sha256": "10d9fe89aac3cd099c3be1729e06ca7d32c691489efb229ee6858724216b339e",
+    "occurrences_sha256": "5bb38c08d01cf0d3a3fc88f9521bea8fd28771afbae0c1f5b27d74af38300c0a"
+  },
+  "plan_sha256": "82ef11045f9c3f8f2e2ab37cbdc9c84ea481bdcef92d39116ea508b0e77b864e",
+  "schema": 1,
+  "sources": [
+    {
+      "file": "figure1.cdxml",
+      "sha256": "ae3043c6fa1a613e81f4dbb084376057b6d2ddbfe2202f27f3e5f57d0512f515"
+    },
+    {
+      "file": "manuscript.docx",
+      "sha256": "be1bc9aa3594b7f0cebae53c2bfc0390e4bb8b41262b48de76e88819775f9aa1"
+    },
+    {
+      "file": "scheme1.cdxml",
+      "sha256": "b86aacb5eba696b63c803f40baf854d7a9696dc8b061a52982323000002fd2d8"
+    },
+    {
+      "file": "scheme2.cdxml",
+      "sha256": "70e8b8923723f176db8a9b32f4f3cfa43b0458118c588e9697a7f25945cd327a"
+    },
+    {
+      "file": "scheme3.cdxml",
+      "sha256": "1a4f02f38b02f43352282b909ade82c72a38e0dd5ac45eca375b51ed2295286b"
+    },
+    {
+      "file": "si.docx",
+      "sha256": "378785435b1f317f3ed121512f3f3f0095f37e7b62c3374f6d8612fe891c5cb0"
+    }
+  ],
+  "statement": "I read the preview. Every change is right."
+}

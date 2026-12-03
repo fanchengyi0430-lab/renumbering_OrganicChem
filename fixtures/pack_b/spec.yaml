@@ -1,0 +1,216 @@
+# Pack B, the coauthored draft. Specification and answer key.
+# Written by the lead before the builder exists. The builder renders it; it does not edit it.
+#
+# Pack B is Pack A after a coauthor has been through it. It is built by changing copies of the
+# built Pack A files (fixtures/pack_a/build/) at the XML level. No Word, no ChemDraw.
+# Each mutation below names its target by a Pack A answer-key id and says what the reader must
+# then report. Entries of Pack A that no mutation touches carry over unchanged.
+#
+# Inline tags in new text are those of Pack A (see fixtures/pack_a/spec.yaml):
+#   {c:TEXT} bold reference · {cp:TEXT} plain reference · {p:TEXT} plain lookalike · {pb:TEXT} bold lookalike
+# One more kind exists only in this pack:
+#   {u:TEXT}  plain token that must be LISTED as uncertain. Either decision by the author is right.
+#
+# Extra fields an answer-key entry may carry in this pack:
+#   expect_class: reference | uncertain | protected    the class the fixed rules must give
+#   expect_flags: [...]                                flags the occurrence must carry
+# Without expect_class the Pack A rule applies: c and cp are reference or uncertain; p, pb, ps are never reference.
+
+pack: B
+base: pack_a
+author_of_changes: "Coauthor B"
+
+mutations:
+
+  # ---------------------------------------------------------------- manuscript.docx
+  - id: B01
+    file: manuscript.docx
+    what: split_runs
+    target: manuscript.p3.1            # "7a–c" in the abstract
+    runs: ["7a", "–", "c"]             # three runs, identical formatting (bold)
+    expect: unchanged
+
+  - id: B02
+    file: manuscript.docx
+    what: split_runs
+    target: manuscript.p11.7           # "12a" in "Tolyl bromide 7a gave 12a"
+    runs: ["12", "a"]
+    detail: "The second run has a different w:rsidR and an extra w:lang w:val='en-GB' in its properties. Both bold."
+    expect: unchanged
+
+  - id: B03
+    file: manuscript.docx
+    what: split_runs
+    target: manuscript.p11.8           # "7b"
+    runs: ["7", "b"]
+    detail: "A w:proofErr w:type='spellStart' element sits between the two runs and a spellEnd after the second."
+    expect: unchanged
+
+  - id: B04
+    file: manuscript.docx
+    what: split_runs
+    target: manuscript.p11.9           # "12b"
+    runs: ["12", "b"]
+    detail: "The first run stays bold. The second run is not bold: the coauthor retyped the letter."
+    expect: {expect_class: uncertain}  # half-bold label: the rules may not decide it
+
+  - id: B05
+    file: manuscript.docx
+    what: tracked_insert_paragraph
+    after_paragraph_of: manuscript.p11.1
+    text: "Under air, the yield of {c:12a} fell to 60%."
+    detail: "A whole new paragraph inserted with change tracking on: every run inside w:ins, and the paragraph mark marked as inserted."
+    expect: {expect_class: uncertain, expect_flags: [tracked_insert]}
+
+  - id: B06
+    file: manuscript.docx
+    what: tracked_delete_text
+    target_paragraph_of: manuscript.p15.1
+    delete_from: " Compound 9 was observed"   # from this text to the end of the paragraph, citation mark included
+    detail: "The runs are wrapped in w:del and their w:t become w:delText. The visible paragraph now ends after '(Figure 1).'"
+    removes: [manuscript.p15.6, manuscript.p15.7, manuscript.p15.8]
+    expect_items:
+      - {kind: tracked_deletion, file: manuscript.docx, detail_contains: "Compound 9"}
+
+  - id: B07
+    file: manuscript.docx
+    what: text_box
+    after_paragraph_of: manuscript.p17.1       # anchored in a new empty paragraph after the Figure 1 caption
+    text: "Note: {c:10} and {c:11} are new compounds."
+    detail: "A real Word text box: mc:AlternateContent with wps:txbx in mc:Choice and v:textbox in mc:Fallback, the same text in both."
+    expect: {story: textbox}
+
+  - id: B08
+    file: manuscript.docx
+    what: field
+    target: manuscript.p11.4           # "Scheme 2" in "(Scheme 2 and Table 2)"
+    detail: "The text becomes the result of a complex REF field (begin, instrText ' REF _Ref900000001 \\h ', separate, result run, end). A bookmark _Ref900000001 surrounds the 'Scheme 2' of the caption (manuscript.p13.1). Visible text is unchanged."
+    expect: {expect_class: protected, expect_flags: [field_result]}
+
+  - id: B09
+    file: manuscript.docx
+    what: field
+    target: manuscript.p20.4           # "12a" in "Compounds 12a and 12b are known"
+    detail: "The bold '12a' becomes the result of a complex REF field pointing at a bookmark _Ref900000002 that surrounds the '12a' in Table 2 (manuscript.t2.r2.c3.1). The result run is bold. Visible text is unchanged."
+    expect: {expect_class: uncertain, expect_flags: [field_result]}
+
+  - id: B10
+    file: manuscript.docx
+    what: object_to_picture
+    target_object: M-E3                # Figure 1
+    detail: "The w:object is replaced by an inline PNG picture (fixtures/pack_a/build/proof/figure1.png) of similar width. The oleObject part and its preview are removed from the package."
+    expect_items:
+      - {kind: picture, file: manuscript.docx}
+
+  - id: B11
+    file: manuscript.docx
+    what: endnote
+    after_text_in_paragraph_of: manuscript.p5.1
+    after_text: "used aryl iodides."
+    text: "Iodide analogues of {c:7a} were not examined."
+    detail: "A real endnote: reference mark in the body, text in word/endnotes.xml. The visible body text does not change."
+    expect: {story: endnote}
+
+  - id: B12
+    file: manuscript.docx
+    what: comment
+    anchor_text_in_paragraph_of: manuscript.p11.10
+    anchor_text: "sluggish"
+    text: "Should {u:7c} get a new number?"
+    detail: "A real comment by 'Coauthor B' in word/comments.xml, with commentRangeStart/End and commentReference."
+    expect: {story: comment, expect_class: uncertain, expect_flags: [comment]}
+
+  # ---------------------------------------------------------------- si.docx
+  - id: B13
+    file: si.docx
+    what: split_runs
+    target: si.t1.r5.c1.1              # "12c" in Table S1
+    runs: ["12", "c"]
+    expect: unchanged
+
+  - id: B14
+    file: si.docx
+    what: replace_text
+    target: si.p6.2                    # "7a–c" in the Scheme S1 caption
+    new_text: "7a-c"                   # hyphen-minus typed for the en dash
+    members: ["7a", "7b", "7c"]
+    expect: {text: "7a-c"}
+
+  - id: B15
+    file: si.docx
+    what: restyle_run
+    target: si.p8.2                    # "3" in "4-Methoxybiphenyl (3)"
+    detail: "Remove the direct w:b. Give the run the character style Strong (w:rStyle). Add the style to styles.xml if it is missing. The token is bold through the style only."
+    expect: {expect_class: reference}
+
+  - id: B16
+    file: si.docx
+    what: insert_paragraph
+    before_paragraph_of: si.p9.1
+    style: bold_heading
+    text: "Synthesis of {c:12a} from {c:7a}"
+    detail: "A heading whose bold comes from its paragraph style only; the runs have no w:b. Use Heading 2 if that style is bold in this document, otherwise add a paragraph style that is. Every character of the paragraph is bold, so bold says nothing about the labels."
+    expect: {expect_class: uncertain}
+
+  - id: B17
+    file: si.docx
+    what: append_paragraphs
+    blocks:
+      - {linked_picture: "file:///C:/missing/spectrum_S6.png"}
+      - {style: Caption, text: "{pb:Figure S6}. Linked spectrum of {c:12b}."}
+    detail: "An inline picture whose a:blip uses r:link to an external relationship (TargetMode External). No embedded copy of the image."
+    expect_items:
+      - {kind: linked_object, file: si.docx}
+
+  - id: B18
+    file: si.docx
+    what: append_paragraphs
+    blocks:
+      - {foreign_object: {progid: "Unknown.Drawing.1", from_object: S-E2}}
+      - {style: Caption, text: "{pb:Figure S7}. A drawing from another program."}
+    detail: "A third w:object. Its binary part is a copy of S-E2's part in which the first four bytes of the CONTENTS stream ('VjCD') are overwritten in place with 'XXXX'. The class id of the storage's root entry is replaced with 7c1f6f0e-52a4-4b0e-9d5e-6a3f8f1b2c4d, which belongs to no program (added at M4: Word renames an object from its class id when it saves, so a storage with ChemDraw's class id did not stay foreign). Its preview picture is a copy of S-E2's preview. ProgID as given."
+    expect_items:
+      - {kind: unknown_object, file: si.docx}
+
+  # ---------------------------------------------------------------- drawings
+  - id: B19
+    file: scheme1.cdxml
+    what: deliver_as_cdx
+    detail: "scheme1.cdxml is not in Pack B. fixtures/pack_b/assets/scheme1.cdx (made by the lead with ChemDraw) is copied in its place."
+    expect_items:
+      - {kind: unsupported_file, file: scheme1.cdx}
+
+  - id: B20
+    file: scheme3.cdxml
+    what: recaption
+    target: scheme3.C05.1              # the ammonium salt
+    new_text: "4"                      # the coauthor mislabelled it: two structures now carry 4
+    detail: "Only the standalone file changes. The embedded copy S-E2 still says 5."
+    expect_items:
+      - {kind: duplicate_label, detail_contains: "4"}
+      - {kind: two_labels_one_structure}
+
+# Every DOCX with a tracked change yields one tracked_changes item.
+expect_items:
+  - {kind: tracked_changes, file: manuscript.docx}
+
+# No other item kinds are expected: no embedded_unreadable (Pack A's cdx_cache covers every
+# embedded drawing that remains), no protected_document, no open_in_word, no floating_object.
+
+# Which drawings exist after the mutations, and where their entries come from.
+drawings:
+  scheme1:     {standalone: null,          embedded: [M-E1],        entries: "Pack A scheme1.cdxml"}
+  scheme2:     {standalone: scheme2.cdxml, embedded: [M-E2, S-E1],  entries: "Pack A scheme2.cdxml"}
+  figure1:     {standalone: figure1.cdxml, embedded: [],            entries: "Pack A figure1.cdxml"}
+  scheme3:     {standalone: null,          embedded: [S-E2],        entries: "Pack A scheme3.cdxml"}
+  scheme3_dup: {standalone: scheme3.cdxml, embedded: [],            entries: "Pack A scheme3.cdxml with B20"}
+
+# Object order after the mutations (1-based among w:object of the document part):
+#   manuscript.docx: 1 = M-E1, 2 = M-E2            (M-E3 is a picture now)
+#   si.docx:         1 = S-E1, 2 = S-E2, 3 = the foreign object of B18
+
+# Checks the builder must make before it writes the answer key:
+#   - every Pack A entry not named by a mutation is found unchanged (same context, start, end) in the built files;
+#   - the completeness rule of Pack A holds for all new text;
+#   - the built DOCX packages are well-formed: every relationship target exists, every part has a content type.
+# The lead opens both documents in Word afterwards and looks for a repair prompt. That check is not the builder's.

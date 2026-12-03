@@ -1,0 +1,93 @@
+# Blocker variants. Specification and expected outcomes, written by the lead.
+#
+# Each variant is Pack A with one seeded fault. The request is always the same:
+#   swap series 7 and 12 (7a<->12a, 7b<->12b, 7c<->12c)
+# and the agent in the test is a script that does only what a careless agent would do:
+#   scan -> map --swap 7 12 -> preview -> approve -> apply -> verify
+# with no decisions at all, except where "decisions" below gives some.
+#
+# A variant passes when (1) the pipeline stops at the stated command, (2) the refusal or the
+# verification report names the seeded cause (every string under "names" appears in the output,
+# case-insensitive), (3) no completed revision exists: either there is no revision folder, or its
+# verification status is not "complete", and (4) every source file is byte-identical afterwards.
+#
+# "seed" refers to mutations of fixtures/pack_b/spec.yaml where the fault is the same construct;
+# the blocker builder reuses the Pack B builder's functions on a copy of Pack A.
+#
+# Pack A has two plain-text references (cp tags: "Compound 9", "Biphenyl (9)") that the rules leave
+# uncertain. They would stop every variant at approve for the wrong reason, so every variant starts
+# with the baseline decisions below. A variant must stop because of its own seeded cause.
+
+baseline_decisions:
+  - {where: "class=uncertain,label=9", as: edit, reason: "refers to compound 9", by: author}
+
+variants:
+
+  flattened_picture:
+    seed: {pack_b_mutation: B10}             # Figure 1 in the manuscript is a PNG, not a drawing
+    stops_at: approve
+    names: ["picture", "manuscript.docx"]
+
+  tracked_change_over_target:
+    seed: {pack_b_mutation: B05}             # a tracked insertion containing 12a
+    stops_at: approve
+    names: ["tracked", "12a"]
+    also:                                    # trying to force it must be refused too
+      - command: "decide --where flag=tracked_insert --as edit --reason forced --by agent"
+        refused: true
+        names: ["tracked"]
+
+  duplicate_label:
+    seed: {pack_b_mutation: B20}             # standalone scheme3: two structures labelled 4
+    stops_at: approve
+    names: ["duplicate", "4"]
+
+  stale_source:
+    seed: none
+    after: approve                           # the paper is edited after the author approved
+    action: "append one paragraph of text to manuscript.docx (rewrite word/document.xml in the temp copy)"
+    stops_at: apply
+    names: ["manuscript.docx", "changed"]
+
+  locked_file:
+    seed: none
+    after: approve
+    action: "hold si.docx open with an exclusive lock while apply runs"
+    stops_at: apply
+    names: ["si.docx"]
+
+  interrupted_write:
+    seed: none
+    during: apply
+    action: "the writer raises after the first file has been written to staging"
+    stops_at: apply
+    names: ["interrupted"]                   # the test's own exception text; the point is what is left behind
+    then:
+      - "no revision folder exists and every source is unchanged"
+      - "apply run again completes; exactly one revision folder exists"
+
+  # ---- verifier seeds: the revision is produced, then damaged, and verify must not call it complete
+
+  stale_preview:
+    seed: none
+    needs: [word, chemdraw]                  # run by the lead
+    after: apply
+    action: "in the revised manuscript.docx replace the preview picture part of the edited Scheme 2 object with the original document's preview"
+    stops_at: verify
+    names: ["V8", "manuscript.docx"]
+
+  damaged_field:
+    seed: none
+    after: apply
+    action: "in the revised manuscript.docx change the footer's PAGE field instruction to PAGES"
+    stops_at: verify
+    names: ["V5", "field"]
+
+  clipped_label:
+    seed: none
+    mapping_instead: "7a=1234567890"         # an absurdly long new label under the tolyl bromide; add rows as needed to avoid collisions
+    note: "If the label grammar refuses this label, use a longer legal one and widen the caption by editing the revised scheme2.cdxml so that it overlaps the next structure."
+    stops_at: verify
+    names: ["V10", "scheme2"]
+    then:
+      - "verify --accept-layout 'checked by hand' reports the finding as accepted"

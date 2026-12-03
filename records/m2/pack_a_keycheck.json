@@ -1,0 +1,49 @@
+{
+ "missing": [],
+ "wrong_class": [],
+ "wrong_members": [],
+ "wrong_expectation": [],
+ "protected_as_reference": [],
+ "unkeyed_reference": [],
+ "items_missing": [],
+ "items_unexpected": [],
+ "uncertain": [
+  {
+   "key_id": "manuscript.p15.6",
+   "file": "manuscript.docx",
+   "text": "9",
+   "rule": "U2",
+   "expected": false,
+   "context": "Boronate 8 could replace 2 without loss of yield, and heteroaryl products 10 and"
+  },
+  {
+   "key_id": "si.p15.5",
+   "file": "si.docx",
+   "text": "9",
+   "rule": "U2",
+   "expected": false,
+   "context": "Boronate 8 was purchased. Compounds 10 and 11 were prepared from the correspondi"
+  }
+ ],
+ "counts": {
+  "intended": 131,
+  "intended_reference": 129,
+  "protected": 147,
+  "protected_ok": 147,
+  "protected_not_listed": 5,
+  "intended_uncertain": 2
+ },
+ "metrics": {
+  "intended": 131,
+  "found": 131,
+  "missing": 0,
+  "by_rule_reference": 129,
+  "queued_uncertain": 2,
+  "pre_review_accuracy": 0.9847,
+  "protected": 152,
+  "protected_kept": 152,
+  "protected_queued": 0,
+  "protected_as_reference": 0
+ },
+ "hard_failures": {}
+}
